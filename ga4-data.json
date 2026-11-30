@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-11-30T03:39:43Z",
+ "updated_at": "2026-11-30T16:03:19Z",
  "property": "397973331",
  "totals": {
-  "sessions": 73604,
-  "users": 68868,
-  "pageviews": 108246
+  "sessions": 73749,
+  "users": 69004,
+  "pageviews": 108476
  },
  "daily": [
   {
@@ -632,20 +632,27 @@
   },
   {
    "date": "2026-11-29",
-   "sessions": 360,
-   "users": 343,
-   "new_users": 274,
-   "pageviews": 494
+   "sessions": 433,
+   "users": 409,
+   "new_users": 322,
+   "pageviews": 613
+  },
+  {
+   "date": "2026-11-30",
+   "sessions": 72,
+   "users": 70,
+   "new_users": 53,
+   "pageviews": 111
   }
  ],
  "canais": [
   {
    "canal": "Organic Search",
-   "sessions": 11763
+   "sessions": 11936
   },
   {
    "canal": "Direct",
-   "sessions": 6877
+   "sessions": 6910
   },
   {
    "canal": "AI Assistant",
