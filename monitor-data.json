@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T07:02:46Z",
+ "updated_at": "2026-12-02T04:41:22Z",
  "fontes_monitoradas": [
   {
    "nome": "Grid Motors",
@@ -410,6 +410,546 @@
  ],
  "materias": [
   {
+   "titulo": "Yamaha Factory Racing Riders Make Positive Start to New MotoGP Era at Valencia Test",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORUdZektYRkN4UkRKMDhaSXlXZ2hPNFlYdzJ5dmswcHk0TkkxSUtzMmpDdFk0Qk1MNkxIZFJUNTlwYjZ1ZnlDeXNKLVhfRGZjMFJkZGhmVlRWb0NIQmtZdnlJcjdhdWxHa0g1Yl9ub1VQakhNWFZtaERmRWdYSEFKUUVQaV9RNGdIQ1JFdE12d2ZfbFR4U2ZZUll6dVBaWmVUOXd1ZzJqaVJEREVIb3NzMjl3dml4b3RWWXBCN3NVVzF1X1RG?oc=5",
+   "fonte": "Yamaha Racing",
+   "ig": "yamaharacingcomofficial",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "yamaha-racing.com",
+   "ts": "2026-12-02T00:02:36Z"
+  },
+  {
+   "titulo": "MotoGP Valencia Test as it happened: Catch up on the start of the 2027 era",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTDFYc19GZnJyNXl3M3hBdEFCVmVYMmUyejdCTUxEQThJeGdDR1RBX1RfVnpEdVFmaXN4TGN3a3NTNFlheV9IdUN5SkM4ZTNsNjRIcGRqSVhvSUdfbDdsVXlZOTZoNkJUTnBMM0RKbGpXQUJHazhLWnljLTRkV0UxU3Zza1JpQno3SEZsN2Nlb1N6ZThONmRSaXd0N0lhNlgtclZlZXU0LUVOZUF1OHVMQ3RvM1pYUTVqWGpzVjVuR0s?oc=5",
+   "fonte": "MotoGP",
+   "ig": "motogp",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "motogp.com",
+   "ts": "2026-12-01T23:17:48Z"
+  },
+  {
+   "titulo": "2 mil unidades: Harley-Davidson lança motos inspiradas em tatuagens",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kXzYxX25SQ2FPQ3VNX1FtQzV3MnlOZ3FEUDZWZW8wM0dEbFVzcHk0YlRnb3BnM3pxc0Y5WW4wQ3k5RTJIWDR6Ulp5NzJPbEs4RHRnZ3FPRm00dGNkdW9xZ0JtOGVzU1dRUGFWbldyb1M4WXpUaVFBNGltV1FrQQ?oc=5",
+   "fonte": "Motonline",
+   "ig": "motonline",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "motonline.com.br",
+   "ts": "2026-12-01T23:00:43Z"
+  },
+  {
+   "titulo": "Eight things we learned from day one of MotoGP 2027",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3lJSEJuVENpcVZwZ2w5V0VvdENzOG9KVG1pdFBBNVdZQVhZUW5MOWdQZTNvZ0c5R3RfbGhKQXFjOVNSZ2lkcThWS2RUUzNOb3JuWkExLWJmZXVVbURVUUk4NUZXbGwxZTRRdDhYU195dWIzVHFSS0xweHQ5eU8yeGpELUpyeXRYc0FhUQ?oc=5",
+   "fonte": "The Race MotoGP",
+   "ig": "theracemoto",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "the-race.com",
+   "ts": "2026-12-01T22:31:32Z"
+  },
+  {
+   "titulo": "Shineray lidera entre as 10 motos chinesas mais vendidas do Brasil",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zNnpnUzNkR1ctak1ZVXNfdEpMY1lFVHJpNnppNDBwaGl5eUh3ZzVpdTlaYk5vZm03WHdXZ2lTbDlSS1pGY1c5OHBTYWdobENSVk9FVzZFRl8zT2pZX1ZjQkpaUF9hdmxBSWJxbW0yM2o5VElzbzYzdw?oc=5",
+   "fonte": "Motonline",
+   "ig": "motonline",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "motonline.com.br",
+   "ts": "2026-12-01T22:19:05Z"
+  },
+  {
+   "titulo": "Meu Trenó é Diferente 2026:passeio solidário reúne motociclistas em SP",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3FrYVJfSEREYUV0RFIxdy1aWnBMM1h1M1dCcERJcUd4bVJBNm1TbHFnRmFtSk4zVjZlVWFPamRuY21LbjRWT1RzQ3AtRkl5dW1TZC1tb3NhcVI1bHJ5VFBJT0Y4R1B0cjZmQ1RraV8tY1VIWVAtdHRpMlZybzFfb3duMFAybERQeHBhZ09QTWw5WTJFUDhYTWJUNVJ0RmJmM0xuUFFPb1lsWHNtTnl6QXh5bkdxMkdD0gG4AUFVX3lxTE9DcWthUl9IRERhRXREUjF3LVpacEwzWHUzV0JwRElxR3htUkE2bVNscWdGYW1KTjNWNmVVYU9qZG5jbUtuNFZPVHNDcC1GSXl1bVNkLW1vc2FxUjVscnlUUElPRjhHUHRyNmZDVGtpXy1jVUhZUC10dGkyVnJvMV9vd24wUDJsRFB4cGFnT1BNbDlZMkVQOFhNYlQ1UnRGYmYzTG5QUU9vWWxYc21OeXpBeHluR3EyR0M?oc=5",
+   "fonte": "MOTO.com.br",
+   "ig": "moto.com.br",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "moto.com.br",
+   "ts": "2026-12-01T21:53:12Z"
+  },
+  {
+   "titulo": "Fim das gambiarras? GoPro e AGV mostram capacete com câmera integrada",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzUmJDVGpVb1JHU0pkN1dBZ0pxR2Q4MlpjdUdRaXV3UlNYWmdZZi1IR3Qydy1yaHhoalNBTUhwRzRjOURjVXlhR2pzZEZvcEVQVmk4SVg0ek1GRnZRcE5JSXJvQjNINEVvWE96X2UtQUxJMGswYW1ZLQ?oc=5",
+   "fonte": "Motonline",
+   "ig": "motonline",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "motonline.com.br",
+   "ts": "2026-12-01T21:07:40Z"
+  },
+  {
+   "titulo": "First words on a new era of MotoGP",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPazRJZ05WRUZnOWNSM2M5TktqU3F1Tk5fd2JIZDFqVU1TRmp3S3dwdGZjUnFUeUZSb3U4cVMzbFZTQmVueFpoUkZvRGtnY1BwWElnMTJrVFJSSHA4b0NVT2VtTUxka3dRQmdnSlpnWXNiU0dwZEswRTRkdDZTY1h5NkJ6aWZRcW5mREg5TWh0UQ?oc=5",
+   "fonte": "MotoGP",
+   "ig": "motogp",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "motogp.com",
+   "ts": "2026-12-01T19:28:00Z"
+  },
+  {
+   "titulo": "Quartararo fastest on Honda debut as MotoGP makes 850cc history",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRXN1WFhVbGdrc1hJNzQwbUxPODNzeGZ0bTdzcVlHSEo3d0M0SXM3RENCUDZ5WGh0NFZPOF9MUGFzREVXWGJqV25yd01qOXZnV2VDZGRSRmlXR005b015YzltYmhCOTNJVWF6SFV3VFNOTDB6bEZBcVVhMUdFM2twcWVScmNwV2FyN2hvYlNyTDhuLUZVWUdFaFZYeDdTNXhjRy1xUkNTX0pvNXZlelZhaUNqNA?oc=5",
+   "fonte": "MotoGP",
+   "ig": "motogp",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "motogp.com",
+   "ts": "2026-12-01T19:07:05Z"
+  },
+  {
+   "titulo": "Ducati has not contacted riders to replace Marc Marquez, says team boss",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVdBZmNQWTRTT3dyb05MWTRCWG5OdVJnYXdBOGxEazc0VDlvVDB3UndFNTRhM0tqSVdEdUhFeUZnczVNX1dMVDgzMTFLR1JaVVJfZGs3dkljR2wwZllzVkpmOFFTNHdZS29aQmVmdUtPNzFyZWlseUpyX28yRk0tYlFHT1dOYTNienFxY2NKMDRZV0tSVHE0eXZ2WVZjcTVhaF9YSXlGcGxZdw?oc=5",
+   "fonte": "Motorsport.com",
+   "ig": "motorsportcom",
+   "escopo": "Global",
+   "tier": "Generalista",
+   "dominio": "motorsport.com",
+   "ts": "2026-12-01T18:04:11Z"
+  },
+  {
+   "titulo": "PICTURES: 2026 Valencia MotoGP Test",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbzNqLTB3dDBMbkxadVNzekI5aXhIeU9BYzllTXVLZUdoOWJTTmNSSzg1MHpfbk9fM3BGVGtKR2F3ZGNTRmlQZ3JwUU5rOG11WGZ2cFNrVk11S1RfRHNDNFJUMFc1UG1lX1dJZ21YbFVsS2Vxdzl2eXpmUU9VQlZqdUVQTl8?oc=5",
+   "fonte": "Crash MotoGP",
+   "ig": "crashmotogp_",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "crash.net",
+   "ts": "2026-12-01T17:41:14Z"
+  },
+  {
+   "titulo": "Tardozzi on Acosta's first day and Marc Marquez's replacement",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTHNiREFUWEJrQjVsM0U0YjZiRUNNRzJlSjBTaEt5clNraTBUeFl3QmJjUmNmclplZGt3dXN4ZGdjUHUteDBnRW8wUlh0aFBQcDlod0syRWdZOHl4Y2NNRE4xOExvRW9TN2QzRDFyWHdtRjdOeHpZRDJiV0J2ZldVQ2lvYmRuNzhBX2l1UTk2NGlScEpGcmRodkcwNTRJMUZVYWVvMzN2S2Y3a1JSbDNsQw?oc=5",
+   "fonte": "MotoGP",
+   "ig": "motogp",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "motogp.com",
+   "ts": "2026-12-01T17:39:00Z"
+  },
+  {
+   "titulo": "2026 Valencia MotoGP Test Results: First official 850cc lap times",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdGJEWE94alVKN1FBX01yQWhLQzRGMzNTSTI0NzlJSUxTZ1lJZ0ZLTEVfVDdkdVFsVE9pVmZYUzZnZENKQ3pXa2F6ajJCbXgyU2RfX1pPemhqSXZEam5tRzFUNHQxLUM5Q0g1ZUtKNkMzeUZNMXVNNTVCbTZvNnctZE5ncVk0NHJ3dFNmenNCVmRJM2pSam1mOUdoRHNqZXdqQWtNYmJUVU1hQUhOUXk5M084OVBtYmNwSDJv?oc=5",
+   "fonte": "Crash MotoGP",
+   "ig": "crashmotogp_",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "crash.net",
+   "ts": "2026-12-01T17:26:27Z"
+  },
+  {
+   "titulo": "Cafe racer, bobber and scrambler motorcycles",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM0UwOV9FSWdyNGVJUzZxc2tBbEV5bzZxRVdPRzZIUlBud1AxR1NNUml1UUowRHBvd0YwdHhOVmMwdVF4MlE0NUdlRGtNNVlmQkdjYlpiUnFUTHF1M1pUWEdnYllwTVltMGgyTWZwXzJKYjhvbktxUkllVU5EaWxRVmdOX2NhWTc3NkVqWjNoc0Zfc2JhOG1VaDh5UUc3c19JLU5tNUJBbEdtRXhvRlZjcUFEbkliV1BYNUhDS3kzVlBIV1JiQ29YSkx6Rl9scDFoeURhcXB3eVY?oc=5",
+   "fonte": "Bike EXIF",
+   "ig": "bikeexif",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "bikeexif.com",
+   "ts": "2026-12-01T17:25:34Z"
+  },
+  {
+   "titulo": "GP Pirelli leva a Super Final do MOTO1000GP a Goiânia neste fim de semana",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGVnLTJsQ3FqUTlLTTR1YWxxcHQwdlNwV09rMkZYckFGb0tZS0s2Znc5NEY4elpSRzB6T1ZyS2ZaTG96TVluVDRIbmdxS0pWM3ItZ29NTGh4TURiZHZ0VTZFNjlTX3dhVHVOUl9WbkdkSVlUeF9sZDRHbXctZFNhNWJjN1UwR0NkV2tfTUlNYW1mZGNrSVFpTXV3?oc=5",
+   "fonte": "MOTO1000GP",
+   "ig": "moto1000gp",
+   "escopo": "Brasil",
+   "tier": "Corrida",
+   "dominio": "m1gp.com.br",
+   "ts": "2026-12-01T17:14:00Z"
+  },
+  {
+   "titulo": "Unknown Utah, Finding Hidden Gems in the Beehive State",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYmZWYUs3eWJlcDc3RFV6V1VIVmhEMmhULVNYS1ZuYXdKUE05MlNudXZWT1J3azRSTkhWeXNHc3BVY0J0LXFuazJwN1Y1Nnlfa0d4OGhTVUFpT0dGZXEzZG5zWGZyMjZKdTNwNzZYbHdpMFZSckhGb1JOMlNYMFRodUt6NV8zT0U?oc=5",
+   "fonte": "Rider Magazine",
+   "ig": "ridermag",
+   "escopo": "Global",
+   "tier": "Generalista",
+   "dominio": "ridermagazine.com",
+   "ts": "2026-12-01T17:10:00Z"
+  },
+  {
+   "titulo": "Fabio Quartararo tops Valencia test on Honda debut as MotoGP’s new 850cc era begins",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaXM1NUIzWWFiaVNHRFJGWlZ2LW1pWTFJTi1PZ05VcERSUGtYb3Mtd0FmUklBMEw0X09pbWVuLXR6dGlfUC1rNXlSS1RTQlJrX29BMjNWcFF0Wm43R1Znd3czLTB1QjZSck1SWmVIUTVpNzItSWtqZUhveUxOQ1JIVGt5amZfT0RNZk9GM3NVZjVMdXdYMngybHdoU2hIS3RsWUh5a2ZBZWVOUnR1b3pReTM4R25wU1pOS1RrS1JiNW9iLURsY0QxX3ZZWQ?oc=5",
+   "fonte": "Motorsport.com",
+   "ig": "motorsportcom",
+   "escopo": "Global",
+   "tier": "Generalista",
+   "dominio": "motorsport.com",
+   "ts": "2026-12-01T17:04:13Z"
+  },
+  {
+   "titulo": "MotoGP and teams meet in Valencia to discuss long term vision",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLU5QaW15dUFubk1rX1I2aVI0dVU2UGdPcGpSYk8xSl9nRnNpSmY0N0RhcGV5cVdIbmJKQlVzdUxKVmEtT3d0ZERTblo1OXh6Q3JnaFhRcWFKRWhkaGZuejNleUNEel82ako5Y09Yd1pkTVk3aE14TUt2T245dEluVU1WcW9sUUJUUWZXcXJiYll0cUZrSWRJWkR0bU1scnFVVmJ3cjJteVNocXE1NHJhdQ?oc=5",
+   "fonte": "MotoGP",
+   "ig": "motogp",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "motogp.com",
+   "ts": "2026-12-01T16:43:47Z"
+  },
+  {
+   "titulo": "Quartararo tops MotoGP 2027 test on his Honda debut",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbldMWUhnVzBmLW0tM1BKbDEtaGlhQ0g0THEwSDduSHhibkpsaFpEZ25XVXRJQmJKQTJOSDJpRlRIX0pHNW1OYmd5MWRoVjdWcVRsOUlLV01UUXJpOFVzS3ZWV3FFdXVKRmk0bHhHdFllRkt4N2FhYkpLemk2ZHJoSk5fYmphXy1HSzZ2Yg?oc=5",
+   "fonte": "The Race MotoGP",
+   "ig": "theracemoto",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "the-race.com",
+   "ts": "2026-12-01T16:11:29Z"
+  },
+  {
+   "titulo": "New Honda rider tops first official 850cc MotoGP test at Valencia",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1p3N0VkMTVhU0ZXd2VGOV9FMkVlS2NKNWY4NkpiUWRRaDBSbmFtbHZNNjl1ZUVyekhPOHB2TkN4Nk5sN3dzWk1MX1loN3BGb2RfMDQ0TlB4Y1NYUHNpaFdWbHgxSWloMXI3Z1d2V3VJNWNOMC1Jb2JKLTY4UHBxVFBiRHNZZDZEbWJ1VDctVnVEVENXbk93?oc=5",
+   "fonte": "Visordown",
+   "ig": "visordown",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "visordown.com",
+   "ts": "2026-12-01T16:09:29Z"
+  },
+  {
+   "titulo": "Kimi Antonelli’s hopes of racing alongside Max Verstappen addressed by Toto Wolff",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMlJJOHZJWUJnRnA5US1iSVd0c2E2M201UFVuQXpCMmhwX3huV3BrQno0d0pFWEs5bGttYVhxMjdYSmRvTm5HN2luVkhvSHZrbWdPSy1BY3pKb1dzRW5wTEJXUE8ydDJSVldSS0FfemNlWDJNcVBsLVZVbklsLUdvemRaQ1NTQ3NPZVZaNzB2MF9UbHJrRTlCNUNwWjJackNYTmlETE53TEwtaFRxV2F6U2d5b0w?oc=5",
+   "fonte": "Crash MotoGP",
+   "ig": "crashmotogp_",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "crash.net",
+   "ts": "2026-12-01T16:00:00Z"
+  },
+  {
+   "titulo": "Fabio Quartararo tops Valencia MotoGP test on Honda debut, Marc Marquez fifth",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTG5aUXZ3LTEwY25ubXZzTWRNMXRCNnpIMElQa3hEUDdWU09fZXhtYkp3bHBOWlJ0RjlrSTY3VmhSOFdyZUU2ZFpYNFJQTDdXalBMMUg1ZEE3b0VQS3pOVW91bEtqNWhObkhNNlFjMlFCQkR1MVhFMFNaeHg1QzJBczVaSkp4NjA4NEFtd3VHcnFsd0w1RzdJMDNlcmNtbXdyNHlWT1BFd0RuVU5WVlFDRWVkaTJXZ19O?oc=5",
+   "fonte": "Crash MotoGP",
+   "ig": "crashmotogp_",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "crash.net",
+   "ts": "2026-12-01T15:57:25Z"
+  },
+  {
+   "titulo": "Motorcycle News, Reviews and How-Tos for Enthusiasts | RideApart",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE41UU5hQUJnMV9yeVFCWlRMbW5nY2diZUpyemltd3FoYzFIbG9Id1UtZHQzb2VDSk5LVHBDdE9idw?oc=5",
+   "fonte": "RideApart",
+   "ig": "rideapart",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "rideapart.com",
+   "ts": "2026-12-01T15:56:45Z"
+  },
+  {
+   "titulo": "Cycle News 2026 Issue 48 December 1",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HTG1TZm5hRDdTNUVIYXVpOUpwSFRULUxFR0dFTElIbElzV3RJck84Tm5oRUlnY3lncUpfcjBRMG5iOWdHZXpmUDJjSlpGdHUxZjR1ZlJ3?oc=5",
+   "fonte": "Cycle News",
+   "ig": "",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "cyclenews.com",
+   "ts": "2026-12-01T15:45:53Z"
+  },
+  {
+   "titulo": "Cycle News 2026 Issue 48 December 1",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PM0xCb1gxTDZNNjFQRm9ldG96QWlGbEs4U1NVMC1aV0JXTU9Hei1NallNOUlzZVI5RmNCNXR1V0sxNzhNbXkzemRiWFA4SHZOWlJGNzVR?oc=5",
+   "fonte": "Cycle News",
+   "ig": "",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "cyclenews.com",
+   "ts": "2026-12-01T15:37:55Z"
+  },
+  {
+   "titulo": "Blusões Bering Tanaga e Lady Tanaga: versatilidade para o ano inteiro",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYVVtLXc3Yy0tQVlUdFdLY2RxeTR3eVFyMEhSSHRGTWtNNzA3LTRuYzNsOFh1SFIzV0VXaDJxazNBaHBVTTh6RnpLSFRFdFNOSlRfRncxUWNnaDhNX09CX0pDcW1hRGdsdjFTTFJfSXk0dTdBWjFHa2c2RG02UDgzZnFRLUhSd0RnUmgxb2hnWm1UUGo1cVhaNXNUMllXcUUwWkdiNnZMTlQ4Z3cwWlZhanM3TUFKNld1Z1hwZl9IX0lJeFRzekRUc3hrTnd1Mkstb1lVQnE1WGlKTHlHSVcxWFAwdWk3bzg?oc=5",
+   "fonte": "AndarDeMoto Brasil",
+   "ig": "andardemoto",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "andardemoto.com.br",
+   "ts": "2026-12-01T15:30:00Z"
+  },
+  {
+   "titulo": "Ducati: “No decision” on Marc Marquez’s replacement at Valencia",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONkhZYzMwdENyRUJZektFQ3NVMDhfdy1WSnZPNFFuYlhCYlV1LVRLdDdpWkJJelJzMFFiZFdJX3ZjSEszRlFzYUYwSEl6VWJJY2V5MVVPN0ZtXzJ2cmx3cHFiLVNGcklEeEJFMzZxbm80MHZPZUdDS0J2bVFrWXJhZ01vYVNUZUNkdmxGeDNxUDc3a1RYN2trSTMyamRYZw?oc=5",
+   "fonte": "Crash MotoGP",
+   "ig": "crashmotogp_",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "crash.net",
+   "ts": "2026-12-01T15:25:09Z"
+  },
+  {
+   "titulo": "Raul Fernandez to replace retiring Marc Marquez at Ducati?",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2habC1SV2loRk5Pb1F3S0hJWmVCbGxPaGRtU01LQ1NMNlJJR3lyM2p5OVFTT2ctY2pod21ScFMwaGxDMkF0Q0FSdVlhVTQwbE0wQjRlOEViYXFETlBXYmRmdVdyNjc3Rlg1dURNRUtncWpBbmRVOXVCS0ZnTGlwVXF3YnZwRW9uUE90WExxb3M4YnFVOTNyUDlFTmVYa0lRdnd1LW9hREQweUo4eTlnc3hTYlFDWlEwZS1MQkJn?oc=5",
+   "fonte": "Motorsport.com",
+   "ig": "motorsportcom",
+   "escopo": "Global",
+   "tier": "Generalista",
+   "dominio": "motorsport.com",
+   "ts": "2026-12-01T15:06:54Z"
+  },
+  {
+   "titulo": "Ducati’s search for Marc Marquez MotoGP replacement takes unexpected turn",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObGV5Y3hOYTZhV0E5Tm5mNlNWbWk0YjdzT3FTa1dkZ2JWVlRmb21xbHlMbXlNTWxTQ09PSzFmTTJENFBhbVFzSWlGU2w3TzBxbUxOaE9PdnpvaE5RbDEzLVExZnhTeUpQekVsT2ZBNVp6YW16NElqajVZNWwwMy13REU5cUpLbUxxd1l2dmZRVV9NWGlHR1BHbHZ2TkF6Skdk?oc=5",
+   "fonte": "Visordown",
+   "ig": "visordown",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "visordown.com",
+   "ts": "2026-12-01T14:39:56Z"
+  },
+  {
+   "titulo": "Pirelli explains stance on asymmetric MotoGP tyres",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFhiWkF2c1dsbjdOTTZYMGlGbk1hV0VwYXZVU1NQNndpcDFmazNaMDlyV012THRMeFJ0ejkwcEppNjNLRnZjeXZ4cXl0NW9JWi03VkQ5Nms0M0dFUDFEdUF6S09mWk9WcHgzdmFHRmtmZy1USWlsUHVhS0RVYkJrbFJRMVA3RjdHU2R1ZDI5LS1qXzdfX1E?oc=5",
+   "fonte": "Crash MotoGP",
+   "ig": "crashmotogp_",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "crash.net",
+   "ts": "2026-12-01T14:30:09Z"
+  },
+  {
+   "titulo": "Conheça quais os pneus que vão equipar as maquinas no MotoGP 2027",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTkRKSWZFZzA4YWdGdGZ5Z1BBVDBDREZjT3cxdEVZdlZQMVNOZWJNSms5T1ZBWWc2R2NtTnplU20yRzBJZnViS0FrNmVaVmRQd2Npa0FtLURzTVFMMURhUTlqeVVzblFXVFFuRWktcG8yakNFRHNyVlhOUTg1bFdnbE54bEtqVS1ZNXRmRy15MmVycHpUMFhrNVpWVGRhcTltUjRWZ1JOQm5vWS1iUEdGdnptcDPSAbMBQVVfeXFMTk9YTlN1d3o4TVdjMDdud0ZpaFlZU2ZwT05zbEE4UVlyNm02bUJJeDVZZkpHWnRUbWtsT3R2WENhUTVYZ2R0T1pfQnMtSzVzVkVTWHFlaktaem5QLUkzbnAtd25uYjNVNWRaMk83SlhWMmJjdkdqZzNmRE1lTGZISmRGNjk1YUVyT0ZWMWFPeWliQlpUcFFFdnEyUWxXZW1ZVGNMc2JVVDRJbkxxb2pNcGcybFE?oc=5",
+   "fonte": "MOTO.com.br",
+   "ig": "moto.com.br",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "moto.com.br",
+   "ts": "2026-12-01T14:23:25Z"
+  },
+  {
+   "titulo": "Marc Márquez claims the MotoGP World Title. Ducati makes history with its fifth consecutive Riders' Title",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWTZKZ19CZmxPV01NUHU5TGE5bXBEblNJOU1pNTRGSGRnYTk0bHZ4eDZ1WXoxZVpiWmZrU083QVVVRWpIeG93S05yNGFJM0VIZXdDNnhhRC1CNUtwd3BHVUtRM094TEtBSU4tcno1R2ZyM0lqS1BGcURDb3JNMEotcXpmbWNzU183blJOcFhtVnBNd0tTREVxNEhKbHJIX3BYR3lSNmZBMXNSWS14bFhwdHdhLUQ2SUxrSXJ2bjRhcHJ6NkhzUWxURHVJYmFEZ1VBSzVV?oc=5",
+   "fonte": "Ducati Corse",
+   "ig": "ducaticorse",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "ducati.com",
+   "ts": "2026-12-01T14:08:45Z"
+  },
+  {
+   "titulo": "Honda Motos e Uber firmam parceria para ampliar ações de educação e segurança no trânsito",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVEdxTTRUTEtlVmJ4TTBtUDR4VUJTZWRuX3NPVzYwdDNkXzdzM0E4X1FXWUFzZkpwLW1TNUYwQk85T1FHSjhHcDFWSC1nNTU0UXpVanpSWXlSclZQMkFZeFJIR0JNbDk2WmtjZF9kY01pdzlNeDlmdHplbF9helFqYVBVbFJOcmw2VFVZcGtuMnJKWDh4SkNWVkVjTG1kc3p5TVQwYkV3c1NWem5zb2RfX0RtdnQ5bWYyTDRJ?oc=5",
+   "fonte": "Revista Moto Adventure",
+   "ig": "revistamotoadventure",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "motoadventure.com.br",
+   "ts": "2026-12-01T13:52:48Z"
+  },
+  {
+   "titulo": "OnlyFans Is Leaving Motorcycle Racing",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTVAzeFhYWEtUanpVRkZJOWtWTEVzcVpoTnJVc0dhQUJjRlhZajBFd3lpNFNlNUhsd0xQeVdieHYxaXY4bzJnSXdoNHFDZG90bndrMkVQbXRwblZETVJJWDB0ekV2Y2k4YmV1Y0NRNE9sLW5seVhQeEctRzhnRmxpRUIwVjYxZG1QWUg3QzhSMnBHcmpZaGY5ODdXZFZ5REF4UUVENDVSMjg?oc=5",
+   "fonte": "RideApart",
+   "ig": "rideapart",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "rideapart.com",
+   "ts": "2026-12-01T13:50:00Z"
+  },
+  {
+   "titulo": "Recall da Honda nos modelos CRF 250 R/RX e CRF 450 R/RX",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZEo5ekl1N0JqQ1dFMk9QMFFHYU9YSW9jSkRldjR5V2dRR3ZCZFlKTmlPTGdMWWFhZUdrZmxzWl8zVVJEM2xCUl9STDZjRGV6YXI0T1BqSjJzdFVjek0wbDNsQ0NpZ0Z3ZDBlSmJUMzlTOGE3VHZ6blhtVmtRbTk4dC1PTk1XYTdYVHV5cjFCTjNJZzZoYndwcW1aN1c1QVZQWjUybVpIWmVCSGF5X3lJatIBrwFBVV95cUxOVGhuZ1lsem9aakMzQTFyUzJLZTFINmFQZFNpV3RWOXJ6ZGY5M2Q4T2kzcEppUUYtMWpXVlN6Rl9vNzE5NHl3NHFoSnRmdnVRMWdXVFVHZXYtWTg1MXhEcVFQaDE2QkRoREZqaFQtLVJRbzUzTzdYalI4NEtlaFRqdnIyQWY1T1lKY3FWWXdQTjVjZjRHVkFmaUsxX2EyQVJfQjdUZnpfTFNHTjQ5aVJj?oc=5",
+   "fonte": "MOTO.com.br",
+   "ig": "moto.com.br",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "moto.com.br",
+   "ts": "2026-12-01T13:48:39Z"
+  },
+  {
+   "titulo": "Pecco Bagnaia's defiant first words as an Aprilia MotoGP rider",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbW9NeWVTYy1FRi1YWFo5WDk4RmlWQVlsTjJWdUxRejZEZHVsX2RXS0p6S0MtVnNvTjVyeXBVVnJ6M3J6M3B5MEVIQ0pQTzRuNnd5SWdSSHBkaEJPQm5ReUpTNVg0OVpTY2F5WEVYUWdrLWZ1VXVvVThVUEFVeDctRUFvaU5WMnZoVUFtVlJ0dDd0YmVaT1NnRXZ6UUc5VDNq?oc=5",
+   "fonte": "Crash MotoGP",
+   "ig": "crashmotogp_",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "crash.net",
+   "ts": "2026-12-01T13:20:57Z"
+  },
+  {
+   "titulo": "Yamaha R15 ganha conectividade e novas cores para 2027",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWDlfUEdsVVFwWTR5bFFpOHNXSGRNdDN5YUNHWVI3dnhFX2lqQ0EybXhndFUxY2hhOEdDeGVXSG1FOGRtLUNGUWlzbTQzaXc0RTcwYUZSTV9xanBUUWR2MWdSTXRTRWxEZ1prQWVxS1NSOWFra2V5eTZMc2ljTmhJSw?oc=5",
+   "fonte": "Motonline",
+   "ig": "motonline",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "motonline.com.br",
+   "ts": "2026-12-01T13:09:55Z"
+  },
+  {
+   "titulo": "Raul Fernandez in shock Ducati link to replace Marc Marquez",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUTVON2FMYnR5MWNQQ1pqWnNLV3VkU2hGei05YkZUUU5SSnJkT3pXdVliVEtPZTdVa1BFTEJ3dlpOTnpMLWRmYzAzVUNUX2todkJfMHZFUmNCNmgzQkx3T0JQQkJSZ01rS0ZkSXdGR3VIZlplTEpBRmlPTm0tUXlZdDQyQWF4b3hUcU9KREJpVm82XzRtaHRJVEN3WnJpdw?oc=5",
+   "fonte": "Crash MotoGP",
+   "ig": "crashmotogp_",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "crash.net",
+   "ts": "2026-12-01T13:09:54Z"
+  },
+  {
+   "titulo": "How MotoGP can move on after Marquez's shock retirement",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc1Z1UE1OY2ZrdDdjTDRMdjY1aEpMdDYtR000SFZLakNfS0ZwTTFYakZXYm9YUTc4NzVaQUJFUlZqNlducVF3aXRlUllSbmhZZlRIRjVsWnBZcmpodUhsdnVyR1hXdm5EWjZtNWhTV25acjdPbXJIUkQwZEYtZXNweHZobGVJVW1CQnpwcEo3WHpNWTZ6WFBNNTR1VHRYV21mN2VsUQ?oc=5",
+   "fonte": "Autosport",
+   "ig": "autosport",
+   "escopo": "Global",
+   "tier": "Generalista",
+   "dominio": "autosport.com",
+   "ts": "2026-12-01T13:09:10Z"
+  },
+  {
+   "titulo": "Fabio Quartararo’s first impression of Honda MotoGP bike revealed",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaFpQUkV0bUtOUkp0cGVNZWtUMlBSUldrdmx1dFpaNzhDSlRYdTJzOXVud3d6ZzYwdW5YSDcxWmF5Z3BHa2RlT2NJZDhhM2JrM2VFT0ttd3c5N2MwQUFWcHZIaDQ3SkMtNGgzQlVuNENLbmtoNDhDMGJta0RPUzNpZXhpVGFFSmk1VmFPdTh6YkJFYk5vTmN1azdhRnZSejEybXpGSkJmZDU?oc=5",
+   "fonte": "Crash MotoGP",
+   "ig": "crashmotogp_",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "crash.net",
+   "ts": "2026-12-01T12:19:52Z"
+  },
+  {
+   "titulo": "First look at new 850cc MotoGP bikes as Marc Marquez returns",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRHN0N25acXJPd0p0VkFGWkxpVkRuNEM0eERVajlJYXA1c0hyMVBHZ0dmWjFhSFJWY1J5TXpaTlJJVjZzREFzQnd3M0pnSU9rMjMtd3daUEJ6RUNMMC1HcWhSTGw5VmhBa21kR2NzODJ3QUIyUmVBbDhrbGxLVl94MG1nLXBRUThhZnBQaHdR?oc=5",
+   "fonte": "Visordown",
+   "ig": "visordown",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "visordown.com",
+   "ts": "2026-12-01T11:38:29Z"
+  },
+  {
+   "titulo": "Trackhouse will resist reported Ducati move for Fernandez",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1Jid2Y5c2pMN0VjSTN4aDBWRDBYcW03cmdOeWZVOGV6LVRXb3FQZUdoclpCRW82NDN2OWN4UVNMbURQQzB1ZXlFUjJBMWhULUxSUy1JNEpIaVhoR3NXS1Y1ZDFGRGhpUkVILUFMbFhBcXNTSjc2UWZ2RFdIMjRpLWtLYWFERTBOUzNIOG50a3dTajVv?oc=5",
+   "fonte": "The Race MotoGP",
+   "ig": "theracemoto",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "the-race.com",
+   "ts": "2026-12-01T11:35:57Z"
+  },
+  {
+   "titulo": "First images of Marc Marquez aboard 850cc Ducati in final MotoGP appearance",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQnk3QXlLSzhNNXNrWlhmTG83TG5SRzVIUTI0X09OS3pCTnNNc2pEdWplcnhyRTZLYkszTGZCeWZQMVFJQlhGNlJBWjlVRVdtTG1XQy10VzN2dDdyQzNyc1hqYzlHYlVzbDBNLXNnZWZvQXdNWThEb1BkVFVqalhqT05RdUVqc2ZJX0Nsd2FYOFV0VnhmS3hpRGFRdUllenBWMDBIdzBBcnBDc3JqVjdCOGJOSXdaMTJzOVhlT3cya0hvQQ?oc=5",
+   "fonte": "Motorsport.com",
+   "ig": "motorsportcom",
+   "escopo": "Global",
+   "tier": "Generalista",
+   "dominio": "motorsport.com",
+   "ts": "2026-12-01T11:19:06Z"
+  },
+  {
+   "titulo": "Yamaha R15 ABS Connected 2027: Preço, Consumo, Novidades E Ficha Técnica",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53UVIwSVlhYlR2anRIMDJHOWRDa3V2UzZOdkw0dTROYWgzRGttQVdSUjNGQ1IzU0JoSHZ3aXN0OTB6VmpCZjRmSklaVnhldWdzUlAybGktYzV2MExwYjVSTzRneGR1Nmlya3NfcVV3NDFIUExFbl9Va1l5QWY?oc=5",
+   "fonte": "MotoRede",
+   "ig": "motorede",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "motorede.com.br",
+   "ts": "2026-12-01T11:00:18Z"
+  },
+  {
+   "titulo": "Highly-anticipated Valencia test kickstarts MotoGP's 850cc era",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNGF4NUlkUjFtU253WW1ObHlQdWFaeVFYWUZXSE9zZFBFMllWOG1PdnNyaEdfai1SaW15R2pxMWo2U3NLRUNrQVFWUm9UaWc4R3VqMDhfTnBuSGg1UjdXR04xdXZWbk1Ocm9xZDNSRUo0czdCTFFfNG53OUhUWHhxNVcyOU44N2Z0M1Npd0lMdjE?oc=5",
+   "fonte": "Autosport",
+   "ig": "autosport",
+   "escopo": "Global",
+   "tier": "Generalista",
+   "dominio": "autosport.com",
+   "ts": "2026-12-01T10:47:49Z"
+  },
+  {
+   "titulo": "Honda XL750 Transalp gets wave of new colours for 2027",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnIzWDhaY19DazJVRkFkUkxTNXdvNUdtOTU4Qm55SlRkVFAwMDhBakg2dTVfc04zWUgxc0pyel9XRFEycEV6RElIQlA4SzBkS0FEM0o3ZHJWUTFCUThuSXAxLVFSNk5TSXhtd0dkWkhwWGpkTGhMUGJYRkFULXpseXRhNWY?oc=5",
+   "fonte": "Visordown",
+   "ig": "visordown",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "visordown.com",
+   "ts": "2026-12-01T10:42:24Z"
+  },
+  {
+   "titulo": "MotoGP, Bagnaia: \"I really want to kick everyone's arse with Aprilia\"",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlVzWS1tZXJtU0VSbDFJSXRNNHI4bEVCUGQwaFlIRTRHVHR4SlZGbWlJSkNQNGpoRzIyRE56bkRuRHB4SW1nZXFhaEZERlU5V0NjMjQ2LXR1WWtUSjRwN19HeElRdzl5aE1hbnJ0dDA1X1NEeFZVcVBabGRDdUhjOWN3YzBTWXMxQXlNcFR1Q3ZXWllVVndfaEF5YjV6NEMwU1ZHN2hvU20?oc=5",
+   "fonte": "GPOne",
+   "ig": "gponedotcom",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "gpone.com",
+   "ts": "2026-12-01T10:18:10Z"
+  },
+  {
+   "titulo": "Kawasaki's robot revolution could have a rather uncomfortable human cost",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSVJfM1g2Z2k0R0Q0Sm1sTFFHc1ZmM2RYRWhaVG9JOHdaTkx4U2s0OEtxa0VzNEgzUkJmZXc4UmxRYVNVV3RWU2JXTU50MGhrZmV3N3Zkd3FJVklGaTNMZWo0X0toMkYyZlRHNGRlZVNPMVRVc09QTENsUUdjYzFGTWNJZnZmU21pTDg4NlhsblQzMC01YW9QRUlBMUZPMWg5RlE?oc=5",
+   "fonte": "Visordown",
+   "ig": "visordown",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "visordown.com",
+   "ts": "2026-12-01T10:08:45Z"
+  },
+  {
+   "titulo": "Colton Herta receives public apology from Will Buxton after brutal criticism",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVS1lYzBwNXVZUFJkR3libmJ6V2ZNTnExRm9mWmtQQjBlWUZqdmNHcFpyRTJ6LWdtUXNpT0lKVHg0Y3ZpS2FHRTdmMVNKMVVablhoWk9TcEZIbmZTVW9wTGtlSkp5dWNkUmhIWktqU093cjMyNE9PMGRvYXJqaGNrbjgwa2Q2ZnlRbXk1SXFlYzVqRWNydGUwYXhaZHZWT2oxT3JVak8zTDdGdUpKRFdERw?oc=5",
+   "fonte": "Crash MotoGP",
+   "ig": "crashmotogp_",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "crash.net",
+   "ts": "2026-12-01T09:40:00Z"
+  },
+  {
+   "titulo": "Janus boss reveals what went wrong as he outlines plan to save motorcycle brand",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZklITl9YWXVfOWFkRjhEa2RQSGltdjAxRlV3MjBXRGtBWlZtUVd4bm5YengxOUpfcWRWQWFERGtQSmI1VFpYMlRPbnRPSGQyYy1XNGVoRFVyQU1wUWtGTlNhWGNNeWZadFNyUEhyRTZpYWpQU0ltalpiYng4WUtXMEx1d3FPMmZGeWFmclF6WEF6Y05aeThwQ09SQ241VDlQaEhHeVlzYw?oc=5",
+   "fonte": "Visordown",
+   "ig": "visordown",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "visordown.com",
+   "ts": "2026-12-01T05:47:34Z"
+  },
+  {
+   "titulo": "Matteo Baiocco - stats, results and biography",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9iNU95dVVPUjRjbFEzYzdjTWJNc0RUN1hqS0lQbnBfNzdORXhNQllhbFhWdjNmZWx5Z3cySHdBVlJXVnMtbEt0MUZ3V0xmb25aQjRZY1N4MlVXMTFlNGt3aC1lZVo?oc=5",
+   "fonte": "WorldSBK (Superbike)",
+   "ig": "worldsbk",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "worldsbk.com",
+   "ts": "2026-12-01T05:16:53Z"
+  },
+  {
+   "titulo": "Motorcycle Sport & Bike Racing News | MotoGP, World Superbikes & More",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04Ml9pUHRmd1hBaDJ1dkF3UjlUN3dWdlN6ZHNlVmVOWUxoNTVvMXUyZzh2NU9xdzFVc3p1MzJFNV9UcEQwbGJ2R3JNYzg4dw?oc=5",
+   "fonte": "Motorcycle News (MCN)",
+   "ig": "motorcyclenews",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "motorcyclenews.com",
+   "ts": "2026-12-01T04:06:05Z"
+  },
+  {
+   "titulo": "Latest motorcycle news",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzcFM4SWpoWVdSa3RUUGNKUFIwNFhkaE4yS1FtMF9vN2xYWVdPSXpQeTQ0QldqZEMzTllaVFNoWEVFNnZGZWIxMHdMVjQ?oc=5",
+   "fonte": "Motorcycle News (MCN)",
+   "ig": "motorcyclenews",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "motorcyclenews.com",
+   "ts": "2026-12-01T03:52:08Z"
+  },
+  {
+   "titulo": "2026 Day in the Dirt Results",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NX3ZRYVFKbVUzWDRjSlE5azgweU10NkY2N2YyNkd4SHJuZFFPQW90aE1XTW1xcFdsVm9POEVucGppQlBzZ0s2eXN0bXdPeG9acV9HdTBFUWw5amxpWWx0eER4VGlPTUpSN0pneXBtZGlSQ2RUbEVrT3JjMA?oc=5",
+   "fonte": "Cycle News",
+   "ig": "",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "cyclenews.com",
+   "ts": "2026-12-01T02:31:45Z"
+  },
+  {
    "titulo": "BMW Motorrad amplia família F 900 GS com a chegada da versão Sport",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWNOYWJaQ3kxWEg1Mlg2dTRYT05RWHhfWVFfVlR6RzZMQnptVk9RbHFsNEhtc0U1SXV0OHhrQ1UtT3pYNVZvWTZLM3FJOTVVT3ppN2JaOHhCNDhPSDNKeGF5NVViZ1didGdudGVoM3V0WTR2c0RaUW1rSE12b2tvcWEtR1A3eHZBWVJnNGt1RFNXWE9GMC1saWpBMjR6eVhPeThFQ1dFSnQ0bERLX1RPeXA4YU9MQdIBtAFBVV95cUxPU2YxczFUMGhMVzh6M3V4VmhMZFo1S1lLWFZnRWNYakdGLXpDN1BjVXRieV82bnBJUmxURjdubFJ4YmVXX2VfSk40Uks4OGllZ19DZnF1dm1EOE5UNzJoVXpnZmp0V1ZDemhJdWJTVGtOcjMyVmJoY2RZb29DQnBGMWdlVUY0SXFkNVAtQUdqME1WNUpScFlFZ2NDQUxTVE1uc3gza3U1dEZoN2trWE45cU1kU3o?oc=5",
    "fonte": "MOTO.com.br",
@@ -417,17 +957,7 @@
    "escopo": "Brasil",
    "tier": "Brasil",
    "dominio": "moto.com.br",
-   "ts": "2026-12-01T02:23:25Z"
-  },
-  {
-   "titulo": "MotoGP Valencia Test LIVE: Follow the start of the 2027 era",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSjNjX05xUkJ5RU1nQ0Q1ZkR2cXdTS3dhSnczaHNBYUN6Rk9RNlFMWE1rM2tCd09waDJRUTZ4T1FVNFRKQktVLTlsUHU3bXNLUEV4MTNXSV9rSlFqT2E0a0xqVWFzbUJScXZ5eXhadEdrMlVBcnotMzh1N0RVUHZkTHd5LVVBUWZnYVJJTEtzcjZOVTBlZEp6MnBCWVoyaXhMblZQSG5xOXAwbzEt?oc=5",
-   "fonte": "MotoGP",
-   "ig": "motogp",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "motogp.com",
-   "ts": "2026-12-01T00:50:34Z"
+   "ts": "2026-12-01T02:23:26Z"
   },
   {
    "titulo": "Preço da Himalayan 750 revelado na Índia vira alerta no BR",
@@ -470,16 +1000,6 @@
    "ts": "2026-11-30T21:19:28Z"
   },
   {
-   "titulo": "Nova Dominar 400 é flagrada em testes (e terá painel TFT)",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UTFhUGRvYWRZZ2NqeFpieUpuSlhVeTRzaFF5VGNOOVdXWHdub29ISkJOQnFrakFXS1EyZW9yZnRzMkhKN04xd2dfRFBrQ2xuQk83Q0g5dnBHMEZHSm9DRXFSVkFDbUpZRXNzV2tKd2R5bE81X0wyOVpFaUI?oc=5",
-   "fonte": "Motonline",
-   "ig": "motonline",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "motonline.com.br",
-   "ts": "2026-11-30T21:07:33Z"
-  },
-  {
    "titulo": "SCOOTER TURBO? SYM CRIA UMA DAS MAXISCOOTERS MAIS OUSADAS DO MUNDO!",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNR1RYa3JsQTZla29vemU2RnUxeGpITTlqZW9IdUxEYUJhbWF0UEN0UTYteDJKbjg5SlBzNVhtam1ZNWxvMElKbFdZNXdqb0V0Y0RfUkJpSUpXZElacVpDRHUxM3JjQXhWUF9jQmM5eDRrQ3U4NXpSRkFFWkg1NUpRb293ckhXcFc3MlA2b2ZBdncyOGZrbjdWYlI3UQ?oc=5",
    "fonte": "Revista Moto Adventure",
@@ -488,26 +1008,6 @@
    "tier": "Brasil",
    "dominio": "motoadventure.com.br",
    "ts": "2026-11-30T19:58:49Z"
-  },
-  {
-   "titulo": "Ducati confirms Marc Marquez will ride in Valencia MotoGP test",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNczRkaTh0QWh1Q282dlhmeGFKVWVxY1ZpR1lGZEVoMnRnMDVaWXdWT1BaeFpLSnN3bkhUTGdWSVhPWUdOTFo5a05ycU9VT005a2QyS0d0dkZfc3JvUkVTRFF3a1VQdmJqc3VsN1NyUXY1TWtsYkxfZnN1ZlJHMzZOcDR1LVRibU1qaHB0LUxuTmZlWnJTOFY2U1l3c3JFOXFORXJwMHJn?oc=5",
-   "fonte": "Crash MotoGP",
-   "ig": "crashmotogp_",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "crash.net",
-   "ts": "2026-11-30T19:28:53Z"
-  },
-  {
-   "titulo": "Pedro Acosta gets anti-doping call on eve of Ducati MotoGP debut",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2ZIbFlka3phQWtpWWpab0FNZk1wbmxoU3B3bS04RDRzcE03T1JxQ2lhMkpfQjU0aTZySkR4VUk5QW5HYUJxQ1lJS25BdXdXSkViUVNMTEItNU1kUE5HLU1WNVMwYi1DTnNzQTJMS28wNzR6ZHJZY1ZrYk9WdW1LV2t3di11Yjh5RXprb2dCdVpIUl81NkNneF9pYk54LXpJOTl3Ug?oc=5",
-   "fonte": "Crash MotoGP",
-   "ig": "crashmotogp_",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "crash.net",
-   "ts": "2026-11-30T19:26:29Z"
   },
   {
    "titulo": "Capacete de Ouro MOTOCICLISMO: confira os vencedores de 2026",
@@ -520,14 +1020,14 @@
    "ts": "2026-11-30T18:55:58Z"
   },
   {
-   "titulo": "Marc Márquez claims the MotoGP World Title. Ducati makes history with its fifth consecutive Riders' Title",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWTZKZ19CZmxPV01NUHU5TGE5bXBEblNJOU1pNTRGSGRnYTk0bHZ4eDZ1WXoxZVpiWmZrU083QVVVRWpIeG93S05yNGFJM0VIZXdDNnhhRC1CNUtwd3BHVUtRM094TEtBSU4tcno1R2ZyM0lqS1BGcURDb3JNMEotcXpmbWNzU183blJOcFhtVnBNd0tTREVxNEhKbHJIX3BYR3lSNmZBMXNSWS14bFhwdHdhLUQ2SUxrSXJ2bjRhcHJ6NkhzUWxURHVJYmFEZ1VBSzVV?oc=5",
-   "fonte": "Ducati Corse",
-   "ig": "ducaticorse",
+   "titulo": "Valencia Test: Preparations for 2027 are well underway",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRDAwQmQ3NXZCQ1l3N1lrWWRnWUt6d1pYQmtXd2pEZkkzbWx1MXdVRDA4T3B5X3BBUkR3d2NlU01rQ0JLZjdNWXMweVhVWWFKN2dyRURSLVRyRVV4RmRqQW8zZnB0TWNpb1dTaGt2enhid2lEd2RuQ1JQMmowQmQ0U0dIS2VkQjIwS1dFQUFNbmVhTGoyVWVPbUVxbDR0TjVuSUJwSDJSYkQ?oc=5",
+   "fonte": "MotoGP",
+   "ig": "motogp",
    "escopo": "Global",
    "tier": "Corrida",
-   "dominio": "ducati.com",
-   "ts": "2026-11-30T18:53:09Z"
+   "dominio": "motogp.com",
+   "ts": "2026-11-30T17:51:00Z"
   },
   {
    "titulo": "Rising from the Fire, A Six-Hour Motorcycle Loop from Phoenix",
@@ -540,14 +1040,14 @@
    "ts": "2026-11-30T17:42:53Z"
   },
   {
-   "titulo": "Fabio Quartararo attempts “best burnout ever” on Yamaha MotoGP farewell",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR1g2ZlZwRUxfRzNpWGk1LUJ1SHphdC1sN2hveEs0Ny1PVmlGVk1hcTRHcGFrb1owTmJwd2NNUnduRktWQ0haNGdGdGxDT3E5bzlVMEVsR0RuMEFoS05fNFlONGtNZkVMRlVILWs3cXhhWmRRN0MxTC15Q2kwSG0zZkNwZkpVNUhRWDQzTVR1VTZjZlFpMEZUVGhTcHpQRW9wQkc0TVlYWERSWXJJWWUtQnBYT2w3dTJabHd5Nw?oc=5",
-   "fonte": "Crash MotoGP",
-   "ig": "crashmotogp_",
+   "titulo": "Twist and go fast! Here's a turbocharged scooter",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80d0JjWjFSRzktdExIV0NlbTYxVjhfVm1hdEJXZ2hSMWRLb21hblR4NXRKb3Jrbm9XM0U1WEQzbmVaS3RHUzc3LTJwQnRxUG82X2xxYzlGWFRXMEtoSWZ6MU5BQnpDQmUxbG1PWFBRbW5fbmxlZnRGM0pCNHo?oc=5",
+   "fonte": "Motorcycle News (MCN)",
+   "ig": "motorcyclenews",
    "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "crash.net",
-   "ts": "2026-11-30T17:30:59Z"
+   "tier": "Mundo",
+   "dominio": "motorcyclenews.com",
+   "ts": "2026-11-30T17:22:32Z"
   },
   {
    "titulo": "Marc Márquez and the Ducati Lenovo Team make a very positive start in Valencia. Marc tops the Practice timesheets, while Lecuona is nineteenth",
@@ -558,16 +1058,6 @@
    "tier": "Corrida",
    "dominio": "ducati.com",
    "ts": "2026-11-30T17:10:48Z"
-  },
-  {
-   "titulo": "Jorge Martin on Aprilia exit: ‘I will miss the people I wanted to kill last year’",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS08xU0RYYmhQbTNDQnFQUkFuT0tVR3pENWVHZ1FkMVNkQjFfU25ia1FHWkRuNFgxR0htd2E2RW12emZ0SUUwaF9wcUtDd3BmZEhKSGNGVzZQMk9reU1QckhwUmU3T2tqb1ZPLWtaX1VqLTlFVnFoLUtBb3NPREc5ME5BM3I5cjNkT1NORl9qT3hhYVozYzctWjl4Z3RoU0d5dlJHYUZKMGxMaUZVemQxbzRiYWtZZVQ2VEFGX1JrRmVGd1JKOFE?oc=5",
-   "fonte": "Motorsport.com",
-   "ig": "motorsportcom",
-   "escopo": "Global",
-   "tier": "Generalista",
-   "dominio": "motorsport.com",
-   "ts": "2026-11-30T17:05:24Z"
   },
   {
    "titulo": "Marc Marquez confirmed for Valencia Test",
@@ -590,26 +1080,6 @@
    "ts": "2026-11-30T16:56:02Z"
   },
   {
-   "titulo": "Marquez to test for Ducati two days after retirement",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMW9HV29xdW5DbmhoQ0tsQjd2dk1tLXZiQk1jQTZYcEZzWUxUSGx2cDl1NlNJYldBdzhtYXhmNlVXRVRCdW90OFRmNFhfQmhVZ0lycFdUZDZOOG5GSlBoN3hkZ19iV0ZYVUNvLVdvbFVxMXp6SHg5UlFGNEMzNDhDd1Z1cUh0SzNWTWpmRWl6U3J1cHc4U1o2ZA?oc=5",
-   "fonte": "The Race MotoGP",
-   "ig": "theracemoto",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "the-race.com",
-   "ts": "2026-11-30T16:40:09Z"
-  },
-  {
-   "titulo": "Pirelli's new MotoGP tyre range explained",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBtTkY5MVhvaWJIempZazZiZ3M4eFlseGlNSlF3dGdFRE1ScmpQbEdYemoxMTB0U0dQQ3FIREwxNFVfS0p1YVJveXMxaGVWTk1fUDVqN1VXNHdHSHl3ajBXZHJBZTR5UGFDY3UtcmF3RHFZSmhGVE1nanhPeGRpQQ?oc=5",
-   "fonte": "The Race MotoGP",
-   "ig": "theracemoto",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "the-race.com",
-   "ts": "2026-11-30T16:40:09Z"
-  },
-  {
    "titulo": "Valencia Test: How to follow the action!",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZmxzb1hQUkhuODVOQW5WMm9tV3lPZkpxYVlhZzVyVk43dmlCZkFyUnF3M1BydVJUeThwUEI2UldoaFctNVNhTm1EQnNJWTlqQ2N6UDVITEtFaFRJWnBFakNRWkFmaHQ1TFZvaWVCWUJHakQwRzhkSVExWFFISEcwZGhZd0ZKQXpiNjduUjFNRXJfdw?oc=5",
    "fonte": "MotoGP",
@@ -618,16 +1088,6 @@
    "tier": "Corrida",
    "dominio": "motogp.com",
    "ts": "2026-11-30T16:22:48Z"
-  },
-  {
-   "titulo": "New Honda boss to give “whatever it takes” to put Fabio Quartararo at MotoGP peak",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMHo5WXJvSDZVTlNDMUJxeUVHdkhBVXIzY2JQLUtETFpzNEhfYlhnSVhRWV9Kc04zZzdqa1R2UmJHZFNfYktSS0FNZ2RPSFRFcWEyOExJRTdFT1NaT09VYVBsVnItZ0gtUjNzZjR3LWZfNkZLeTlVVjdpbkUyTFVMZnljQ3lHcVdnWG5CWllSNzhXbnNDeGxOUUJ1aE9vdE1vSmxVMjVCMkswZmp3TU9uZzlJLS0?oc=5",
-   "fonte": "Crash MotoGP",
-   "ig": "crashmotogp_",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "crash.net",
-   "ts": "2026-11-30T15:37:06Z"
   },
   {
    "titulo": "VÍDEO: A Maior Família do Motocross Brasileiro: Jorge Balbi Jr. e Mariana Balbi",
@@ -670,6 +1130,16 @@
    "ts": "2026-11-30T13:59:00Z"
   },
   {
+   "titulo": "This Upstart Motorcycle Company's Next Big Thing Isn't A Superbike, It's An Electric Food Delivery Vehicle",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSk1DUlJVcGctN3prTnJXakFzNDZsVjhKdG9rTW8yTFFjbWdHR1RyaEFmemM5T1pJb2kzSHFSc0YyM2FGaTZmTVJ3RHRuSk5oc0JUVkRhdUZzeGhIeVJPWkg4M3hhSjF1VndWU1RHQTlLTXB4ZVRrSGlrOXFuVUJaMEplQ0VzU1hCSWZHR0ZrdFhjU28?oc=5",
+   "fonte": "RideApart",
+   "ig": "rideapart",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "rideapart.com",
+   "ts": "2026-11-30T13:48:00Z"
+  },
+  {
    "titulo": "Honda XRE190 2027 chega ao mercado com novos recursos de segurança",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXE1QzN6b29tT1c3MFdyMnZRZDNSV2lEZllGX2F4OWNtdDlpNnF1RDBPR2s1VTBLN05pa2Nza2ZVOFZ4TGFzc1d5bjYzeDlpeF84TEZZWWpHbks2QV9SZHZLUlctN0Q3WlNmZU9DSk5seHI2ZkZhWDJsRm53aXZxYWdiV1NnUHRTV0NHcXZWekdReXBHZlBXRnpqWHRyaU85MkJRdGE0ZW80ZkptTWY0cFFDdVpsbjlFVU03WnI5RVQ2Z9IBwAFBVV95cUxOZ21QdUZ2YUdrRWNrVlI3LXdncFA5ZlJtU2Y4NlhBQ3o0aDNOMXdCRU40OXFmSnFCa096d2o5WURaSnRUMndkNEhMbmZmelFhbFltejRKWURldVFYZ20wU3BLa3o1RDRrMWNUMG1oN0dCY0VjRDNwa2U4aF9EZERHTk1JWlpPWUlFblN2dEd0ZzRaVmVuQTBxcnlJeVhxRjRFLW1CUW9yQlZWaVpYREgtYWVIYWo5M3lraUl4N3l5eWg?oc=5",
    "fonte": "MOTO.com.br",
@@ -700,26 +1170,6 @@
    "ts": "2026-11-30T13:09:18Z"
   },
   {
-   "titulo": "The seismic repercussions of Marc Marquez’s MotoGP retirement",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRG84eC1JY0VaYXpLWl9ZakE4VWRQZ2tlN0JKTEJ0Y3Z2cFo3cG5acGZreGVFdWpGZ3VZUUR2ZHVYS0tGS3owa2dMMENUVmNWZnRaRW9HRkJpOFBJM1FTTE5ZY3NsNHI5LVgyaG83WDVDdU5tUWN2MlgtcHFQLVFSRk1kTUtDNDhpN3pTMU9CZ3Y2OGFhZHVhVHE2SmFjRXBXNWtsSw?oc=5",
-   "fonte": "Motorsport.com",
-   "ig": "motorsportcom",
-   "escopo": "Global",
-   "tier": "Generalista",
-   "dominio": "motorsport.com",
-   "ts": "2026-11-30T13:01:14Z"
-  },
-  {
-   "titulo": "The seismic repercussions of Marquez’s MotoGP retirement",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWMwVVVvOXBsc1c4bE0zTXhnM1Nla2RBRS0ySENXeXhyY0kyYWhfMFpfOFQwcEFkeEs1aHhuMXBySlpCR3V4YU5GMmhKVkQySkRNLVJaMV9fdjh6UkZoUDNFS1pSNUFwZ01YQk1vZmN2b3NLZ3B3OTlQc0N2SzctT0otQVViNzZGWEJKekI0N2VvcU9BQlNvem5fREFsVjhKeVpUTFp3?oc=5",
-   "fonte": "Autosport",
-   "ig": "autosport",
-   "escopo": "Global",
-   "tier": "Generalista",
-   "dominio": "autosport.com",
-   "ts": "2026-11-30T13:00:12Z"
-  },
-  {
    "titulo": "This Italian Two-Stroke Dirt Bike Was Built To Go Where Motorcycles Shouldn't",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZzIyS29JdEk3dnIwOVAzSWNtLUp3MUNoRVFrMGtIMEdmTVR3QUlGeklxaGR2YUZsc0hULTZnRk9oNFktS0lDMEZZZFpHcklGeURHRXJsandaTzNWX1lFLVo3dFRsRFFjMVBsY0R1amZOU0RCcHBDTEsyTWhDU2Qzb3prdWZVYTg2Z1VLYzVR?oc=5",
    "fonte": "RideApart",
@@ -740,44 +1190,14 @@
    "ts": "2026-11-30T12:11:01Z"
   },
   {
-   "titulo": "Jorge Martin to undergo surgery days after Yamaha MotoGP debut",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXJhSkdCUjdoeWZJRlhqdHdNS3BpdXlzMjhBT0ZlMmZoSWFydU9oN0syY3AwUjN2QmRVUXJBS0l6Z3RLblZ6dDBIWTBBNlZqUWFjeTZmTFRrOTh2OVAzbEllR0pINV9DdkhFcm9jdnIzbDQyeDJ4NlltS1ZuYTRHUGFrMnVBN0hyRXJjT2NoeUxsUy1HeDNkbWptTGF2YXcteEdUaHd3?oc=5",
-   "fonte": "Crash MotoGP",
-   "ig": "crashmotogp_",
+   "titulo": "MotoGP, Bagnaia can test the Aprilia at Valencia: doctors give the all-clear",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTDItdUN4SERvSk9HaUpKSTc0TTNvU05zU1UwMVhJNFYyZkg4Y2g4MGFZeHF0QzVmQm5sdldYLUxsYUQ0MXBYXzJTa1RqYUxCdWRhSExrdTRlLUJFaDFRYlJWeHREUlNfbVhGZTNKUnA2b3dFVlZsYWpTMnZyWEhiWUtCLXpaUmNpb2dRSzVYakVzdXJBVFRtdWJMWjhxX09BV09lY0VrZGlYcTdGQl9kaEpONDNUQQ?oc=5",
+   "fonte": "GPOne",
+   "ig": "gponedotcom",
    "escopo": "Global",
    "tier": "Corrida",
-   "dominio": "crash.net",
-   "ts": "2026-11-30T12:07:38Z"
-  },
-  {
-   "titulo": "Marc Marquez ‘a possibility’ for Valencia MotoGP test despite retirement",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLUdFd0NTMGZNRGQ0RWFwZ3BXRUlBQ2M4ZGs0MVRJQVBXc3V4djhvNnVyZE9yU1RXNW5ERk1yVnRqdFdGTGlEX21YeGxrVlVfNXliUHEyb0ZPMzNEUk55Q2U4SU1NWmhyUmU5WU9hZUZCQ3kwSmQxeUdDTkZqSk5va05GM2pDU0dxZ2NPYUkzV3RPY3hKelVHUGdNbDZYQmFDR0dCcXVJRENpQ0ZH?oc=5",
-   "fonte": "Crash MotoGP",
-   "ig": "crashmotogp_",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "crash.net",
-   "ts": "2026-11-30T11:35:03Z"
-  },
-  {
-   "titulo": "Pecco Bagnaia fit to make Aprilia MotoGP debut in Valencia test",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEpmQVhTZ29DSjJ5OFUxMDhtQlBTY3VQYmg4S2p6b0MzQklmXy1ILWFVX0hwd1JBRVNrTXpwYUhQNk5wVmh3a3ZPTWx4SWZTYk1SMGl2bTlOaXVLQ3RodU9pMXBZVG50WkRrSFowUmNBTjdZVkp1c2xZUk5PM2E0MGJTUy1RSkhod1ZKWjhYVWJfdEpDYmxfamJUdlpBQURTU2tN?oc=5",
-   "fonte": "Crash MotoGP",
-   "ig": "crashmotogp_",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "crash.net",
-   "ts": "2026-11-30T11:23:06Z"
-  },
-  {
-   "titulo": "MotoGP wants riders to do more PR just as Marc Marquez walks away",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckdnSmJyajY3cmFWa2xUeEIzT3NkZmxFM0VZOVBqVS11RWVHLXphUjJRSHMxdlgwYWlBWjdadWNZSUR5cTcxbFhLLUlwTzd0NDlJRlQtb0JxQVIxUGJzaGRjNDVsQzRuZjVyN3llb1Nsb21aaVN0T2xZWHpWNGIyYkw2eWdFNG9COXpWWkRYSDZvRjRu?oc=5",
-   "fonte": "Visordown",
-   "ig": "visordown",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "visordown.com",
-   "ts": "2026-11-30T11:05:42Z"
+   "dominio": "gpone.com",
+   "ts": "2026-11-30T11:51:30Z"
   },
   {
    "titulo": "Nova Honda XRE 190 2027: Veja O Que Mudou, Preços, Cores E Ficha Técnica",
@@ -800,16 +1220,6 @@
    "ts": "2026-11-30T10:57:52Z"
   },
   {
-   "titulo": "Outgoing Ducati MotoGP winner reflects on “love/hate relationship”",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPOGVpdXFVc0wtTkczVXo1WjVRUzY5TFlhWWVOZTdwVmpQZndZYjVLOUN5TTc4ZklZYjZobTA4VzllN01lT1plQ2ZVTWszQUhNVUZodTIwaW1KYllKejAyV3ktSkIzWEU4TFVoNXp0MUtQblAydFhQSGxUbDFJMWJRblRRbDJNcVhFd2hpN0FkYnA5aDYyVDhKSmkyYXQ3dkV2aHlGVFFrdw?oc=5",
-   "fonte": "Crash MotoGP",
-   "ig": "crashmotogp_",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "crash.net",
-   "ts": "2026-11-30T10:52:25Z"
-  },
-  {
    "titulo": "MotoGP, Another day on the Ducati for Marquez: he'll test the 850 at Valencia",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZnhvWHctakVnbHNBWHVnYTlkQzNEUjZIX3VUZTFaRTBNNDhqWWlBMWVjMDNqWjZWOC10NXV0X3F2S0dfUDNpNElGcTdFRnZydnhvUHB2MVhiZjlfNnNOLXFPbUVrY0ljWGp3eGpWcEE5eFhWVWZfMFhfa0FLQmVoX284dkxHRmJOMTZQc01Vam1BTnVaVHNwMnhUelF2Nm9NUUt2OGZPaTJpTFJJTmRSWFJnanNhZw?oc=5",
    "fonte": "GPOne",
@@ -830,54 +1240,14 @@
    "ts": "2026-11-30T09:42:58Z"
   },
   {
-   "titulo": "George Russell shows off Qatar GP damage that Mercedes needed a “chainsaw” to remove",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2VrdERDdGhUNFRpcU1LcDV0OWJSLWIxVDJiWWRraG5IZE9MbjJpZjdCTUxtSDEyXzJZcjZtbF9EUHFnQnpGUllJaHZBVWJqS3RFV0dnNTk0ZlRnSWZGckQ5TmhrTWx1LWl3OGF1aWFXQ01aWTJTRG5IYzFIZ2VyNkJYVjIyR0Vya1FQWkZZWXQ3Qm5MUkRCWTRXZ0VPdG0w?oc=5",
-   "fonte": "Crash MotoGP",
-   "ig": "crashmotogp_",
+   "titulo": "Prima Pramac Yamaha MotoGP kicks off the 2027 season in Valencia with Izan Guevara‘s MotoGP debut",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONTFqWlV4T3VDZ3FXZmxtY1hBRjcxRlN0SG11bVRqMm9rU3NtdkRkTjluc0VSOGEtaWV6TWY1cEJuaFhPRzhIU3UzUFBmb3I2NkNyQW4zNVFMU29TRzVsT081blQ5V1BncG9jOC1jbnBONHkteEpFVHVBaXhrVG5JX1U2UWQza19xZXhya2tfdHlhdDJBQkFxTE5iekI1V201UzVkN2ppU0l3VU5UQTQ5d2VGWWRhMThOdi1Pc2JiT0U3TS13T21UcnpiYkk5NXVoZy1LRFBR?oc=5",
+   "fonte": "Yamaha Racing",
+   "ig": "yamaharacingcomofficial",
    "escopo": "Global",
    "tier": "Corrida",
-   "dominio": "crash.net",
-   "ts": "2026-11-30T09:20:39Z"
-  },
-  {
-   "titulo": "Marc Marquez’s farewell was perfect, but MotoGP faces a huge problem now",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZFR3STVibHVtaHhtakRydVZEVWU2RVN4Yy1UU01va0lkaVNJRTEzdkVkb1QtaWVsS2hfQWIzWHl2cHlvUU8xS3BhdHhpX19jd19QWWNqaWMtcVVCVGt2aTZzaFhuQ2NtMkdfNFJRaUFXLUE3RW16RlozVVFCTklHUXV6dXAyd3V0U2NkY0pPLXR1cW9JTzVyOGVsZ0Z4NDh0X0JQb01yT1ltSUlEeVdKcw?oc=5",
-   "fonte": "Crash MotoGP",
-   "ig": "crashmotogp_",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "crash.net",
-   "ts": "2026-11-30T08:46:13Z"
-  },
-  {
-   "titulo": "Latest motorcycle news",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBzcFM4SWpoWVdSa3RUUGNKUFIwNFhkaE4yS1FtMF9vN2xYWVdPSXpQeTQ0QldqZEMzTllaVFNoWEVFNnZGZWIxMHdMVjQ?oc=5",
-   "fonte": "Motorcycle News (MCN)",
-   "ig": "motorcyclenews",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "motorcyclenews.com",
-   "ts": "2026-11-30T06:27:07Z"
-  },
-  {
-   "titulo": "Can my Harley-Davidson put up with the UK winter?",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzZkNTRLUzZoVVBLcVk4aHJWZXpMSzZadUgzdUcwUVg3RldKVlNNam9RTE4tTkxMdnJlWGU4MmFEd1Jsc0prX2FmU1BFSUFmajMyRmxkS3BIR0JHYjFzdzhacEJWZWFUOHdoVlpvWjl6Umphc2VCQkpnZU1QRGlhX3lKYjVObTY5ZUZxaWkxVnV3eDhzVnhNa05KVWNRalZ6YTZWZ0FRMA?oc=5",
-   "fonte": "Motorcycle News (MCN)",
-   "ig": "motorcyclenews",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "motorcyclenews.com",
-   "ts": "2026-11-30T05:48:18Z"
-  },
-  {
-   "titulo": "Which is best, old or new? Suzuki's 2003 DR-Z400S takes on 2026 DR-Z4S",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLWJrRDZFMDFYd2lCSGQzclllTVdQYS1ZWTFEZE45TTBfZW5SZ1RjeFk4cmlPbEQ2VmJReUxiM1h2b2FlUHhrZEFVYW5SQmJYRjgzZXozWGlSbmJrQ0dNSGFic1lKbW5lSFU5OHUxaUJBdTExVk9kT0EyUVVGNS0xT3k0eWhLVl8zaHNkN3AtZGRBR2hlenNrcQ?oc=5",
-   "fonte": "Motorcycle News (MCN)",
-   "ig": "motorcyclenews",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "motorcyclenews.com",
-   "ts": "2026-11-30T05:07:51Z"
+   "dominio": "yamaha-racing.com",
+   "ts": "2026-11-30T08:00:00Z"
   },
   {
    "titulo": "Harley-Davidson",
@@ -910,26 +1280,6 @@
    "ts": "2026-11-29T19:07:30Z"
   },
   {
-   "titulo": "Gonzalez Champion in final corner title fight showdown, Agius victorious in Valencia",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX3dqR2FRTGNiZnU1TExickZhQUN6b0UzSnA1b0xGUUJYalhoS3o0ZDdjdDRjMFdFSHhIaHBEdFVsaVpFN0N2NzdobVlSeFpXMnFaOXZoUWxRU3ZsTGk4eUdOZlhDS2tiTUM3dmFaVkhnLTJnVURxTEFaZXBVS2x1RWRUMVlUT2wwOGE5NnhFR2tGZzBIZ2xQa3pnTmJhTVFVN3pPZkY3ZV9scXp6UVZycm1oUVlIN29yZG1CLWZ3SHFKdzd0ODNkV1RiWVhodw?oc=5",
-   "fonte": "MotoGP",
-   "ig": "motogp",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "motogp.com",
-   "ts": "2026-11-29T19:01:58Z"
-  },
-  {
-   "titulo": "Retiring Marquez could return for Valencia MotoGP test on Tuesday",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWd3ekN5UkJWb2RKV0tsUnE4WXlJNU9Nd1BOVVN1YmNXbEs2SjZ5TEVoY2VtNF9kdFc4a1p0c2Q0a1ZFanZ3YVE3RkQ0LTg0Z2Voc2pXQlRIcGZPYVF3eXAwdk9VTTZRQUpMWU0xRDNhc0xuX2h2MUtOTk1VVF95M0ZqbHA5VzNyZDNvNFptY2xjTkRYMFVOQm9kRF8wcmh6XzVnaFA1Q04tTXdSN3F2VHlZaXJmLXYtbXc?oc=5",
-   "fonte": "Autosport",
-   "ig": "autosport",
-   "escopo": "Global",
-   "tier": "Generalista",
-   "dominio": "autosport.com",
-   "ts": "2026-11-29T17:57:45Z"
-  },
-  {
    "titulo": "Teste Honda ADV 125 - Eficácia Total",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeDExRnEtT1RSVWZ2dWtWa0NVMHV2c0tjZllNMHppeDAtM2ZOa2pqQzY0aTJSbE9aSGlYcVdfMjVGVVVNb3JtNmJtR2w4Tk9vSTFDVFZocE0yZ1RFOFVmMHhnYnBxcnByd2ZkTHpSS2JENFlwTDdTWUc1dXZMd0Nha0dtYmNFa3FMZDlfRQ?oc=5",
    "fonte": "AndarDeMoto Brasil",
@@ -950,24 +1300,14 @@
    "ts": "2026-11-29T17:42:00Z"
   },
   {
-   "titulo": "MotoGP, Domenicali: \"It's not a given that Marquez will test with Ducati on Tuesday\"",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPanVQcDVEMmFVNFdVd2cydWdzQ2VVX25ESzdoQkktNHRJZjRCaF9KUjBtQ2JPQkZFeFpvQ0ZkU0NXM3FKbzZ5WGtHa2pkR29IU01FeUJzOWQzRDN4ejg4bmt4V2Fxd01OMzJhdTZrSk50UjJ6bXEyYVBWZW8xVmZsVktUdFJBNDdCSjlnY1ZIS3BJazdTLWdvUnI2ZHloa0k0YlRzN254ZmJ4MHMtVTB2Vk1xYUo4enRfcWczNg?oc=5",
-   "fonte": "GPOne",
-   "ig": "gponedotcom",
+   "titulo": "The All-Electric 'MoonBike' Snowmobile Dirt Bike Is Getting a Pro Version",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3BrMmlNRW9HTXE5QnZUemh0ZG5OaTllb24xMVZPQUxzcnFCQzlRWjNaZ2g0dkdjNERldC1qZHpOdFptMnJOd3JuLXd6RnhyZDZMSDJ6UE84OWpvVjNuSUktY3NqMExBa0lPNmp4WXNZODJJNVJkTmFjSGxsTFZQYmNQcWlSS2pLNnFkb0Nhel9UQzVyelltZkN2WHJRLVE?oc=5",
+   "fonte": "RideApart",
+   "ig": "rideapart",
    "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "gpone.com",
-   "ts": "2026-11-29T16:40:51Z"
-  },
-  {
-   "titulo": "Marc Marquez claims P2 in emotional Valencia farewell as flawless Fernandez wins",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWlYwQ2ViYmRUYjRPeTE0YjhKV1MzQk1FMkM5UGs0QzFJdGVaM3hXeWZfQk1yRGpRRnB2d1JLM2xRajZLLUlTRzRWWEJIbkJ4RzF1X2lfX2xzbkNtRGR2NXI3UkEwTlJSeTRMdTFGWUZGbDRLX3NZMGZva2tVSjFLaUkwcXJGQkhVUi1tTzlhdWFwdDB2UDc5RTYyZ0NiUWdoeEFDTnZvYnFHRG0yMW14XzhWVi1Bc1VLTElBVXh5NGdIYjE4YU1hd1NR?oc=5",
-   "fonte": "MotoGP",
-   "ig": "motogp",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "motogp.com",
-   "ts": "2026-11-29T15:18:44Z"
+   "tier": "Mundo",
+   "dominio": "rideapart.com",
+   "ts": "2026-11-29T16:06:00Z"
   },
   {
    "titulo": "Carlos Ezpeleta: \"Marquez's retirement took us by surprise, but we're not worried about a downturn for MotoGP\"",
@@ -980,16 +1320,6 @@
    "ts": "2026-11-29T15:01:11Z"
   },
   {
-   "titulo": "R$ 130 de multa! A regra que alguns motociclistas ignoram no trânsito",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1TdGR4dFIwMlB2czB0alhORmhhU2V1VDJJbjBOTC1aOWV1RmNoRE5fbkNLQ29LYmFLalN6REVIZ3BzdDBRUko0S3Y5WFAxa1hId3ZJZHJtR3R3WkxXNTd5a2NtYnlXbnk1MjNlWXhieDJ5YWtuRFVPeGpsTQ?oc=5",
-   "fonte": "Motonline",
-   "ig": "motonline",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "motonline.com.br",
-   "ts": "2026-11-29T15:00:08Z"
-  },
-  {
    "titulo": "Melhor que R15? Bajaj faz upgrade na sua esportiva lá fora",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VS3ZHNE9BVFpuTEhtT2lJRFhaZHF1alhHZW1pNGdZMnAycUI3SURqRXNHanl1UjNiOUhFdmRBcHE1cUFXblVIS19pbTl6S1hoNUcwOWFrOXVmVmMyQUVqakNYenBreV9yeDFZSjhfbFoxZVlVamE2bV92WGF5dWM?oc=5",
    "fonte": "Motonline",
@@ -1000,14 +1330,14 @@
    "ts": "2026-11-29T13:20:12Z"
   },
   {
-   "titulo": "Edição limitada de R$ 60 mil? Yamaha lançou apenas 70 unidades dessa moto",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUUl6UDRSYTJKVDVqdlRDQU9LcnlxMWwzcmNOdjZRbmNXR0RwdU5mb2YxMDNQbXBZeUxOM09ucEY5Y3BSMlBDM1V1Z29QenNjMmo1WFdHWmlrME1xYkUzN3dvZkRPTzVoWWswSlVQUEtQR3dNS2xfNDNRR19oRGVjTg?oc=5",
-   "fonte": "Motonline",
-   "ig": "motonline",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "motonline.com.br",
-   "ts": "2026-11-29T13:00:09Z"
+   "titulo": "MotoGP, Valencia: golden warm up for Marquez, commemorative livery and fastest time",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRmRZWGtyUGVKYkVsZm1SclpGakdnUDVFWXdGUm11S1F2eS1NTG12bVJxOHJDRGtpNWU5TlJBR3RHNWRHb19VVHJFWloxSzM4cjJkQ3RtRV9aX0xLbnhybC1tVkNMLTZ0WkZpWVZZUzJrNXJ1blJPdUU4a2lnWnhia24wb2Rwam5leEI1VjA3TVNvdW9DQXpkWTdTN0g1OE8tQTYwWkVuVElCU0diOGpFdnRITG1DTGY0aDJfVHR3?oc=5",
+   "fonte": "GPOne",
+   "ig": "gponedotcom",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "gpone.com",
+   "ts": "2026-11-29T13:07:59Z"
   },
   {
    "titulo": "MotoGP, Lucchinelli: \"Lorenzo was the only one with balls. The others won without Marquez.\"",
@@ -1020,14 +1350,14 @@
    "ts": "2026-11-29T12:52:38Z"
   },
   {
-   "titulo": "Alex Marquez to miss Sunday's Valencia Grand Prix",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTG9QNGdiZFp2YVU4dkZHNml1c3dVQXVRdlhXUktmRGcwbkZmQlpJOFpJbVBtS1hUUGphSE5FR2htd3hCQzgyaWxlZWMxYlVZeEF4SlV3WWNzcmNGRnlOUEJMMm9fWVJlTUpCakNjTkRXTHJ4Y3dscTJjNlRwM1kzM0NaemNyckZmSThQSi16NkVENTJxcmc0NGVHWGtKaFA4?oc=5",
-   "fonte": "MotoGP",
-   "ig": "motogp",
+   "titulo": "Gonzalez crowned Moto2 world champion in Valencia! Agius wins ahead of Escrig, Guevara finishes 4th",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQV3lDSDdpcXJMRWhVeHNxZ2hIbi1kOExFaGh1N2lYOG1QMkRNZE1RdTZ1VjdFTUxsR0dic3hIR2VSSE5iZjAxZ3R2VVZJRE9DOC1pS19JZWZmVUpncDh5MFdOVXhHei16WFRCN3hydUFLYVNjOEQ1S1NaQW5MODlUMHRWdjdUakRyRlE1N2stX0VibG1zdUdkZl9OZVJjNTlDdUdYQkxLSmRPWGFrclJwSFFUaE14U3pxMWIwUjhhSzRqSEUycnZXSjB6MmVlX1pUN045MktCc0I2YkRH?oc=5",
+   "fonte": "GPOne",
+   "ig": "gponedotcom",
    "escopo": "Global",
    "tier": "Corrida",
-   "dominio": "motogp.com",
-   "ts": "2026-11-29T08:46:42Z"
+   "dominio": "gpone.com",
+   "ts": "2026-11-29T12:04:15Z"
   },
   {
    "titulo": "BREAKING NEWS - MotoGP, Alex Marquez to miss Valencia: in hospital with bronchospasm",
@@ -1040,13 +1370,13 @@
    "ts": "2026-11-29T08:18:32Z"
   },
   {
-   "titulo": "Top five magical Marc Marquez MotoGP moments",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUhINXhWMWEwTlB5cWlFeUVpeDY5a2RnZ1MtWF92TWdjNEZGaUhkMDhJb25LYjQxM0ZTQWZkUzQxRXFQVVo2QVRkb2JWMVdjUUtTOHNER080VmxXLUU5Ujd5cm1oZWdoREhITU1XRVhZSE4wc2ZweEJDTGRKcktRZEZYdWZZQQ?oc=5",
-   "fonte": "Visordown",
-   "ig": "visordown",
+   "titulo": "The new era: Márquez and Acosta on track with the Ducati 850cc. The Ducati Lenovo Team's 2027 gets underway",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZU1leTFaUkx5R0ZWdEwyczExWVMyejI1TmVwd2ZOZEFMa3BuNmNNYjZ3TlFERERQZDFVS0lob3VwWmxhNEw0U0IwT1FCbmpXTFUta3djRF9EZWZhazltRGRzNmVIV0dtdTl5VjdZT0tjUENwUDRKaFFXVXpEX1pheVQ1RQ?oc=5",
+   "fonte": "Ducati Corse",
+   "ig": "ducaticorse",
    "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "visordown.com",
+   "tier": "Corrida",
+   "dominio": "ducati.com",
    "ts": "2026-11-29T08:00:00Z"
   },
   {
@@ -1060,36 +1390,6 @@
    "ts": "2026-11-28T21:49:32Z"
   },
   {
-   "titulo": "MotoGP, Domenicali: \"Marquez's retirement? We weren't expecting it, but health comes first\"",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUjdjNEJPOVNvcTkzdENpdXBCVW41emdyX2pwN1hHOWh6U0dTd3o2Z0VuanNyQWNsb21tTjQ5RWNvMTJ6Nkl0Tm15QVU1anRQUlZWUDlfY1RDQnJyZ0xPSzUxX2RtSl81NWkzNlhTZ0hPbkdERTRxXzdZNm95MExsUmUxVFk3T01sRUl3VEdTMkdZWHNiM1M5bWVBcVhLc2hHVkZ3Mi0xSnRUbmFNUmdvc0N0SW9hLVNNaFJQM182NTh1UQ?oc=5",
-   "fonte": "GPOne",
-   "ig": "gponedotcom",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "gpone.com",
-   "ts": "2026-11-28T19:55:16Z"
-  },
-  {
-   "titulo": "MotoGP, Lecuona hits out at Race Direction: \"Crazy start, two Long Lap penalties for Marquez make no sense\"",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQQi13a2x6bHpBZ3ZIclJSU1o5VnNrSGFDb3Eyby1KaDZDbUZmZEs2YkhVWXNKMmRjSUQ4S1N5TXJwVVM0Vi1CX3ByaUhwYjMyblFKdUFzMzUxSG54TzhlRFBQT3Q2UlVpMU9nOHIwMDFndjF1V2x6NE94X3RMeTJTWU5XNmJVUXJvUlViX2l0RTRNb1lHLVBiZHBWQmZTZkN0ZEVXVnc5OGp0OXh4bF9YNG1MNlhMZEZXRGN5Q0VFQV9OSGgzVU5FSGxwdkk3ZmVFa29OVHRkX193ZG8?oc=5",
-   "fonte": "GPOne",
-   "ig": "gponedotcom",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "gpone.com",
-   "ts": "2026-11-28T17:05:51Z"
-  },
-  {
-   "titulo": "MotoGP, Tardozzi: \"Marquez? They applied the rules, but it's not his fault\"",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMHVMbHZ5N2h6VGtXQWM0V3RVYnUtWjdRUnVVUDZqa090Z2M1RGQ4b0Yyd1NhUWFOWGVfWWFoVUhQSEVidXpkLVdJZlNlaXR0MGx5empuY0tLUnZHVU5NNVJ6QVNPNW9NNHJfSXdQcmw5TWNQemVOeGpMY1diY2FtNVlFdG5Qdm5tMFBTNnNEYjZQcHh5LU8xaUlBM2hhZ3k2YUtneGx5Y2VZRUZxd2c?oc=5",
-   "fonte": "GPOne",
-   "ig": "gponedotcom",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "gpone.com",
-   "ts": "2026-11-28T15:19:32Z"
-  },
-  {
    "titulo": "SYM Joyride 300 2027: mais motor e bom custo-benefício por R$ 27.990",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVkM1Zl9ZZ0JDSVhVVjBVcTRvcDJ5N1MtLTBwZEQ2cVVXdklIc0ZjSFNoVnFYaDJOU0pla0dvektQNkxyX0JvbTh3SEVxVlF3eEtqNi13cDM2TVFhWU9uTENQZFFwQ2xrOGRkeDBhTXVmR3UteEZqcFo2SGJSd2F4NVE5ZkRueXdseWpGZmZROUxNcU9ZQ2luTFFqdlQ?oc=5",
    "fonte": "Motociclismo",
@@ -1098,16 +1398,6 @@
    "tier": "Brasil",
    "dominio": "motociclismoonline.com.br",
    "ts": "2026-11-28T14:52:38Z"
-  },
-  {
-   "titulo": "WATCH: Marquez’s Sprint start drama in Valencia",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPay1zTVRoeEhONDVkX0VjWVI2YzZUNnY0akliZ1h6Um1tdy1JVGhLUUtKMnVpVy1zX3g3VlNQM0NaNkF2UmJNUGNkcTNyaGVuREo1UzhpNlVYd0dyc0Zma3Zvb1c4WHNQUjNZT1oyVGtoOFFoMlB0YWNGNTVEanZ3WUp6em5PQUdCcUdRdS1aa0ZHUF9QLVZHWVREaUREUQ?oc=5",
-   "fonte": "MotoGP",
-   "ig": "motogp",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "motogp.com",
-   "ts": "2026-11-28T14:18:00Z"
   },
   {
    "titulo": "Listas - Grid Motors",
@@ -1130,16 +1420,6 @@
    "ts": "2026-11-28T13:02:00Z"
   },
   {
-   "titulo": "Testamos a Zontes T501, moto exclusiva do Brasil que evolui a T350X",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9IQVV1eUhsTEV0MUpVQ0hIREdMYWlQRFd1SUd6S3ZvbjNqc3NJMUtObXNOSnZyTUVsNzZmOURfMWhFVnE0c2NEN3VWSFRINnZ0bW9LUDQteE02R2VkVlBrTFZWSWJYYmtOSkFmZF9wbDAwcWdhVWljdk9nTQ?oc=5",
-   "fonte": "Motonline",
-   "ig": "motonline",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "motonline.com.br",
-   "ts": "2026-11-28T11:00:35Z"
-  },
-  {
    "titulo": "Segway Powersports Brasil (4)",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRUxvbDB6ZFB5YU1kZzNVczd3d2FjOHU0aFBlcEYzVGFMV2ppX0hTVGpNOUdQZF96OXFaVnJ2MHJ0SGViQU53WHJyNHdJaUlBaGhHd3NuYlV3V0tpUjRFem5UdE5SLXRPdVM5NGlid2I0aldMakptaG9ZSGtOV3U4YTYxNWl2bUFzTTI1anZNek9fMUs3blRCU0pZdE1TN0JZZEo3SXpzMkx6T1ZBdnp2bXdJVnAxLVRs?oc=5",
    "fonte": "Revista Moto Adventure",
@@ -1148,6 +1428,46 @@
    "tier": "Brasil",
    "dominio": "motoadventure.com.br",
    "ts": "2026-11-28T10:56:55Z"
+  },
+  {
+   "titulo": "Yamaha conquista seis prêmios no Moto de Ouro 2026",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObFhMaXBNYTRfNktObVlSN1RPSVZLSTd3Zk1weG5IM3dkSWtzaDI3MldXSWtwRV9wM1p1WDVUR1N6alVRUUlzdDh5dFljNkpEOGg0VnhrV1Z6cEc1cm5qMEljaE5LT05lTU1kSXByOFRIWHNfS3BxY0liZUlpd1Y2UEtPbmVYSFNaZVZvdlJtVFlJOEVLMnJ2cUFsSQ?oc=5",
+   "fonte": "Motociclismo",
+   "ig": "motociclismo_br",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "motociclismoonline.com.br",
+   "ts": "2026-11-28T09:55:26Z"
+  },
+  {
+   "titulo": "Izan Guevara Puts Up Brave Fight in Valencian Moto2 Season Finale",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOU0tBYWlRbUZlcVNhMUZKbU1kc253YldlRm50azBzVDdrZDBSUjJWaEUtMjg0QndDUGkwekZ4WHBmbHZONjl4WThRVDk5czhNNDUwY3VJLUFlV3lsWUMzNlJFWjg1ejNiRjA4bzJjYmlQT1FUTnlMX3RKclRwSGI4UHgzZHFUUTgxRXhnT3JFS0lQSy1mVTVlR2pJQkhoVWZ6T2c3UEdfUGVJekM5?oc=5",
+   "fonte": "Yamaha Racing",
+   "ig": "yamaharacingcomofficial",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "yamaha-racing.com",
+   "ts": "2026-11-28T08:00:00Z"
+  },
+  {
+   "titulo": "Prima Pramac Yamaha MotoGP brings the 2026 season to a close in Valencia as Jack Miller bids farewell",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaHEwQklVenhCSlJLV2ItT2Rja2ItTkhyUUdxU3FIajZOdENkR1NLM1hKUU9xTHZUNlk5OER4ZWxVRnhrSHNHdF9BZjF6OUdFNllEUmxKWHJKRkR0ZVJLejlpbDVrSkZpMW4yLXpnWkpENWtBUFRvcXlwZFpyNlNmVXNRcENjMXI5SnAtbm5LeW1ob3ZwNERDeTdrQnVGN1pBQkYtelZDNFpramxRaUp1NDBQTUdvdkVLZ0VFNm5oUWJrcnQ3RzhKa3JOTG1zMVZXX2NITlF3S0R2Nk1l?oc=5",
+   "fonte": "Yamaha Racing",
+   "ig": "yamaharacingcomofficial",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "yamaha-racing.com",
+   "ts": "2026-11-28T08:00:00Z"
+  },
+  {
+   "titulo": "Emotional 2026 Season Finale for Monster Energy Yamaha MotoGP",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbm5IMWg0YUVJT1FXVEwxc0JpcS03QzUtOHl5cExrTGE0RXg5YmlGRm9yZ2Z6X1l2V2F1M2oyc1laN3l3MS1Gd2FUeWxWWDdqeUZpS3VCalJUSmZxbHB2MnlWMk5BdWVvQU9rcFNQQS1OcDZWbHpzeEpYalpWbTMydUFYUnduTXlheUJ4aFFpeXlJcFhheTBoajBZelF2TlFfTDRRZm10OA?oc=5",
+   "fonte": "Yamaha Racing",
+   "ig": "yamaharacingcomofficial",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "yamaha-racing.com",
+   "ts": "2026-11-28T08:00:00Z"
   },
   {
    "titulo": "Segway made in Manaus: J.Toledo inicia produção nacional de quadris",
@@ -1200,6 +1520,16 @@
    "ts": "2026-11-27T19:00:00Z"
   },
   {
+   "titulo": "Kawasaki inaugura hoje nova concessionária off-road na Grande Florianópolis",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOS2MwbnI2cmJGcHYzV3ByS0FlSVBIU3lEbWQxeEVMUFg4LTY0c0ZBekIxSWgwQXBFcGI2eVlXeHc0cTAybU9zc2dhU3Rkc0VnTUR5b3lTZlR6S3NxNlY5LXpJWkhUNjZPd2J6cG9FQ1YxZ0VLWjlxZ0RRc2tKWTdYbThFYVRRTDQyYXBUaHJTdnEtQUwweGEwUlA2Tm14SWxjLVJz?oc=5",
+   "fonte": "MotoMundo",
+   "ig": "motomundo.com.br",
+   "escopo": "Brasil",
+   "tier": "Criador",
+   "dominio": "motomundo.com.br",
+   "ts": "2026-11-27T18:05:39Z"
+  },
+  {
    "titulo": "2027 250F Motocross Shootout",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9UXzVZLWhyVV94WTg2WjNjdzRvYjBfVkNFV0Q0Sl9rbml6SWlLZXpoREVzd21uODI3YmIxWlp1elFNTHo2UGNaa1dEQXpQcG01ZnN5ZTZDQnR1UlR5d2V0VHJSR213RmszaERmNDdTMVplOWl2YTdzRmUtOA?oc=5",
    "fonte": "Cycle News",
@@ -1240,36 +1570,6 @@
    "ts": "2026-11-27T16:02:34Z"
   },
   {
-   "titulo": "Licenciamento de moto 2027: veja o calendário, quanto custa e como paga",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpeFVFQ1NPMnNrdk1aYnhzTTI4QmVZUWZWU1dESXpaWFFWdlJPSmg3eXd6dy1lR0VoRjlVTzFNMUx0R1FaVWU0OGJNQ1ZKSXQwVzFjMjF3V19ZeGF4cU4wcHJjUDVPa3o5?oc=5",
-   "fonte": "Motonline",
-   "ig": "motonline",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "motonline.com.br",
-   "ts": "2026-11-27T16:00:44Z"
-  },
-  {
-   "titulo": "Marc Marquez pinpoints the moment MotoGP retirement decision was made",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMFYzeXlEeGRfdVJRalIxbmpDYlRHbU9BRmFmYTFLMEUwS2l0WmxOem5fMlA5VUpKbEYzbFJJb2hJRkFyY1I3QzRySS1lY1BpQno5UFQ5Mi1MNFV6TzI3d0x6c081Y0hIR0FLUTh1djUzVHN6LVQ4TDBBZUQ4RHpqeEY5eHVUOTFPRVdKeDAwU012bVpnTGROM1BSTUM?oc=5",
-   "fonte": "Visordown",
-   "ig": "visordown",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "visordown.com",
-   "ts": "2026-11-27T14:47:55Z"
-  },
-  {
-   "titulo": "Honda XRE 190 2027 é lançada oficialmente; veja preços, cores e detalhes",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGd0ak5iYXZlSkt0QU9DTGtTcEZZZkwwa2MxbmhsU0RnZEVVX2NHbDQtSFlKYmZCZk1rTVlOSHhFZ1V3X3AwVmZNOWZJR1pUZmZhWkpNWVpya0x1ZFBMWXpGaE0yVEZYdVVaYjVjc1hSYjJTTVZ4MlU0YWhsTFZSYTBrc0E4bE9Qd2laS2RNYmpHN3l0ZlpfMVZSNnJWRjh5Y2k4dW1jbjBaQXphNWlMdjNzaHI?oc=5",
-   "fonte": "Motociclismo",
-   "ig": "motociclismo_br",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "motociclismoonline.com.br",
-   "ts": "2026-11-27T14:42:21Z"
-  },
-  {
    "titulo": "Yan Garcia conquista bicampeonato Sul-Brasileiro categoria GP300Júnior",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTS1aTTlwU0l3ZGgydHNIME91ZnNmU05SR09vRzBWeWl3bnB0LVl3bmluYzVVaXhRZ2dEc1ZfeWRYNTMwS0VHM2NocVpFckYyS1ZaWUNTb3hzOGRiWVpqaENkTVB1N2ZaS25tR2NwZkFxcDhYdERUclRLd0ZlXzZSNU5jMmN3d2VndGxYb2hFMlQxdmRJaG53Tjk0SHdYQ0czVGQydFBtUVNYRUdqNzVIYXgyU3lHYTlwZlHSAboBQVVfeXFMT00tWk05cFNJd2RoMnRzSDBPdWZzZlNOUkdPb0cwVnlpd25wdC1Zd25pbmM1VWl4UWdnRHNWX3lkWDUzMEtFRzNjaHFaRXJGMktWWllDU294czhkYllaamhDZE1QdTdmWktubUdjcGZBcXA4WHREVHJUS3dGZV82UjVOYzJjd3dlZ3RsWG9oRTJUMXZkSWhud045NEh3WENHM1RkMnRQbVFTWEVHajc1SGF4MlN5R2E5cGZR?oc=5",
    "fonte": "MOTO.com.br",
@@ -1290,16 +1590,6 @@
    "ts": "2026-11-27T14:23:38Z"
   },
   {
-   "titulo": "Toyota BKE Concept is a folding electric bike that fits in a sports car",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYlF5cGczVmlIWlhtaFpSUlZrdkw5Y1pJMVo0Q21ldFlyQS01cXg2YzFSV3NKb0ZWSHJza292c1drTk9yc09weVZ5YUdzZHU4M2tJak9HdUo1VW5KOHdqaHQ0XzVhdTFHZElzbjBiRHJhZUhERXhfUDh5eFpRRnU0RDcyd0V4X1Y0RGV1WUtiME4?oc=5",
-   "fonte": "Visordown",
-   "ig": "visordown",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "visordown.com",
-   "ts": "2026-11-27T13:39:10Z"
-  },
-  {
    "titulo": "Indian Motorcycle Recalls 2025-2026 Chief and Chief Bobber Due to Electrical Fault",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOODlIbFljd1dNeW45ZlY2dzBkWlhGM0xNT0tsYnJNVXFiWUZKUEM3VzdkRktZUnJCN05SNHE5dHNLbC1ZY2ZtbkNaLVhYUUpNRWRBYkNwYkdyQVc0WXRnZ0NWNU5pMTVlM1NDRzRsX3FwSlJrMHVTeGRYOExWT0xQeEFzalVrQ2dqMVdVWGJIUkg4Y0UxVHpxQ0VEblFjZw?oc=5",
    "fonte": "RideApart",
@@ -1308,16 +1598,6 @@
    "tier": "Mundo",
    "dominio": "rideapart.com",
    "ts": "2026-11-27T13:32:00Z"
-  },
-  {
-   "titulo": "WIN two tickets to the X-Trial Leeds with BikeSocial",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2RreU82VUwxWGNUMTJ4SUVGMGR0ZjkySFNfNTM3YXYzc1hIUHFaTDFySm1ydTF6Vm5hejA4aDZEYTh4OFlfUk1qbzRNUkJRSjJ5UWtILUFDYVZfaWxUc3dRcVhwcGJiUzFZU09YQlNCYnU3V0FZMlkyRlQyY3dOY3N3LTdkVmtGTjdKd2taYnF0VXZyc1hOTGhB?oc=5",
-   "fonte": "Bennetts BikeSocial",
-   "ig": "bennetts_bike",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "bennetts.co.uk",
-   "ts": "2026-11-27T12:51:12Z"
   },
   {
    "titulo": "Marc Márquez anuncia retirada após conquistar oitavo título mundial de MotoGP",
@@ -1350,16 +1630,6 @@
    "ts": "2026-11-27T11:36:00Z"
   },
   {
-   "titulo": "Ducati's new Desmo450 EDX has already conquered the Baja 1000",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOWo4NWxrTEM1OEN1dWVRMlc2QVV6NWVTUE9nOEIxbTRxYk5EZDBPUFZldDdYRl9TVVI0TFZQWTZhWF94emY0dHM0a1k1Z1dEMVhZaGNLZVlXM3YyVGwxMGJvTGtUcUFpM3FZaWlxQ0x0cGp5N1lxakt0cGIya2NMRlY3aFhhMlZlZmVYQ3prRTU?oc=5",
-   "fonte": "Visordown",
-   "ig": "visordown",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "visordown.com",
-   "ts": "2026-11-27T11:35:14Z"
-  },
-  {
    "titulo": "Barretos Motorcycles confirma data para 2027",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80TUh6YUlnTzJpc1JPNDVOUG5yaktKY0FRbHE4bG5KcFgxdTNobzdXUkxKS0E4dHpoQjZFQ1dpUUc4R3ZpVGlUeTZYX1dNdThRbG5BQU1RTGdCcTh1MDVRNFdfV2pIM3NKOFJ2Z2tEOVg1ZXhjQ01oTkxzOWE1WWM?oc=5",
    "fonte": "Revista Moto Adventure",
@@ -1380,6 +1650,16 @@
    "ts": "2026-11-27T11:00:30Z"
   },
   {
+   "titulo": "Estudo da Harley-Davidson mostra que andar de moto reduz estresse",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56LXFqT3FCcjBWVGNBX1Fla3NxUVRQNTlVajF1ZHYxMXVQdXIzUERRc1pjanhhRkhrem4tdXpSaTZQWlNSWXBiYXBlY05CeU5Tb1JycUh1QUhnRlRQcU5BbThvMzdIMUFJU3NlWjdia0o?oc=5",
+   "fonte": "Motonline",
+   "ig": "motonline",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "motonline.com.br",
+   "ts": "2026-11-27T10:36:10Z"
+  },
+  {
    "titulo": "10-time World Champion announces shock retirement in Valencia",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNzFiYVYwZzFFTzhIZS1OOVpkNmhtN0ZxcWFhQlpZZVlZTzAtMW9Cc2poS0lNQmtJejdmaXNoRVk0amozUW9IVG1kMHlKWC02UVl5NVJmVTRaZ2hKdG80c1N5ZS00eW5MazlQU2pDdWVnQVJvZC04Qml6WVUzT1hqbWpUUl82alRvcVI4?oc=5",
    "fonte": "Motorcycle News (MCN)",
@@ -1388,16 +1668,6 @@
    "tier": "Mundo",
    "dominio": "motorcyclenews.com",
    "ts": "2026-11-27T10:27:32Z"
-  },
-  {
-   "titulo": "Marc Marquez announces shock retirement from MotoGP",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOEFJX3h6Vi1HWkV1YXRyZHM0Umd5bV8tN29RMGd6NHJ4WWFPT0VPRjZKYnVMcFZoVHczczF0NEhIdERFLWt5MWtXcVJLN0FJeldERW41ZzhPbE1WTVYwRWhlZDRQTE82UjI4cTVZX2M0LVRUZ0RNaGs1NDdxZEp4RGM0Yw?oc=5",
-   "fonte": "Visordown",
-   "ig": "visordown",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "visordown.com",
-   "ts": "2026-11-27T09:57:44Z"
   },
   {
    "titulo": "“Recovery should take around two to three weeks”, Chantra provides injury update",
@@ -1430,6 +1700,16 @@
    "ts": "2026-11-27T08:39:50Z"
   },
   {
+   "titulo": "Biking father launches nationwide motorcycle relay tour for autism awareness",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQakZjZUEwN1ZWUUhCemVFZFhwVnkzeGhvU0o3QTNTVm5Sd2h3WC1WSUtUQnRzQ0tfNkRMM0lEdk41T2VvS2E0bGh0TkNabTMwaXlMRjJ5d1VCS2FHcFhiR2dyME5hYk9zUGszRmt6dGxZdGdELVU0UWFNX29rV2VFNUd3?oc=5",
+   "fonte": "Motorcycle News (MCN)",
+   "ig": "motorcyclenews",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "motorcyclenews.com",
+   "ts": "2026-11-27T08:17:32Z"
+  },
+  {
    "titulo": "Marc Márquez thirteenth in the Valencia Sprint with the Ducati Lenovo Team. Iker Lecuona eighteenth",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSGx4X2VvZ1ZYT0phYW9fOURJdGdNRDB3Z2ZNTEZPWC1vTXp3azRZeXJXOHY0UjhRMTRjRm0yU0ZiTk4xblVfM3hYNXFuOXRJRjVnWkVJNFYyU05vM1JVdGwxb3lNUWUxRkh0MVNkS1dDZV9SX01udFBkSUgzT1JaaFhDMk9qT0taT2VZc242SEF5MG1Ya2ZUZk9pRjdSN2Jx?oc=5",
    "fonte": "Ducati Corse",
@@ -1440,14 +1720,24 @@
    "ts": "2026-11-27T08:00:00Z"
   },
   {
-   "titulo": "Ducati brings newly revealed 2027 models to Motorcycle Live for their UK debut",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOVNUdGtNZkRlUGhtLXQwX3NQV3hxZjlCM0VpUVpzVkRsXzBMN0V3R3IxaS02Nm5mYkdKNC1lNnNYNTAtV3NXMl9mcGMwOHktN2Q3cUROWjJwMEFsa2pKMGt2LUFSS09yNlg0NERRTDhKWnpoQ1dSTnRrd05KaVVtSlFnY05WakNacTVRaFdMdWIzRGVTeGhoakp2MEFWaUdKeU9iMlBDY2pMMHk5WUcxX2FBQlo4M1VFRHZ3?oc=5",
-   "fonte": "Ducati Corse",
-   "ig": "ducaticorse",
+   "titulo": "Monster Energy Yamaha MotoGP Duo Make Steady Gains in Valencia Sprint",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeFVYbDJGYS1yNEQ3eG9MajdXX2tldjVXNDdvbEloRjl4VEM2QU5TTWhrSEZJblFJd0thRHlTckhyQXo3TFlhQzdsMEtDWk11OS1FdmJGNTctcE5MMmQ1aEdaYWQzQ3Vxdk9TN0M5OFpNTDEtWW5vTm9iNHk1YlJiWVFVMnRjMS1kanNqWEhnZDBKVGFXTTB4Wl9WOUFhaDJ2ekgyRlNUZkFXZlJfQVBJekFR?oc=5",
+   "fonte": "Yamaha Racing",
+   "ig": "yamaharacingcomofficial",
    "escopo": "Global",
    "tier": "Corrida",
-   "dominio": "ducati.com",
+   "dominio": "yamaha-racing.com",
    "ts": "2026-11-27T08:00:00Z"
+  },
+  {
+   "titulo": "Stark Future could be planning to become a million-motorcycle manufacturer",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fLThzN21BUDkxbDZ5eXFaRW0xTElVTFE3TzFnLXdLMnc0Ukx4cERfLTlPcEFTUVBzYi1LSUNpR09wZ3NHcUxGWWhzLXc3Qy1LNktOWmN5REJkeHlPLXFQNm1hRkJOcW1nNVp0VVIxV2JDU1RjSUhnQ21Rd01Ddw?oc=5",
+   "fonte": "Motorcycle News (MCN)",
+   "ig": "motorcyclenews",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "motorcyclenews.com",
+   "ts": "2026-11-27T07:57:47Z"
   },
   {
    "titulo": "LS2 revela coleção 2026-2027 com novos capacetes, equipamento técnico e soluções de conectividade",
@@ -1480,6 +1770,26 @@
    "ts": "2026-11-26T17:47:31Z"
   },
   {
+   "titulo": "Dixon: “We've been working on different areas of the bike”",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQllmZVlGRV9ndXZnRWo1dHhaV3BzR19sVk1vVzExMV8yTjlyUklIeWZDZm9tb2d5N3BzRUwza0xJQ0d5M0tvTmdlam5ZeVJ4WFpaMUNiREpmaFVTX2ZRX3FSdzdXdi11ZVZmQnFWNEZqdERXWGxVUEJFd21GN2pOeWw0OHFYVzdpdHd3aHJuT3pkbHNob21HX1lmUlJxMzhKMlRURGpsSFJYUQ?oc=5",
+   "fonte": "WorldSBK (Superbike)",
+   "ig": "worldsbk",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "worldsbk.com",
+   "ts": "2026-11-26T17:44:37Z"
+  },
+  {
+   "titulo": "Yamaha RW350 (2027), Technical Review",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNVdBNzJZR01WX3NMQlNlRmsxQ3NSWVF2aVNTOTkwem5mN3ZVaTVkU093YWZZaDJOdnJNdEpBSlVaVGpCSXF6V21oZnc1c1loLVdBN1R1RElHOU9CNVRxS210Ymo5YmlNajhXVVRMbzB2MUltNHNNc0hJc3hxWDhIcktn?oc=5",
+   "fonte": "Bennetts BikeSocial",
+   "ig": "bennetts_bike",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "bennetts.co.uk",
+   "ts": "2026-11-26T17:31:54Z"
+  },
+  {
    "titulo": "REPORT: Bassani leads Bimota 1-2 as Jerez test concludes, van der Mark third",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbHBabFRfbmJfZjQxQW41WHRtNmtKRnRINVdYQVJRNUpfa01UWW50bEJYREZXc2VsWlZNMjNSSjZ4RjJPRXFNem8xZzhaSWh5dTFiekZLRUVMS3VkLXV1UjNPZy14LWlRbmF4cUh0NmhubENmMTBJRFlpcVNsUmZIYVEtRi14eV90Z2dma1d0TlV2OEJKSG0zWEhwTTgzbXpEVjlzYzVQVUoyV3B3ekNjcW40eFdDNWx3Ujd6bVhrQmNfQ05h?oc=5",
    "fonte": "WorldSBK (Superbike)",
@@ -1490,24 +1800,14 @@
    "ts": "2026-11-26T17:30:00Z"
   },
   {
-   "titulo": "Watch BULEGA’S REDEMPTION: “When good moments arrive after hard times, they’re even nicer!”",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLU13WWJ3OU9uSXNzTDVXYTNTbkd6MnVPWFNzNTdpNEFqNnlCZ0NYUXl1STJHclhJSGhOY3Ffb3lrWTNmbERxVXVjVjNpWmRpQWpBbkVXVXRSR2VJVnhCZk9WVW1UaFhrWXN6Zzh2U3NkSzdyRGlIZ2JqcGtVSFp0RlBBdms4WVpfc3RTVFVzNWdVQ2tSVTRRek9ZR0hzYVUxNHpBR3Ffam8wRmFCS2hOTHVpYlhBVVhpcEdpVTJJTjJNZWRydEtvOEd4RHE1djVPcDV2NmU5VjNYSFVJWTFDQy0zTjhwZw?oc=5",
-   "fonte": "WorldSBK (Superbike)",
-   "ig": "worldsbk",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "worldsbk.com",
-   "ts": "2026-11-26T16:38:00Z"
-  },
-  {
-   "titulo": "“Everything is becoming really emotional” - Miller, Rins, Morbidelli and Binder get set to say goodbye",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR1ZwRlZTZnZ5aGlmams1V0F6OHp3M0ZwZGhmTXdpZUhXZ1N4M1VUa3dGeHphS0hzVjAtSThwM25iVGtLN1ZLVWx0MHhYMjktRHJVSzJ4TURtRUtVOU5OS3NkdEhTcDdydGxPOGZJSHlIbDF3R3lsYzdMcDgtdWJ4b2sweEZZcmVZUFpxRjhVTU1hRVNxSjl6ZVVTdW4yMmRZeDFJQm0taXF6cVVPUDJkT3Jya3NfQXo3R183OHZNc2QxLUZIM1Y5d0drOHBFWmJEVEhnOHFiQmVCa1pVVnQ4VXJn?oc=5",
-   "fonte": "MotoGP",
-   "ig": "motogp",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "motogp.com",
-   "ts": "2026-11-26T15:10:00Z"
+   "titulo": "Como renovar a CNH de moto: veja o passo a passo, documentos e custos",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfdW1VQUdTN2llanFtZW5EYTlYNDlHbGVwYUtGZnU2d3NPcEFoeExjTWNuaUpIV2Y4eXo3LW1MajZseVVnb2dheDNyeTlISWpKclFtdndTNWNhRHRMSjFNc2EzcExHZw?oc=5",
+   "fonte": "Motonline",
+   "ig": "motonline",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "motonline.com.br",
+   "ts": "2026-11-26T15:40:44Z"
   },
   {
    "titulo": "Kawasaki lança novo aplicativo para os modelos 2027",
@@ -1530,16 +1830,6 @@
    "ts": "2026-11-26T13:40:17Z"
   },
   {
-   "titulo": "GoPro's Collaboration With AGV Helmets Is Coming Next Year",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWU9aVHJxbjF3V3ZtcXNMSFNacU0wYnJSeDlIaWJGNVdLdjhDaVhZdVB0ZG0wbjN5ajZ2eG4zVVRLOWcwdUdFQ01qb0I5aWJMeWtja0pMTG9kZHotVm1EcVViU3V0Yi02cXhTZVRnR3V2YThfWWlWenhHdnVRNzFwaUV2TWctb3pBLW1tNnkwS0V1Z29QT1dj?oc=5",
-   "fonte": "RideApart",
-   "ig": "rideapart",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "rideapart.com",
-   "ts": "2026-11-26T13:21:00Z"
-  },
-  {
    "titulo": "2026 BMW R 12 G/S Review, The Retro-Mod Adventure Machine",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWU55Wlh4MXV6UjVKUzdfcEZOSno1VUpKNktHUXpFSlRJSF9VU0Voc2phZVE2elQxLWpFZ2VSQXRXT19McUdpNUhqb0lkT2liNW91dmNfcGhhOUhZaEJlVmwxTXhSZ2hpbm54NnJ5VUpBRUxXTFVXRGpwZWd3eEI0NzNQZ0tjLTdhRlk4?oc=5",
    "fonte": "Rider Magazine",
@@ -1548,6 +1838,16 @@
    "tier": "Generalista",
    "dominio": "ridermagazine.com",
    "ts": "2026-11-26T13:00:00Z"
+  },
+  {
+   "titulo": "Final act of 2026 for the Ducati Lenovo Team: Marc on track as World Champion, Iker alongside him. For Pecco, the last race in red",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOb2xKY3YtVjVneF9Gby1DNEdPRzQwRmRMSXFQMDJLOW5iMlpoYnBSZ1NMRVJnMVhGbWN5UkZ1djl2bEUzUlVYdGdMV2xnVV9DdXozODlGT3hPRE80WTJTNzNfdzlsRUE0ZFhDVUU2Mlh6VHkxSTducEVtZEtybXFBa0FYQWhZMTBDUmUzbXVUZjZNSi1LdlR2d2dFMTV5Vjkxd3J2ekpvWkkzZ3d3MW9YOVdUX21nMXFPcXN6TFVYSVcxdkdBWnl1ZGI1WGhmeXVsbmw0eGw1d01PdVU1RW5XOGVPRVEzV0ZDX1EtWEpn?oc=5",
+   "fonte": "Ducati Corse",
+   "ig": "ducaticorse",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "ducati.com",
+   "ts": "2026-11-26T11:34:52Z"
   },
   {
    "titulo": "Moto Elétrica Da Royal Enfield, Flying Flea S6 Cai Bem No Brasil?",
@@ -1570,44 +1870,14 @@
    "ts": "2026-11-26T10:04:41Z"
   },
   {
-   "titulo": "COFAP FORTALECE PRESENÇA NO SEGMENTO DUAS RODAS COM NOVA APLICAÇÃO NA LINHA DE AMORTECEDORES",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWG5pd0JKRUxyU1lDaHVtTU92VWZGYU5NM2dtMGlSdHZmcEtlZl80aVJVNDA4UGJMQ1J6Qk9DTWFfRmY1bEg2eTdzbS1VX1o5cGExTUwyUmlYc0NUbWFQZDVkcEpPTmhvZTQzbktzWldSMEozNXRkRGNMdWllVUdmdzdBZlgtMExZU0RaYkV1Rk5YVjBzVWR2S0ZWVXdGS1RYem1PZlBXc1I5ZTNDRjdHOERpS3lGUTdvaEJlcno3Zw?oc=5",
-   "fonte": "Revista Moto Adventure",
-   "ig": "revistamotoadventure",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "motoadventure.com.br",
-   "ts": "2026-11-26T09:44:12Z"
-  },
-  {
-   "titulo": "Prima Pramac Yamaha MotoGP faces a tight fight for Q2 after opening day in Valencia",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR1hFa09GbXR1blZpUm4xSVBES254MlMxX2ZqalBXN3BRandjekZJYWNFVlZ5bjE4LVlaRmgyVUg2TG5SR3ZMaFd4QjRPamlqR0tBSTIzcTZ0TEViN2NhU1ZKZzF0dzFCZVU2RlRTTjMxTTV6ZldOSzh2dXZhaW5EX3ZLMVFBcWMzTFpLZkpOVkJuVUVoNmJwRkl5bjRlTGNWSzZuRkFvYVJsZVpheUkwRlJEMV8ySm5ZYmZaV0RiSlg0Wjhp?oc=5",
-   "fonte": "Yamaha Racing",
-   "ig": "yamaharacingcomofficial",
+   "titulo": "LAST CHANCE TO SAVE: Act now and save with Black Friday deals before it’s too late",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPamtDdThsUkZvS1M3X1E5YlZpclVrWkpxYTVqdGR2eUJKS3E5a1U1b3hpY19mbjFucFpMVDVCNmtMNDkzWGlMOVdWengyd2JQTVpmSVpSUklVUUdUOVRXbmZNX3RObTNhYVVBYzlVS3prZFRzb1gxR3pPQ2hmWklvNGNURF9pamxXbU5zbmIzdHUwWXhUUVR0VEtXRE5fdDlLVUUxSmU1WjFXS01OcmRKWTBqTG9pcGNrQjBYcXk3eUN1ekQwaTVWcUZhSHg?oc=5",
+   "fonte": "WorldSBK (Superbike)",
+   "ig": "worldsbk",
    "escopo": "Global",
    "tier": "Corrida",
-   "dominio": "yamaha-racing.com",
-   "ts": "2026-11-26T08:00:00Z"
-  },
-  {
-   "titulo": "Monster Energy Yamaha MotoGP Focus on Set-Up Improvements on Valencia Friday",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUxSaWRXZmE4d1VVcFJDckxIUlhLek9aV0xKT2hWN1dDYkI4NlZ4bzFpNFVJMTNTbUNiMVc4ekRkLWp0NGc1Z2tqTmo5NjkxR2E0V25obGR5MFB5OW9FcmxKMWhVcERwVHBRRVN0aVBZUlJqaGdTTzlWcTFsRmItdzBIN3hkcHFpV2c0Sk1vTWpZZlZWZHZMQUVEWFNkZEduVERfS2h5THZTQllvVzhBMGQzbmVvU1hkOWd3?oc=5",
-   "fonte": "Yamaha Racing",
-   "ig": "yamaharacingcomofficial",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "yamaha-racing.com",
-   "ts": "2026-11-26T08:00:00Z"
-  },
-  {
-   "titulo": "Guevara On the Pace During Positive Valencia Friday",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVnd1amUyY1BCOTYzQ0J6M2N5V2g3V3NNeExTWXA4TmpCOXR0LXA5WUxva0NxSTdMamVYcno5S3BKbDQ3cHl0TTM1UVRrTWRZNGdnbzFYclVxQUJyWDI3ZkVkeFBOZHlQQmJmbnJ6LXo0R3VZdW95ZlZkZFk3Uk84N0l0bVk5eXBlSU5ERl9vQm5La0ZTNU1zbkxn?oc=5",
-   "fonte": "Yamaha Racing",
-   "ig": "yamaharacingcomofficial",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "yamaha-racing.com",
-   "ts": "2026-11-26T08:00:00Z"
+   "dominio": "worldsbk.com",
+   "ts": "2026-11-26T08:22:00Z"
   },
   {
    "titulo": "Avelloz torna-se sócia majoritária da Moto Morini",
@@ -1691,53 +1961,13 @@
   },
   {
    "titulo": "CLASSIFICAÇÃO DO CAMPEONATO - SBK 2026",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sOHRSdkF3SkdWbndPakluOXMzNzJzWm55RVphdHJ2X1poenlFaHI5cS1sYWtyUVQ2ODV0TkNyZ0RmOWRqeFF6TzV3NFZnN2tfWWdVb09fc0x2QVd6NVduakNCbS1yZzFYSGpEWXh3VlBFODdMcnJaRnVscVppZFk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiMVdOR0EwTG9GY2NRTzhOUjdodEd0QnN5WXVZb2tlMC1Hc0pvVnBaRlU0MlRKYlVXT3I3RzZiNEp3a3Jwd05vTkVVQXZqNk81Z3Fxb0pjUkpVTklUTWxYS1VxVHdNMTZoaER0b0VSaEV0WE90Qnc?oc=5",
    "fonte": "SuperBike Brasil",
    "ig": "superbikebrasil",
    "escopo": "Brasil",
    "tier": "Corrida",
    "dominio": "superbike.com.br",
    "ts": "2026-11-25T19:42:52Z"
-  },
-  {
-   "titulo": "Final act of 2026 for the Ducati Lenovo Team: Marc on track as World Champion, Iker alongside him. For Pecco, the last race in red",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLTVUSV9IUHVlQ3RCMlVqcGVPd3hYN3BWNlVfdWZfSWZsRHRNODdGcU0wR1RpencwamhEQjB1VzFFaU0yd3VGRS1aQTlkeV9IRU9QekZhQTdvVlRHMnNoaUlPRVVTOUtVTjVPLVRzMWw2aVlrOHBoNVFMOTNUcDB0MFB4RUNqODlSLVVwZE9yaDFjWDB6TkM4cjRkRjljWVJ4bVNEQTM2OFhPX1JfNEpIZ0FMWlU2cTNwWTJqQ2lUdy1TaExQSDU2ZDNqMGkwSzhKZl80dkFTM01sNk9tSFU2YXNoMG5uZ1daNy1VQ2sybElLT01xSlJOYnRXdw?oc=5",
-   "fonte": "Ducati Corse",
-   "ig": "ducaticorse",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "ducati.com",
-   "ts": "2026-11-25T18:57:59Z"
-  },
-  {
-   "titulo": "Two Great British institutions come together for a celebration of petrol and speed",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaW5NV3lBRTJjNmlEeTJnZDRWTEEzT3RTS1h2MmZwN3NMeFMxYzZIYkQyWUM2NV9lMXI5Y2hmbldLdVh1cmx5VWV5M3VvOV9MQkpZY1N1V2VmX0VBNUlhbm96enVQdkcycVA3VXpWNVpERWJLeldmSElMSWp5MU9JdmtYSGZiUUJqd2tBWm4xNmRlbHlWc1I0VmF2cjJjY1F1eHhJSkNFV1FuT0ZiWUVN?oc=5",
-   "fonte": "Motorcycle News (MCN)",
-   "ig": "motorcyclenews",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "motorcyclenews.com",
-   "ts": "2026-11-25T17:44:38Z"
-  },
-  {
-   "titulo": "REPORT: Alex Lowes pips Locatelli on Day 1 of Jerez test, Dixon takes P3",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZ2paYXhMRFpGZEtLV1JLVjJsTG1Zcy1CMnVEUzZaTDhvZnYtV2tFQjF1ZVAxYk55b0Z0ZFVTekpnaElCaHF2N0l3WXlNcV9NcHkzemt2Tl9sUklkOGxubm9pZDdWdmZBeFpmTnZXWDZ6YTFJTEd1V1hDQ2ZDYjNOYjhXQUpZWm11RnZ5Wmwta25PYVdmQ1BJb3VQMjlMYnpYQm9CaGREMU1BU2RXQUNrUUU0aUZLUEY3bEdJaXcySQ?oc=5",
-   "fonte": "WorldSBK (Superbike)",
-   "ig": "worldsbk",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "worldsbk.com",
-   "ts": "2026-11-25T17:09:00Z"
-  },
-  {
-   "titulo": "Kawasaki Versys 1100 é eleita Moto de Ouro entre as Crossover",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSVVYRmlMN3lvTHMtRUJHY3cyaTNhS3RUbjVHTjJvMzJsMk5tZFFoY2dsV1ZndzZiUFUzd0RHdWJGYlEwcTZ2UHZ4NWJFWnZkNnJSMHg5UUgtMXZOOVRTTm13Vkx5blNhTzd2RXBwcmVlUlE0MmdrR0ppNGJ0ZnlONUdfUUlhdUUyWnZKVlJMTzBtVnpFRlBjblJNcVBXTGlGa2R3YW94dHdhZw?oc=5",
-   "fonte": "Motociclismo",
-   "ig": "motociclismo_br",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "motociclismoonline.com.br",
-   "ts": "2026-11-25T16:56:20Z"
   },
   {
    "titulo": "MOTO1000GP e Governo de Goiás são parceiros na organização do FIM Intercontinental Games 2026",
@@ -1780,16 +2010,6 @@
    "ts": "2026-11-25T14:27:24Z"
   },
   {
-   "titulo": "California Is Spending $28 Million To Keep Off-Road Recreation Alive And Well",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcXRmeDdqTU54UDY4QV94Q2ZEUko3X0luVWNSX3cxd1JndnN0ZWJScjl5eEhQaDFkVHUwcU1HZXRtSVBQdWg4RjJYQU4tTGJvcXR6Y2dwZGR4LVZmT0F1UFA5OTc3QWdfS0ZJRWtTMlI5VWZHRnlYc18tWWtwaE9saXJ4V2Q1MkctZDl3dkdqbjl3TnNDNnNz?oc=5",
-   "fonte": "RideApart",
-   "ig": "rideapart",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "rideapart.com",
-   "ts": "2026-11-25T14:23:00Z"
-  },
-  {
    "titulo": "Coleção de motos de competição apreendida a traficante canadiano rende... uma pechincha em leilão",
    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSTgyT0V6eUIzNjNkSEpTV1gyWjhaa1BhaHZfZkFoZEowNWdFOXlXV25aeEpYOGQxVDhzX25seXljbGFzRHVXWmJfUl9aYnFLaFhJbENEbG9DUS0zYkt0aEM0dVFMVTg0UmE3OGFjcEVhREFCQTNSbnEzTTA0SWNiMFRLM181a0g2YzN2YS1qQ1M1eE9TT0pfSjQySzRXYUtsa0U3UldBaWFZX2NQeXcwQm1idVhSdTJMZ2JteDY2T05tVTZicE5n?oc=5",
    "fonte": "AndarDeMoto Brasil",
@@ -1798,16 +2018,6 @@
    "tier": "Brasil",
    "dominio": "andardemoto.com.br",
    "ts": "2026-11-25T12:44:53Z"
-  },
-  {
-   "titulo": "Customers Already Paid For a Janus Motorcycles. Where's That Money Now That The Company Is Gone?",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcFVUWHJrcFkyWnZ1MW91RWZRNU5EeTVMMGd5andnR0JEN0FJWlFEWHdHbWhJcElHalY0YWx2VDhXT25mdVRsM1BFeGdzRmQ1ZHowZVZ3MWZwZ1JodjZnSF9HZFVVd19WTDNReXFtVDUzb3ItSjNUTWwtRmR0RDMwT2xhNzIzczh4ejRFOUd3dzZjcGxvN3NZZ25JaE10bEhnb3Rhb1dqNko?oc=5",
-   "fonte": "RideApart",
-   "ig": "rideapart",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "rideapart.com",
-   "ts": "2026-11-25T12:04:00Z"
   },
   {
    "titulo": "“I hated racing” - Maria Herrera reveals turbulent road to glory",
@@ -1870,14 +2080,14 @@
    "ts": "2026-11-25T08:00:00Z"
   },
   {
-   "titulo": "Locatelli Gets Yamaha's 2027 Preparations Under Way at Jerez Test",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUmplOWU1bGlpcWcyZFlUaC1lZGluTHlmSU5CS3NfQ3B4SS12c1dlN3NMZU5EcEdtdTVCNFE0Nng0Y0U0YkZMLXY3MnhBSkMwbER4VUVoRmZ4RUVodmYwelhHOUFfa0xXWWN2NHpGWWd2Zi1CY3pENndHa0FWcUxHT3lHS2lTUlVKQnBJd2dIMEhRUEtvOFotQnp2VW5WVnFKNVlXTmNPejY4MkZuSkU0?oc=5",
-   "fonte": "Yamaha Racing",
-   "ig": "yamaharacingcomofficial",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "yamaha-racing.com",
-   "ts": "2026-11-25T08:00:00Z"
+   "titulo": "Extensor Elástico Gancho BomVink 1.8M Amarelo/Preto - BOM-7515",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMjViQnRuMlF4V2hWdEdQWnJuUXBGY29kSFluVmtWejIwV2V2ajBWbzRGNjhDeC0xY3Z6dEZZR244NHUyUW9BbUs4a2NHalBTOU9yeWlWbFpPZDVvZlFRMFI4dTl0TWxUbE5Ld0ZON3RUNk4zRThxV2VtWWIwTnk3aGpjQ3VyUlgzM25oajg2Z1pUeGdZUmZKaWVCSmg3OGpv?oc=5",
+   "fonte": "Grid Motors",
+   "ig": "gridmotors",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "gridmotors.com.br",
+   "ts": "2026-11-25T03:55:03Z"
   },
   {
    "titulo": "Theo Manna é premiado na 27ª edição do Moto de Ouro",
@@ -1918,6 +2128,16 @@
    "tier": "Generalista",
    "dominio": "ridermagazine.com",
    "ts": "2026-11-24T18:15:00Z"
+  },
+  {
+   "titulo": "Zontes S350 é bicampeã do Moto de Ouro na categoria Custom",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaF9zZTlPWDAzeEdNUWE2OW8yeF80N2g1UGc0X09USE5sNVc2WkpmOU9VUC1HNm50QWFfR05tVUNzcVRfVUNHRlhPZXlRSFZmTFFfaHJpQlAwS05IY3FxVXVRMExRVnpfY2VUd190MVJGUUktRm5ZMGZrNGJWN3g0VzJnUGhzMy1MWS1DRUtMbEtEMUhfbXVzcXhKWFVDUHhHZGQtZldR?oc=5",
+   "fonte": "Motociclismo",
+   "ig": "motociclismo_br",
+   "escopo": "Brasil",
+   "tier": "Brasil",
+   "dominio": "motociclismoonline.com.br",
+   "ts": "2026-11-24T18:09:34Z"
   },
   {
    "titulo": "Honda Gold Wing GL1000 Cafe Racer Built the Hard Way",
@@ -2010,14 +2230,14 @@
    "ts": "2026-11-24T07:03:45Z"
   },
   {
-   "titulo": "Cycle News Magazine 2026 Issue 47",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdDRTRUltY2JwdGtMU3pTdTd3X1o2WWVsM3lSa1I4R0FhMkJoZlBEX2JKeUlCVTkwdkhvcm96V0Zla3VLWmdSWG4wdU80bzJGNHdWQ2NnN3RXV240cWZjNV9NU2FHM3BucVRzdkJNOUw0eVdMZVRZb1FaS09XUWt4UUhR?oc=5",
-   "fonte": "Cycle News",
-   "ig": "",
+   "titulo": "Ducati Motorcycle Clothing: Racing Suits, Jackets, Helmets & Accessories | Ducati Official Shop",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9MOU1HY2hSZVhTQTQ1aTNmUWp5TEFrMVNkam1oaVJfTXJVbGtTamJFRDcxZnAzOVF2dVhweVJDR05tNzY2NGxnY1o5Qnpia25ibklURkxNNlZ1c0FWZlIwREV1WXIyRlktM2wzLWlDWHdCVk1q?oc=5",
+   "fonte": "Ducati Corse",
+   "ig": "ducaticorse",
    "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "cyclenews.com",
-   "ts": "2026-11-24T04:04:03Z"
+   "tier": "Corrida",
+   "dominio": "ducati.com",
+   "ts": "2026-11-24T03:20:04Z"
   },
   {
    "titulo": "Moto de Ouro 2026: veja quais motos e marcas conquistaram os troféus",
@@ -2050,16 +2270,6 @@
    "ts": "2026-11-24T00:48:15Z"
   },
   {
-   "titulo": "AEO Powersports Husqvarna Announces 2027 Rider Lineup",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ241SVpnV1MwNVd0b1duLXNYWVM4R0tkcXAyYnRBUlUyWkdGTHpUek01MWtlRU9pTk9CaFdxTVRNTC05OXJ2VFBldG5GMWdNNkViaW9kcGI3dFhMd3lsR3NnTlYyQ0lYVkY1QTBQZ2lNZ3liaEdPVzlDeV9qM2pzUGJ6Vks0LXhpV0tMSEdqTVFucm9QWTlxY2xfaEE?oc=5",
-   "fonte": "Cycle News",
-   "ig": "",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "cyclenews.com",
-   "ts": "2026-11-24T00:28:20Z"
-  },
-  {
    "titulo": "Motorcycle Buyers Guides",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YYzZWSVlBS2JFR0hUODZFM25hM204XzhxbDZ1YjducktzY1I3NzNyRC03cktzYzk0MU5ITVlBdE91S1BTY05vZzhyckw1UERHZGkxdlFRNHFEMVFndTU5YW1nd19YRU5UN1dOeGwtUzlLRWxtUjFGc1lTMUk?oc=5",
    "fonte": "Rider Magazine",
@@ -2068,26 +2278,6 @@
    "tier": "Generalista",
    "dominio": "ridermagazine.com",
    "ts": "2026-11-23T21:49:48Z"
-  },
-  {
-   "titulo": "“Esse médico ainda não me conhece”: Felipe Comerlatto e a determinação por trás de cinco títulos",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02M2xPSldvNG13REdsbHN6MjdoN2YxcEo3M09iWlpWa0JzNG4wcVdfcnB6LUxCNk9rS3N4bFU4Sy1GMTloZ1psNzRodFFCMlBsQWhTRFhmSWYxY09oUll3SXkyendBMTMtYXNtSi1Ha2pZZl84bHRBYjVaYw?oc=5",
-   "fonte": "SuperBike Brasil",
-   "ig": "superbikebrasil",
-   "escopo": "Brasil",
-   "tier": "Corrida",
-   "dominio": "superbike.com.br",
-   "ts": "2026-11-23T21:14:03Z"
-  },
-  {
-   "titulo": "Janus Motorcycles Just Laid Off All Of Its Employees And Shut Down All Production",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTFucndkeXFXY21fZ2ZvRzlCNVZqZTlvVXBXdGtBbEE1M1hWNy0wYTZTVWRkcmpMcXRneHFwcFRSR2NTVnc1OGY4MnY4Q0RidjlSdmo2Zi1iUm1VS29vbFRmYVJBU0RWVjN1S1c0VUhuMVQ0V0Q2Q1pvbFk0bXJuQkJSQWlVaWFCbHl0eFdzSXVuTWZaNjV1R3NfZVBlQ0k?oc=5",
-   "fonte": "RideApart",
-   "ig": "rideapart",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "rideapart.com",
-   "ts": "2026-11-23T21:08:00Z"
   },
   {
    "titulo": "GP Pirelli define os títulos da temporada 2026 do MOTO1000GP na Super Final em Goiânia",
@@ -2100,24 +2290,14 @@
    "ts": "2026-11-23T18:17:00Z"
   },
   {
-   "titulo": "Kawasaki GPZ900R: The First Ninja and the Bike That Stole Top Gun",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3N2NnJQSW1DN3JZVHptbmcwMjdMZHp5NkMweWo3aTFtNjRieGxtRnJNcU5Ld1Z6Zkd4MXBuaTA2NEEzU1FRajdIcDVDNkM1Y3NJSXdLU0lFYjJrcVhFQ3NDRlh5S0JKTTFsZXBWR1o0NVVIb1BtSm53SmxaQ0ZaQmFoUTdxWTdVaEtNS2lZRmJCdVJmbTVxdU53?oc=5",
-   "fonte": "WebBikeWorld",
+   "titulo": "KTM 390 Adventure (350cc) Review: ₹62,000 Cheaper, But Worth Buying?",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ1dHOU5ZX3F5NllDTGZfVDFoYVRUVlFSM2xfZl9wY190MDR2bkl2YWQ3eGdWcXFFMF9BSk1kZU1kWG41MkE3MG5GaXgxV055eG5XZmlWSXZPeFdBQWVMMURlZk5nTUtiMWgtQTJHdUVpZzhqUDkxNm9oRzZZNzZPNzBiRVRyTlNHbkxMcElUb3JkaUlid2hZenNsSDF6Yy16SzA5MjZ3?oc=5",
+   "fonte": "IAMABIKER",
    "ig": "",
    "escopo": "Global",
    "tier": "Mundo",
-   "dominio": "webbikeworld.com",
-   "ts": "2026-11-23T15:41:09Z"
-  },
-  {
-   "titulo": "Lecuona and Dixon carry the WorldSBK banner high in MotoGP replacement duty at Portimao",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNTRlYlhreU0zN0g1M3RkTXpaNXlmNEwxaWsxU0lfZWtuV2g0eXVWNXA1eHptc05LbDRybC1rai1qNzN5Y3gzdXR6c1pTX0l0R3B2WHN0QUJkM2Y3cTNuTGtISzdjcUxTQ2VnTFVCeXZoRzhOdkZOWUJORHhzLVA3dmw4alB4UXhyc3N5QzM4YVhyNWd5b1ZydnJiWl9WQ2x1LXpzUG0yYXhPZUdEXy1jdGZhVC01M1BYX3BxWWtlXy1IdVZ1UlZEbTM2bjh6a1FJNjE2b3Fn?oc=5",
-   "fonte": "WorldSBK (Superbike)",
-   "ig": "worldsbk",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "worldsbk.com",
-   "ts": "2026-11-23T12:18:57Z"
+   "dominio": "iamabiker.com",
+   "ts": "2026-11-23T11:35:03Z"
   },
   {
    "titulo": "Construtora de motos elétricas Stark Future avaliada em cerca de 1,2 mil milhões de Euros",
@@ -2150,6 +2330,56 @@
    "ts": "2026-11-23T08:14:48Z"
   },
   {
+   "titulo": "Janus Motorcycles Just Laid Off All Of Its Employees And Shut Down All Production",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWTFucndkeXFXY21fZ2ZvRzlCNVZqZTlvVXBXdGtBbEE1M1hWNy0wYTZTVWRkcmpMcXRneHFwcFRSR2NTVnc1OGY4MnY4Q0RidjlSdmo2Zi1iUm1VS29vbFRmYVJBU0RWVjN1S1c0VUhuMVQ0V0Q2Q1pvbFk0bXJuQkJSQWlVaWFCbHl0eFdzSXVuTWZaNjV1R3NfZVBlQ0k?oc=5",
+   "fonte": "RideApart",
+   "ig": "rideapart",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "rideapart.com",
+   "ts": "2026-11-23T08:00:00Z"
+  },
+  {
+   "titulo": "Kawasaki GPZ900R: The First Ninja and the Bike That Stole Top Gun",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOS3N2NnJQSW1DN3JZVHptbmcwMjdMZHp5NkMweWo3aTFtNjRieGxtRnJNcU5Ld1Z6Zkd4MXBuaTA2NEEzU1FRajdIcDVDNkM1Y3NJSXdLU0lFYjJrcVhFQ3NDRlh5S0JKTTFsZXBWR1o0NVVIb1BtSm53SmxaQ0ZaQmFoUTdxWTdVaEtNS2lZRmJCdVJmbTVxdU53?oc=5",
+   "fonte": "WebBikeWorld",
+   "ig": "",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "webbikeworld.com",
+   "ts": "2026-11-23T08:00:00Z"
+  },
+  {
+   "titulo": "The Strange, Short History of Diesel Motorcycles",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUmU1TDg2WUlRY2NmMHJTemNtNExLUGxSeFRFVzJ5SGJFTGF5MDZRYnB4Sm96ZFU3bnV6Z3RsN3BUcFJMVGxRc1BWejJfczZLU3p6RWc0YXJ3cHB6cVZjRGhXcDBncU5sM29aRE8xU0w1bU9hNEdvRTFFZEl2cWNLRms3Yw?oc=5",
+   "fonte": "WebBikeWorld",
+   "ig": "",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "webbikeworld.com",
+   "ts": "2026-11-23T08:00:00Z"
+  },
+  {
+   "titulo": "Lecuona and Dixon carry the WorldSBK banner high in MotoGP replacement duty at Portimao",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNTRlYlhreU0zN0g1M3RkTXpaNXlmNEwxaWsxU0lfZWtuV2g0eXVWNXA1eHptc05LbDRybC1rai1qNzN5Y3gzdXR6c1pTX0l0R3B2WHN0QUJkM2Y3cTNuTGtISzdjcUxTQ2VnTFVCeXZoRzhOdkZOWUJORHhzLVA3dmw4alB4UXhyc3N5QzM4YVhyNWd5b1ZydnJiWl9WQ2x1LXpzUG0yYXhPZUdEXy1jdGZhVC01M1BYX3BxWWtlXy1IdVZ1UlZEbTM2bjh6a1FJNjE2b3Fn?oc=5",
+   "fonte": "WorldSBK (Superbike)",
+   "ig": "worldsbk",
+   "escopo": "Global",
+   "tier": "Corrida",
+   "dominio": "worldsbk.com",
+   "ts": "2026-11-23T08:00:00Z"
+  },
+  {
+   "titulo": "“Esse médico ainda não me conhece”: Felipe Comerlatto e a determinação por trás de cinco títulos",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE02M2xPSldvNG13REdsbHN6MjdoN2YxcEo3M09iWlpWa0JzNG4wcVdfcnB6LUxCNk9rS3N4bFU4Sy1GMTloZ1psNzRodFFCMlBsQWhTRFhmSWYxY09oUll3SXkyendBMTMtYXNtSi1Ha2pZZl84bHRBYjVaYw?oc=5",
+   "fonte": "SuperBike Brasil",
+   "ig": "superbikebrasil",
+   "escopo": "Brasil",
+   "tier": "Corrida",
+   "dominio": "superbike.com.br",
+   "ts": "2026-11-23T08:00:00Z"
+  },
+  {
    "titulo": "2026 Portuguese MotoGP News and Results (Updated)",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNODhjYTlZZzIxaHVxa3dNbG9nOGRwNUJJTGV1bEk0NTZDbjRUTE93VmJ6QUNTZkV2Q2FqVDd1YlY0X3pfUTFPZVZXa0o2VmxxZkhUUmxTOHpRVWNzclVXYXRickRtRFZnbzBrMWdXUGhfS1gwTTgtYkpNT2kySFAxUFBwWThjN0s1VHc?oc=5",
    "fonte": "Cycle News",
@@ -2170,26 +2400,6 @@
    "ts": "2026-11-22T15:00:00Z"
   },
   {
-   "titulo": "2026 Paris Supercross Updates and Results",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeUhxaDZjMmVPd0tabnhZdW1DTjJEZkpfUHlTZjFjZ2MwckNHU1Y5cW80RlFHZzhScWt1YzQxU0VCWmtpaF93MkVzbExQRHU2b0NyeF9RVFpjOUtvZGhXWXU5SEFacWVnOFdPa3U0YkZkNF80cmpYSGxBdUhOYkJvdFhMZUtrd1ljS2xZMA?oc=5",
-   "fonte": "Cycle News",
-   "ig": "",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "cyclenews.com",
-   "ts": "2026-11-22T08:00:00Z"
-  },
-  {
-   "titulo": "Marc Márquez is MotoGP World Champion. Second consecutive Riders' title with the Ducati Lenovo Team",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX0UxLVNxUjNraFBPQ01INElNNWg5SzFfOHExOTVoR0k0eUdZakxrRHhaVnZFQVJ5QVRoN2dZTnNJajUzWUZHcHNZbnNMREJ6Z2RzWkNBVVZMcHgwZmZzS3ViQUF1aGE5ZjhsRV9PZTQ5N3RTbWdSU1hGdHVhMzRMZHlqQ0ZzZmJIUko2NEFUeXRkSFoxaVBvTm9hLVdMVTlWV0ZEcUxUUjl4VTQzUFhpNlFpT2JJQlBpVjlNeXVCa2VMSE9nS2lKREwxd3pkcVk3dTR5ZQ?oc=5",
-   "fonte": "Ducati Corse",
-   "ig": "ducaticorse",
-   "escopo": "Global",
-   "tier": "Corrida",
-   "dominio": "ducati.com",
-   "ts": "2026-11-22T08:00:00Z"
-  },
-  {
    "titulo": "Destination Portugal: Márquez at his second match point, Lecuona makes his Ducati Lenovo Team debut",
    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONmRBVElBVW5TeS1aRk5VcXpBZ0lndjByMWxka0dCaWE2ZkhBc2t5ZXlSNVIxVDVydkdKbnc3dV9tUjZQVnRlY2RzbkdSaXdRWUdoSHhiWDJpblJYdURJLWlyYTFnT2d2UklGcjJ3QXVONThBaWUxRnpYV1ZkUDFGSzhseEtiSktYMlpNbGxqdnp4SVV4MDFiLTgza1pBS1VQVDB1ZmJsSDBVM0dST0FWQUdzTlJ1VE5KRlQtWmppSWRXTTdodW9OWlVtZw?oc=5",
    "fonte": "Ducati Corse",
@@ -2200,44 +2410,14 @@
    "ts": "2026-11-22T08:00:00Z"
   },
   {
-   "titulo": "Triumph revela a Street Triple 798 RS no exterior",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUFczVzV0X0ljNENSYkE1ZGRJOUprQUx5TDNlMGV5VHRRVjBfdEhLUldubmpjQmZnYWZZb0Z4azJjRVBwOVNXa0ZaSUh4TnhoS3VHSk5FUU9OVnJwTFBYT1FZN1dIdnZpckpIeVpRY3lvMjRvMnFIbEV4Q0diVUlxMmdDMzRzUQ?oc=5",
-   "fonte": "Revista Moto Adventure",
-   "ig": "revistamotoadventure",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "motoadventure.com.br",
-   "ts": "2026-11-21T13:48:27Z"
-  },
-  {
-   "titulo": "KTM trouxe até Milão a performance em formato supersport - KTM 450 RC",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVWIyR3JSUmJGel96N2F1VWRxY3RCMzlHTnQ0LUlCN3h1QzQxOU15dFR2MUJaWlFneWRDNHVHek1zZloyN1NLb2JoQUlTaks5THJ0NDlGVjhnTkN4NUQzeVE0QllocTFxMHlOR2xiekZHejA2Y1pod2dPSzNIRUlpQUc0MkxYLVM4Zi1hdm5VOVJmN2syY0U1dFA1RjJyN2NLdzVJNXlPMA?oc=5",
-   "fonte": "AndarDeMoto Brasil",
-   "ig": "andardemoto",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "andardemoto.com.br",
-   "ts": "2026-11-21T11:06:48Z"
-  },
-  {
-   "titulo": "Sensing Ride: conheça o novo sistema de assistência à pilotagem da Honda",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV09URzVpOHpnbURjQ3Z6S1QxcjN5OVRjV2toQjBpUE9DZ25kazlUV01kXzcwUTYxX2lKU3BoRVJXWmtSeGxuYVFBT29uVzByX0xFelUxeF8wbEY4UzRTSkdkQS1KOHNGRl9YRHNJZWcwTjhTbnZDX3BhUDhkLVJ6U0Q3TTEwclhyTElvRFpvemEybXhyUnJOY1RteERJNURyYnc?oc=5",
-   "fonte": "Motociclismo",
-   "ig": "motociclismo_br",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "motociclismoonline.com.br",
-   "ts": "2026-11-21T08:00:00Z"
-  },
-  {
-   "titulo": "Chinese manufacturer to make British Sportbike debut in 2027",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeTJhamY3V3EtSjJvWEhwTm0wQ2dmU2k2NTZDZm9aZGh6NTFXenlpUVRNR0VaNzdqTWZFR19vY3V0c2FCc2cyeVliOUJLeVAtSzJia29DWl9OYlU4VlFONG9feUZlQ3BFY28yWHN3ZGFzUjFVZGJxay1qaXdaNUZPZlhPbGdFOWNqNVhrNGV5TkJ0WVVnTTViVTlaRkxTUDY5MTlFYkE5WEo4Y2VmdHNIcw?oc=5",
-   "fonte": "Motorcycle News (MCN)",
-   "ig": "motorcyclenews",
+   "titulo": "Honda CBR900RR Fireblade: How Light Became the New Fast",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBON0RqSGxRem9nbmR0dVJ3ckhxbkstcFJ5eW5kY2tMVHNpRHQ5ampMV2ROdVlmVE1KbjFNSHRLSDhDYTVzNUpQdE1kZ05YM09rMkVrZVYwWmVud0NjTXZFZ2didzBkVjAxczhpdFVvTQ?oc=5",
+   "fonte": "WebBikeWorld",
+   "ig": "",
    "escopo": "Global",
    "tier": "Mundo",
-   "dominio": "motorcyclenews.com",
-   "ts": "2026-11-21T08:00:00Z"
+   "dominio": "webbikeworld.com",
+   "ts": "2026-11-15T21:56:27Z"
   },
   {
    "titulo": "Tour Operators - Rider Magazine",
@@ -2250,16 +2430,6 @@
    "ts": "2026-11-13T17:38:50Z"
   },
   {
-   "titulo": "Buell - Rider Magazine",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4yaTg0TDRUTldkcWgxMlJPQWdOZjQ2a0ZXLUdPZjFabUhkNldrRHpYTHF1Q0lPVmhyUERiaGlHZ0dHSmZ2U2xHajdnTE01LURXak40RmhrX3MxRlFRWTZmR0ZEZGNCdndJajVsSw?oc=5",
-   "fonte": "Rider Magazine",
-   "ig": "ridermag",
-   "escopo": "Global",
-   "tier": "Generalista",
-   "dominio": "ridermagazine.com",
-   "ts": "2026-10-20T14:30:54Z"
-  },
-  {
    "titulo": "Letter From The Editor",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1EZVIzZG43blhReHFsRk1OTHlSc1VkNVgxM19LU25CeUlYWmxpWlpaTHpEWEdkNjViZXdTeUdUVmdnem5vREZmb1dmSlY1cEpXQ19rVTIweXhjS19meUhxdmNMdi0xXzg3OThnSlktU2xMMTliLXkzc1FkT0Y?oc=5",
    "fonte": "Rider Magazine",
@@ -2270,14 +2440,14 @@
    "ts": "2026-08-22T04:30:56Z"
   },
   {
-   "titulo": "_RR Slider - Rider Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1N24xUnJXbkZxenhrYU01WEticTlMYmFnblRBMndSQ1VnVmF6NFZuS29uX3lKOTBqbmVBdWtKZXVNN1dQYUFXXzB6S3VKeUFJRUxrTmdrUTZiaTFnOHFEMDloS05mZw?oc=5",
+   "titulo": "Paved - Rider Magazine",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9LTDd0SzRRQXdtQkRWektDNGRkd19nd3V5VFN1VUtIX3RnQldVOUpXbENoU19weWRMenhlTmVzaGF1aGtmYm9YVUlHVDJGYm41T0lFSTNNYTYtbi1TSldzVnRsQmlsRnBDYlE?oc=5",
    "fonte": "Rider Magazine",
    "ig": "ridermag",
    "escopo": "Global",
    "tier": "Generalista",
    "dominio": "ridermagazine.com",
-   "ts": "2026-08-21T16:18:08Z"
+   "ts": "2026-08-21T17:11:51Z"
   },
   {
    "titulo": "What's going on in UK motorcycling: August 2026",
@@ -2330,34 +2500,14 @@
    "ts": "2023-11-09T19:42:28Z"
   },
   {
-   "titulo": "Harley Davidson Teams up with Marvel, Yeah, the Comic",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FY0JFbkNmT0NpTlpfSXR1c2RGSU1xN2t5S09KamRteXZvN3FRWTBteWhYWlZuWk1PcC1DSHRUWDVZNXpNN1lna3VaU1I0clZsVGExdGhQc00wd1dzckNZd2oxc0F0dVg5b19DWFpMODh0UVBmdVA3dg?oc=5",
-   "fonte": "WebBikeWorld",
-   "ig": "",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "webbikeworld.com",
-   "ts": "2023-02-21T08:30:37Z"
-  },
-  {
-   "titulo": "Meet The Hosts - RevZilla",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwVzdUSW1wU09IWjZGT3FtNlN4RGtBOUdLcHNqRFBRS3hFYnM2YkJRZk1QeXctMGxBamNKRDlRT3hyY2t2ZXVqaHZkYkdlMFloQ3FjczF3?oc=5",
+   "titulo": "ECE 22.06 Helmets",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NdW5wOVhFV0xrVks5b1d5TjRyMWJrdWtfQWtUOTgta0FlWXIzOEc5VC1CRkRWZFo1Y2F1cnFnZk5HWnJkd200ZnNEMlhjU2dJaFk1WVA4SlZqUEdKc2xJNlR3?oc=5",
    "fonte": "RevZilla Common Tread",
    "ig": "",
    "escopo": "Global",
    "tier": "Mundo",
    "dominio": "revzilla.com",
-   "ts": "2022-09-17T09:58:03Z"
-  },
-  {
-   "titulo": "LS2 Thunder Carbon Helmet",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5TSmRCNXg3QWYtZTVxOFhmSXJpSUhtOHN4clNEOGlIV3RQODVnQjdINk04VE1samkxaXQ0Vm9MMDJzaDM1S3pGTHlQamM3YXIzUzd6emphTEdGR3VsVWJOaEFGdExMOUpDYkFBb25B?oc=5",
-   "fonte": "RevZilla Common Tread",
-   "ig": "",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "revzilla.com",
-   "ts": "2021-08-18T21:08:31Z"
+   "ts": "2023-05-01T10:14:05Z"
   },
   {
    "titulo": "Arquivo de MOTOCROSS - Página 213 de 544",
@@ -2368,16 +2518,6 @@
    "tier": "Criador",
    "dominio": "motomundo.com.br",
    "ts": "2020-09-19T20:10:51Z"
-  },
-  {
-   "titulo": "Arquivo de MOTOCROSS - Página 207 de 526",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pQUNaZjcwazcyNktqa08yLVU0WGdqX0VhdTFYY0x0Y296WnM4dC0zVGE0b0ZlUVZLcFd6RjhNaFFTVlFsRFNLdGdpeWtpM1FKcUlIODhxRUpKZnRP?oc=5",
-   "fonte": "MotoMundo",
-   "ig": "motomundo.com.br",
-   "escopo": "Brasil",
-   "tier": "Criador",
-   "dominio": "motomundo.com.br",
-   "ts": "2020-07-26T11:25:57Z"
   },
   {
    "titulo": "KTM Motorcycle News and Reviews",
@@ -2400,16 +2540,6 @@
    "ts": "2019-03-21T16:36:28Z"
   },
   {
-   "titulo": "2018 Honda CRF125F (Big Wheel) Parts & Accessories",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE05ZUZ6YXRPdnY0b1BzTjdvSW9TdDRpcDR1dFl6UkVnaG0wRW9fTV93MDN0UTdhYXZXeEpWTmRXNm1VUDNGYjNuTWhOeVM2WXBiWnFONHdyTHVTdjZvSE5tSnRUM3BnUVFiX0pj?oc=5",
-   "fonte": "RevZilla Common Tread",
-   "ig": "",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "revzilla.com",
-   "ts": "2018-04-11T19:35:20Z"
-  },
-  {
    "titulo": "Custom Painted Motorcycle Helmet",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50MGdtX2dwdXh6NV8tV1ZacFlBQ3JsZERiY3VYOFpUbFFxUXpNT0FTa21Cemk0WlBiblVKQjZHTzZDcmR4YkJsalM1WlJsRk5CVUh1YXJxbWNvODUxX2lhaTUxYmFMdklFeFVvYm04WQ?oc=5",
    "fonte": "WebBikeWorld",
@@ -2420,6 +2550,16 @@
    "ts": "2017-12-01T08:10:55Z"
   },
   {
+   "titulo": "Suzuki DR650 Engine Case Guards Review",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTmFXR2lSVUNCR0M4VkVWTDJZWTNuM0JnTGUyTHN6cWhfc0RyQ1VVbVdMajBhYno3WjJqbXJwOEZKaWVhbmdPd0JmaW56SUNrdWJPYmQ3SWtWbGJYcnJNUFRoSEwwaXNLTU1fOGVrU1Rpdk5jeDJZ?oc=5",
+   "fonte": "WebBikeWorld",
+   "ig": "",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "webbikeworld.com",
+   "ts": "2017-12-01T01:22:39Z"
+  },
+  {
    "titulo": "Paul Smith Triumph Bonneville",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NS1JWbDB4Z3Z2THVZTUNDTHF1ZHhaM24xX001YUtHWEdKa3FxSmdBQjBGT2FrVUlfOXlPN0puQVM4dEdHanFJTVR6QVJnOXpGWjg1N2NxaEdxa2s0TEsyamhNeWRmdmlOV0tR?oc=5",
    "fonte": "WebBikeWorld",
@@ -2428,16 +2568,6 @@
    "tier": "Mundo",
    "dominio": "webbikeworld.com",
    "ts": "2017-11-30T21:56:12Z"
-  },
-  {
-   "titulo": "Repsol Moto Chain Lube",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE00MTRYS291VXFJbTFPbElBMnE2T1FQYmRtWXlXY09qVXVlYThnLUl5aEp5b1V2aHZLSGlIMU9MMWFiNFcyWmczaTZjWjJ4TU1YblZKRUplQzZJMTVhM1llNDRB?oc=5",
-   "fonte": "WebBikeWorld",
-   "ig": "",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "webbikeworld.com",
-   "ts": "2017-11-30T15:11:35Z"
   },
   {
    "titulo": "Wizards Metal Polish",
@@ -2460,16 +2590,6 @@
    "ts": "2017-11-30T10:24:04Z"
   },
   {
-   "titulo": "BMW C 650 GT Backrest",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xUDdRc01NcUEwaVRUaDB4ODFmRzZ5b3FZSXI1WTBKSHBKLVFGWUpEQ3dkVk1MQlJSbF9JZGZTWUVyOGhSUjVIb3JVUFp3cWpSV2RYeVJzbEtock1xV0NkMA?oc=5",
-   "fonte": "WebBikeWorld",
-   "ig": "",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "webbikeworld.com",
-   "ts": "2017-11-30T04:44:37Z"
-  },
-  {
    "titulo": "Buell EBR 1190SX Preview",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YZ0RVcUU0OEVWZ0tKeXVnTW5CY0tXVnI0OGk0RlNodHBESjluN1U5NUxMU1lDYThwdDFJQ2h5OTRySWd3RTFIOGNoc1RTMXJEOG93MUlDZW5wME45?oc=5",
    "fonte": "WebBikeWorld",
@@ -2478,26 +2598,6 @@
    "tier": "Mundo",
    "dominio": "webbikeworld.com",
    "ts": "2017-11-29T15:44:31Z"
-  },
-  {
-   "titulo": "2026 Motorcycle & Dirt Bike Cyber Monday Deals",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1JVkZ6azk3NVRZNE9DRzc4dzBveWNWYXUxSGt0dnItYXZYTDV0YW55YjZEb0pWNV9Qd2FGeVNTeWV3QnVlcVZPQnVtWTRZYUFSRUM4ejAzcG1GVUFMdy1fcnVqMXI?oc=5",
-   "fonte": "RevZilla Common Tread",
-   "ig": "",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "revzilla.com",
-   "ts": "2017-11-16T23:13:51Z"
-  },
-  {
-   "titulo": "Motorcycle Balaclavas",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PVWEzNmJBX29aVnpaQkFiREdHMnRmRlJQRVg0d3F1dFp2ekJJQnJpaTg5SmFHUW1sY3RleGxHS2VvdGNBVnZ1eEFXU1ZtRFdOWEZhSGEyajZnQQ?oc=5",
-   "fonte": "RevZilla Common Tread",
-   "ig": "",
-   "escopo": "Global",
-   "tier": "Mundo",
-   "dominio": "revzilla.com",
-   "ts": "2017-11-08T05:09:43Z"
   },
   {
    "titulo": "Street & Sportbike Pants",
@@ -2510,95 +2610,125 @@
    "ts": "2017-11-07T11:55:13Z"
   },
   {
-   "titulo": "Arquivo De Abaixo De 599cc",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWX01DM2RsS2hkc21yNTNQdzNOV3RDUGRBMmVpdDRveHJ2YmFvTDFhM1pudU9Bd2JIYXJ0bDhyeVg3WUdxMm1UUDM1bnpRdXhFWXdmRkJFQXFKMmM?oc=5",
-   "fonte": "MotoRede",
-   "ig": "motorede",
-   "escopo": "Brasil",
-   "tier": "Brasil",
-   "dominio": "motorede.com.br",
-   "ts": "2017-09-03T18:17:31Z"
+   "titulo": "Shop Motorcycle Riding Gear Online",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSa2dZTFNTRUZ2OThraHBxa21PNmNMY3NNOS1tZ1duOEdkUFRORU5UbW9CaFIxcXlaQ2Z1QlRkVzRSMkxqMlRIb3U3SG1PQ0ZTWWpCSUhkRnRjQW8?oc=5",
+   "fonte": "RevZilla Common Tread",
+   "ig": "",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "revzilla.com",
+   "ts": "2017-11-07T11:45:20Z"
+  },
+  {
+   "titulo": "Forgot Password",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MbHE1VGU5bmMySVV1aGE2azBJZFRURlBPcWs1dmRMQ1d2VWIzVW5NQjQtaktmYmNqSHI0OFBpWmtRQ2l5TkNBbk1xbkdYb0dwVkdNRzE0Z2E?oc=5",
+   "fonte": "RevZilla Common Tread",
+   "ig": "",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "revzilla.com",
+   "ts": "2017-11-07T11:05:10Z"
+  },
+  {
+   "titulo": "ICON Gear | Motorcycle Gear & Helmets",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE80V0lHeThaVVRZV0JkckkwMGctQjVlclNpMUNOLWYyZWx5UTBEOFlpQXlfNjJNdEpxbTlyVnExMzdWNEU?oc=5",
+   "fonte": "RevZilla Common Tread",
+   "ig": "",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "revzilla.com",
+   "ts": "2010-10-12T22:51:44Z"
+  },
+  {
+   "titulo": "Bluetooth Communication for Motorcycle Helmets - Intercoms & Speakers",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OOW9wSUFxT0RYbU5kbnlhUEhaNU00QkhUejBqUDE5Rk1URHhPMFdvSzNqc3BSbFBMTF82NVkwX1hyVXpYRjczamNNc0dyUkFORWIwa3RpZGN1VkVVeEhGTlA1R2hFelNka3hJZQ?oc=5",
+   "fonte": "RevZilla Common Tread",
+   "ig": "",
+   "escopo": "Global",
+   "tier": "Mundo",
+   "dominio": "revzilla.com",
+   "ts": "2009-10-11T10:32:14Z"
   }
  ],
- "total_materias": 211,
- "materias_24h": 44,
+ "total_materias": 224,
+ "materias_24h": 51,
  "reddit": [],
  "em_alta": [
   {
    "tema": "Motogp",
-   "mencoes": 42,
+   "mencoes": 46,
    "materias": [
     {
-     "titulo": "MotoGP Valencia Test LIVE: Follow the start of the 2027 era",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSjNjX05xUkJ5RU1nQ0Q1ZkR2cXdTS3dhSnczaHNBYUN6Rk9RNlFMWE1rM2tCd09waDJRUTZ4T1FVNFRKQktVLTlsUHU3bXNLUEV4MTNXSV9rSlFqT2E0a0xqVWFzbUJScXZ5eXhadEdrMlVBcnotMzh1N0RVUHZkTHd5LVVBUWZnYVJJTEtzcjZOVTBlZEp6MnBCWVoyaXhMblZQSG5xOXAwbzEt?oc=5",
+     "titulo": "Yamaha Factory Racing Riders Make Positive Start to New MotoGP Era at Valencia Test",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORUdZektYRkN4UkRKMDhaSXlXZ2hPNFlYdzJ5dmswcHk0TkkxSUtzMmpDdFk0Qk1MNkxIZFJUNTlwYjZ1ZnlDeXNKLVhfRGZjMFJkZGhmVlRWb0NIQmtZdnlJcjdhdWxHa0g1Yl9ub1VQakhNWFZtaERmRWdYSEFKUUVQaV9RNGdIQ1JFdE12d2ZfbFR4U2ZZUll6dVBaWmVUOXd1ZzJqaVJEREVIb3NzMjl3dml4b3RWWXBCN3NVVzF1X1RG?oc=5",
+     "fonte": "Yamaha Racing"
+    },
+    {
+     "titulo": "MotoGP Valencia Test as it happened: Catch up on the start of the 2027 era",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTDFYc19GZnJyNXl3M3hBdEFCVmVYMmUyejdCTUxEQThJeGdDR1RBX1RfVnpEdVFmaXN4TGN3a3NTNFlheV9IdUN5SkM4ZTNsNjRIcGRqSVhvSUdfbDdsVXlZOTZoNkJUTnBMM0RKbGpXQUJHazhLWnljLTRkV0UxU3Zza1JpQno3SEZsN2Nlb1N6ZThONmRSaXd0N0lhNlgtclZlZXU0LUVOZUF1OHVMQ3RvM1pYUTVqWGpzVjVuR0s?oc=5",
      "fonte": "MotoGP"
     },
     {
-     "titulo": "Ducati confirms Marc Marquez will ride in Valencia MotoGP test",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNczRkaTh0QWh1Q282dlhmeGFKVWVxY1ZpR1lGZEVoMnRnMDVaWXdWT1BaeFpLSnN3bkhUTGdWSVhPWUdOTFo5a05ycU9VT005a2QyS0d0dkZfc3JvUkVTRFF3a1VQdmJqc3VsN1NyUXY1TWtsYkxfZnN1ZlJHMzZOcDR1LVRibU1qaHB0LUxuTmZlWnJTOFY2U1l3c3JFOXFORXJwMHJn?oc=5",
-     "fonte": "Crash MotoGP"
+     "titulo": "Eight things we learned from day one of MotoGP 2027",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3lJSEJuVENpcVZwZ2w5V0VvdENzOG9KVG1pdFBBNVdZQVhZUW5MOWdQZTNvZ0c5R3RfbGhKQXFjOVNSZ2lkcThWS2RUUzNOb3JuWkExLWJmZXVVbURVUUk4NUZXbGwxZTRRdDhYU195dWIzVHFSS0xweHQ5eU8yeGpELUpyeXRYc0FhUQ?oc=5",
+     "fonte": "The Race MotoGP"
     },
     {
-     "titulo": "Pedro Acosta gets anti-doping call on eve of Ducati MotoGP debut",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2ZIbFlka3phQWtpWWpab0FNZk1wbmxoU3B3bS04RDRzcE03T1JxQ2lhMkpfQjU0aTZySkR4VUk5QW5HYUJxQ1lJS25BdXdXSkViUVNMTEItNU1kUE5HLU1WNVMwYi1DTnNzQTJMS28wNzR6ZHJZY1ZrYk9WdW1LV2t3di11Yjh5RXprb2dCdVpIUl81NkNneF9pYk54LXpJOTl3Ug?oc=5",
-     "fonte": "Crash MotoGP"
-    },
-    {
-     "titulo": "Marc Márquez claims the MotoGP World Title. Ducati makes history with its fifth consecutive Riders' Title",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWTZKZ19CZmxPV01NUHU5TGE5bXBEblNJOU1pNTRGSGRnYTk0bHZ4eDZ1WXoxZVpiWmZrU083QVVVRWpIeG93S05yNGFJM0VIZXdDNnhhRC1CNUtwd3BHVUtRM094TEtBSU4tcno1R2ZyM0lqS1BGcURDb3JNMEotcXpmbWNzU183blJOcFhtVnBNd0tTREVxNEhKbHJIX3BYR3lSNmZBMXNSWS14bFhwdHdhLUQ2SUxrSXJ2bjRhcHJ6NkhzUWxURHVJYmFEZ1VBSzVV?oc=5",
-     "fonte": "Ducati Corse"
-    }
-   ]
-  },
-  {
-   "tema": "Ducati",
-   "mencoes": 18,
-   "materias": [
-    {
-     "titulo": "Ducati confirms Marc Marquez will ride in Valencia MotoGP test",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNczRkaTh0QWh1Q282dlhmeGFKVWVxY1ZpR1lGZEVoMnRnMDVaWXdWT1BaeFpLSnN3bkhUTGdWSVhPWUdOTFo5a05ycU9VT005a2QyS0d0dkZfc3JvUkVTRFF3a1VQdmJqc3VsN1NyUXY1TWtsYkxfZnN1ZlJHMzZOcDR1LVRibU1qaHB0LUxuTmZlWnJTOFY2U1l3c3JFOXFORXJwMHJn?oc=5",
-     "fonte": "Crash MotoGP"
-    },
-    {
-     "titulo": "Pedro Acosta gets anti-doping call on eve of Ducati MotoGP debut",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa2ZIbFlka3phQWtpWWpab0FNZk1wbmxoU3B3bS04RDRzcE03T1JxQ2lhMkpfQjU0aTZySkR4VUk5QW5HYUJxQ1lJS25BdXdXSkViUVNMTEItNU1kUE5HLU1WNVMwYi1DTnNzQTJMS28wNzR6ZHJZY1ZrYk9WdW1LV2t3di11Yjh5RXprb2dCdVpIUl81NkNneF9pYk54LXpJOTl3Ug?oc=5",
-     "fonte": "Crash MotoGP"
-    },
-    {
-     "titulo": "Marc Márquez claims the MotoGP World Title. Ducati makes history with its fifth consecutive Riders' Title",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWTZKZ19CZmxPV01NUHU5TGE5bXBEblNJOU1pNTRGSGRnYTk0bHZ4eDZ1WXoxZVpiWmZrU083QVVVRWpIeG93S05yNGFJM0VIZXdDNnhhRC1CNUtwd3BHVUtRM094TEtBSU4tcno1R2ZyM0lqS1BGcURDb3JNMEotcXpmbWNzU183blJOcFhtVnBNd0tTREVxNEhKbHJIX3BYR3lSNmZBMXNSWS14bFhwdHdhLUQ2SUxrSXJ2bjRhcHJ6NkhzUWxURHVJYmFEZ1VBSzVV?oc=5",
-     "fonte": "Ducati Corse"
-    },
-    {
-     "titulo": "Marc Márquez and the Ducati Lenovo Team make a very positive start in Valencia. Marc tops the Practice timesheets, while Lecuona is nineteenth",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZFdHLXFuRDBjVW5qTFZwNW9XbEJDVjFoUWFTN1FwYTZMS1IyS25LZFdaV0RRUHJhRS1VblplS2w1Zy10eWV5Uy03RTJEd3FzNWp6TEVVNUJXNXF5MjFQNDhvNUk3djNhc0p3TDJXdHhydkJaVTFidWxETEFBUUpLQ1lKRGQ5MlFvWEY3WnRLUXJzMHBiWGxydkVKRXlnTHNRTEM1RC1hTHU2cHNWYXA2RV93ZlY2ZWU1YWNIenlxX2lZenN4T1c3RmxYN2pRX2Z3M1JtaGVkRU40S3VDTm5RVFZjZ3BRekpEb1hsUkxtd0VFYjF1N2tPQUlOYkNCczF0NXQ2OA?oc=5",
-     "fonte": "Ducati Corse"
+     "titulo": "First words on a new era of MotoGP",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPazRJZ05WRUZnOWNSM2M5TktqU3F1Tk5fd2JIZDFqVU1TRmp3S3dwdGZjUnFUeUZSb3U4cVMzbFZTQmVueFpoUkZvRGtnY1BwWElnMTJrVFJSSHA4b0NVT2VtTUxka3dRQmdnSlpnWXNiU0dwZEswRTRkdDZTY1h5NkJ6aWZRcW5mREg5TWh0UQ?oc=5",
+     "fonte": "MotoGP"
     }
    ]
   },
   {
    "tema": "Honda",
-   "mencoes": 15,
+   "mencoes": 21,
    "materias": [
     {
-     "titulo": "New Honda boss to give “whatever it takes” to put Fabio Quartararo at MotoGP peak",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMHo5WXJvSDZVTlNDMUJxeUVHdkhBVXIzY2JQLUtETFpzNEhfYlhnSVhRWV9Kc04zZzdqa1R2UmJHZFNfYktSS0FNZ2RPSFRFcWEyOExJRTdFT1NaT09VYVBsVnItZ0gtUjNzZjR3LWZfNkZLeTlVVjdpbkUyTFVMZnljQ3lHcVdnWG5CWllSNzhXbnNDeGxOUUJ1aE9vdE1vSmxVMjVCMkswZmp3TU9uZzlJLS0?oc=5",
+     "titulo": "Quartararo fastest on Honda debut as MotoGP makes 850cc history",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRXN1WFhVbGdrc1hJNzQwbUxPODNzeGZ0bTdzcVlHSEo3d0M0SXM3RENCUDZ5WGh0NFZPOF9MUGFzREVXWGJqV25yd01qOXZnV2VDZGRSRmlXR005b015YzltYmhCOTNJVWF6SFV3VFNOTDB6bEZBcVVhMUdFM2twcWVScmNwV2FyN2hvYlNyTDhuLUZVWUdFaFZYeDdTNXhjRy1xUkNTX0pvNXZlelZhaUNqNA?oc=5",
+     "fonte": "MotoGP"
+    },
+    {
+     "titulo": "Fabio Quartararo tops Valencia test on Honda debut as MotoGP’s new 850cc era begins",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaXM1NUIzWWFiaVNHRFJGWlZ2LW1pWTFJTi1PZ05VcERSUGtYb3Mtd0FmUklBMEw0X09pbWVuLXR6dGlfUC1rNXlSS1RTQlJrX29BMjNWcFF0Wm43R1Znd3czLTB1QjZSck1SWmVIUTVpNzItSWtqZUhveUxOQ1JIVGt5amZfT0RNZk9GM3NVZjVMdXdYMngybHdoU2hIS3RsWUh5a2ZBZWVOUnR1b3pReTM4R25wU1pOS1RrS1JiNW9iLURsY0QxX3ZZWQ?oc=5",
+     "fonte": "Motorsport.com"
+    },
+    {
+     "titulo": "Quartararo tops MotoGP 2027 test on his Honda debut",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbldMWUhnVzBmLW0tM1BKbDEtaGlhQ0g0THEwSDduSHhibkpsaFpEZ25XVXRJQmJKQTJOSDJpRlRIX0pHNW1OYmd5MWRoVjdWcVRsOUlLV01UUXJpOFVzS3ZWV3FFdXVKRmk0bHhHdFllRkt4N2FhYkpLemk2ZHJoSk5fYmphXy1HSzZ2Yg?oc=5",
+     "fonte": "The Race MotoGP"
+    },
+    {
+     "titulo": "New Honda rider tops first official 850cc MotoGP test at Valencia",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1p3N0VkMTVhU0ZXd2VGOV9FMkVlS2NKNWY4NkpiUWRRaDBSbmFtbHZNNjl1ZUVyekhPOHB2TkN4Nk5sN3dzWk1MX1loN3BGb2RfMDQ0TlB4Y1NYUHNpaFdWbHgxSWloMXI3Z1d2V3VJNWNOMC1Jb2JKLTY4UHBxVFBiRHNZZDZEbWJ1VDctVnVEVENXbk93?oc=5",
+     "fonte": "Visordown"
+    }
+   ]
+  },
+  {
+   "tema": "Ducati",
+   "mencoes": 19,
+   "materias": [
+    {
+     "titulo": "Ducati has not contacted riders to replace Marc Marquez, says team boss",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVdBZmNQWTRTT3dyb05MWTRCWG5OdVJnYXdBOGxEazc0VDlvVDB3UndFNTRhM0tqSVdEdUhFeUZnczVNX1dMVDgzMTFLR1JaVVJfZGs3dkljR2wwZllzVkpmOFFTNHdZS29aQmVmdUtPNzFyZWlseUpyX28yRk0tYlFHT1dOYTNienFxY2NKMDRZV0tSVHE0eXZ2WVZjcTVhaF9YSXlGcGxZdw?oc=5",
+     "fonte": "Motorsport.com"
+    },
+    {
+     "titulo": "Ducati: “No decision” on Marc Marquez’s replacement at Valencia",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONkhZYzMwdENyRUJZektFQ3NVMDhfdy1WSnZPNFFuYlhCYlV1LVRLdDdpWkJJelJzMFFiZFdJX3ZjSEszRlFzYUYwSEl6VWJJY2V5MVVPN0ZtXzJ2cmx3cHFiLVNGcklEeEJFMzZxbm80MHZPZUdDS0J2bVFrWXJhZ01vYVNUZUNkdmxGeDNxUDc3a1RYN2trSTMyamRYZw?oc=5",
      "fonte": "Crash MotoGP"
     },
     {
-     "titulo": "Honda XRE190 2027 chega ao mercado com novos recursos de segurança",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXE1QzN6b29tT1c3MFdyMnZRZDNSV2lEZllGX2F4OWNtdDlpNnF1RDBPR2s1VTBLN05pa2Nza2ZVOFZ4TGFzc1d5bjYzeDlpeF84TEZZWWpHbks2QV9SZHZLUlctN0Q3WlNmZU9DSk5seHI2ZkZhWDJsRm53aXZxYWdiV1NnUHRTV0NHcXZWekdReXBHZlBXRnpqWHRyaU85MkJRdGE0ZW80ZkptTWY0cFFDdVpsbjlFVU03WnI5RVQ2Z9IBwAFBVV95cUxOZ21QdUZ2YUdrRWNrVlI3LXdncFA5ZlJtU2Y4NlhBQ3o0aDNOMXdCRU40OXFmSnFCa096d2o5WURaSnRUMndkNEhMbmZmelFhbFltejRKWURldVFYZ20wU3BLa3o1RDRrMWNUMG1oN0dCY0VjRDNwa2U4aF9EZERHTk1JWlpPWUlFblN2dEd0ZzRaVmVuQTBxcnlJeVhxRjRFLW1CUW9yQlZWaVpYREgtYWVIYWo5M3lraUl4N3l5eWg?oc=5",
-     "fonte": "MOTO.com.br"
+     "titulo": "Raul Fernandez to replace retiring Marc Marquez at Ducati?",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2habC1SV2loRk5Pb1F3S0hJWmVCbGxPaGRtU01LQ1NMNlJJR3lyM2p5OVFTT2ctY2pod21ScFMwaGxDMkF0Q0FSdVlhVTQwbE0wQjRlOEViYXFETlBXYmRmdVdyNjc3Rlg1dURNRUtncWpBbmRVOXVCS0ZnTGlwVXF3YnZwRW9uUE90WExxb3M4YnFVOTNyUDlFTmVYa0lRdnd1LW9hREQweUo4eTlnc3hTYlFDWlEwZS1MQkJn?oc=5",
+     "fonte": "Motorsport.com"
     },
     {
-     "titulo": "Nova Honda XRE 190 2027: Veja O Que Mudou, Preços, Cores E Ficha Técnica",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVThpX1YtUjhMVnNFMHdzQnVNYzRIcnQybkthSTVrZ05HRkNjT0JpWHNsblhyUUJuYmFaTUQ5NkV5QXoxZ0tuNTNJeXZoT3psajBEOGpnMzhqdzhWbGRaRnNCdzN4dTB4bHRvSzlBbWJPZjdBUnd0YU1aTjMtdng3a093?oc=5",
-     "fonte": "MotoRede"
-    },
-    {
-     "titulo": "Teste Honda ADV 125 - Eficácia Total",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeDExRnEtT1RSVWZ2dWtWa0NVMHV2c0tjZllNMHppeDAtM2ZOa2pqQzY0aTJSbE9aSGlYcVdfMjVGVVVNb3JtNmJtR2w4Tk9vSTFDVFZocE0yZ1RFOFVmMHhnYnBxcnByd2ZkTHpSS2JENFlwTDdTWUc1dXZMd0Nha0dtYmNFa3FMZDlfRQ?oc=5",
-     "fonte": "AndarDeMoto Brasil"
+     "titulo": "Ducati’s search for Marc Marquez MotoGP replacement takes unexpected turn",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObGV5Y3hOYTZhV0E5Tm5mNlNWbWk0YjdzT3FTa1dkZ2JWVlRmb21xbHlMbXlNTWxTQ09PSzFmTTJENFBhbVFzSWlGU2w3TzBxbUxOaE9PdnpvaE5RbDEzLVExZnhTeUpQekVsT2ZBNVp6YW16NElqajVZNWwwMy13REU5cUpLbUxxd1l2dmZRVV9NWGlHR1BHbHZ2TkF6Skdk?oc=5",
+     "fonte": "Visordown"
     }
    ]
   },
@@ -2607,39 +2737,60 @@
    "mencoes": 14,
    "materias": [
     {
-     "titulo": "Ducati confirms Marc Marquez will ride in Valencia MotoGP test",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNczRkaTh0QWh1Q282dlhmeGFKVWVxY1ZpR1lGZEVoMnRnMDVaWXdWT1BaeFpLSnN3bkhUTGdWSVhPWUdOTFo5a05ycU9VT005a2QyS0d0dkZfc3JvUkVTRFF3a1VQdmJqc3VsN1NyUXY1TWtsYkxfZnN1ZlJHMzZOcDR1LVRibU1qaHB0LUxuTmZlWnJTOFY2U1l3c3JFOXFORXJwMHJn?oc=5",
-     "fonte": "Crash MotoGP"
-    },
-    {
-     "titulo": "Marc Marquez confirmed for Valencia Test",
-     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOd2R2cnBWMDdaQ1JDVTN6Q3piMTBkeTBwT2pSZ3FNQXhyaEpLX2xXWVVvZTVmZ05LSGNoVmo2VnlDRDFJR1pwTDY0WVkyWkpoLVRUQ3ZXU0VwcnR2TmJtMmNMVGlNNF92d0xRcXhZNEFrVC1CQWE3OGlXcW9qY1liRjhGbEhnUTcxYTlZdVBSYmxhWDRH?oc=5",
-     "fonte": "MotoGP"
-    },
-    {
-     "titulo": "The seismic repercussions of Marc Marquez’s MotoGP retirement",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRG84eC1JY0VaYXpLWl9ZakE4VWRQZ2tlN0JKTEJ0Y3Z2cFo3cG5acGZreGVFdWpGZ3VZUUR2ZHVYS0tGS3owa2dMMENUVmNWZnRaRW9HRkJpOFBJM1FTTE5ZY3NsNHI5LVgyaG83WDVDdU5tUWN2MlgtcHFQLVFSRk1kTUtDNDhpN3pTMU9CZ3Y2OGFhZHVhVHE2SmFjRXBXNWtsSw?oc=5",
+     "titulo": "Ducati has not contacted riders to replace Marc Marquez, says team boss",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVdBZmNQWTRTT3dyb05MWTRCWG5OdVJnYXdBOGxEazc0VDlvVDB3UndFNTRhM0tqSVdEdUhFeUZnczVNX1dMVDgzMTFLR1JaVVJfZGs3dkljR2wwZllzVkpmOFFTNHdZS29aQmVmdUtPNzFyZWlseUpyX28yRk0tYlFHT1dOYTNienFxY2NKMDRZV0tSVHE0eXZ2WVZjcTVhaF9YSXlGcGxZdw?oc=5",
      "fonte": "Motorsport.com"
     },
     {
-     "titulo": "Marc Marquez ‘a possibility’ for Valencia MotoGP test despite retirement",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLUdFd0NTMGZNRGQ0RWFwZ3BXRUlBQ2M4ZGs0MVRJQVBXc3V4djhvNnVyZE9yU1RXNW5ERk1yVnRqdFdGTGlEX21YeGxrVlVfNXliUHEyb0ZPMzNEUk55Q2U4SU1NWmhyUmU5WU9hZUZCQ3kwSmQxeUdDTkZqSk5va05GM2pDU0dxZ2NPYUkzV3RPY3hKelVHUGdNbDZYQmFDR0dCcXVJRENpQ0ZH?oc=5",
+     "titulo": "Tardozzi on Acosta's first day and Marc Marquez's replacement",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTHNiREFUWEJrQjVsM0U0YjZiRUNNRzJlSjBTaEt5clNraTBUeFl3QmJjUmNmclplZGt3dXN4ZGdjUHUteDBnRW8wUlh0aFBQcDlod0syRWdZOHl4Y2NNRE4xOExvRW9TN2QzRDFyWHdtRjdOeHpZRDJiV0J2ZldVQ2lvYmRuNzhBX2l1UTk2NGlScEpGcmRodkcwNTRJMUZVYWVvMzN2S2Y3a1JSbDNsQw?oc=5",
+     "fonte": "MotoGP"
+    },
+    {
+     "titulo": "Fabio Quartararo tops Valencia MotoGP test on Honda debut, Marc Marquez fifth",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTG5aUXZ3LTEwY25ubXZzTWRNMXRCNnpIMElQa3hEUDdWU09fZXhtYkp3bHBOWlJ0RjlrSTY3VmhSOFdyZUU2ZFpYNFJQTDdXalBMMUg1ZEE3b0VQS3pOVW91bEtqNWhObkhNNlFjMlFCQkR1MVhFMFNaeHg1QzJBczVaSkp4NjA4NEFtd3VHcnFsd0w1RzdJMDNlcmNtbXdyNHlWT1BFd0RuVU5WVlFDRWVkaTJXZ19O?oc=5",
+     "fonte": "Crash MotoGP"
+    },
+    {
+     "titulo": "Ducati: “No decision” on Marc Marquez’s replacement at Valencia",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONkhZYzMwdENyRUJZektFQ3NVMDhfdy1WSnZPNFFuYlhCYlV1LVRLdDdpWkJJelJzMFFiZFdJX3ZjSEszRlFzYUYwSEl6VWJJY2V5MVVPN0ZtXzJ2cmx3cHFiLVNGcklEeEJFMzZxbm80MHZPZUdDS0J2bVFrWXJhZ01vYVNUZUNkdmxGeDNxUDc3a1RYN2trSTMyamRYZw?oc=5",
      "fonte": "Crash MotoGP"
     }
    ]
   },
   {
-   "tema": "Marquez",
-   "mencoes": 14,
+   "tema": "Yamaha",
+   "mencoes": 12,
    "materias": [
     {
-     "titulo": "Marquez to test for Ducati two days after retirement",
-     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMW9HV29xdW5DbmhoQ0tsQjd2dk1tLXZiQk1jQTZYcEZzWUxUSGx2cDl1NlNJYldBdzhtYXhmNlVXRVRCdW90OFRmNFhfQmhVZ0lycFdUZDZOOG5GSlBoN3hkZ19iV0ZYVUNvLVdvbFVxMXp6SHg5UlFGNEMzNDhDd1Z1cUh0SzNWTWpmRWl6U3J1cHc4U1o2ZA?oc=5",
-     "fonte": "The Race MotoGP"
+     "titulo": "Yamaha Factory Racing Riders Make Positive Start to New MotoGP Era at Valencia Test",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORUdZektYRkN4UkRKMDhaSXlXZ2hPNFlYdzJ5dmswcHk0TkkxSUtzMmpDdFk0Qk1MNkxIZFJUNTlwYjZ1ZnlDeXNKLVhfRGZjMFJkZGhmVlRWb0NIQmtZdnlJcjdhdWxHa0g1Yl9ub1VQakhNWFZtaERmRWdYSEFKUUVQaV9RNGdIQ1JFdE12d2ZfbFR4U2ZZUll6dVBaWmVUOXd1ZzJqaVJEREVIb3NzMjl3dml4b3RWWXBCN3NVVzF1X1RG?oc=5",
+     "fonte": "Yamaha Racing"
     },
     {
-     "titulo": "The seismic repercussions of Marquez’s MotoGP retirement",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWMwVVVvOXBsc1c4bE0zTXhnM1Nla2RBRS0ySENXeXhyY0kyYWhfMFpfOFQwcEFkeEs1aHhuMXBySlpCR3V4YU5GMmhKVkQySkRNLVJaMV9fdjh6UkZoUDNFS1pSNUFwZ01YQk1vZmN2b3NLZ3B3OTlQc0N2SzctT0otQVViNzZGWEJKekI0N2VvcU9BQlNvem5fREFsVjhKeVpUTFp3?oc=5",
+     "titulo": "Yamaha R15 ganha conectividade e novas cores para 2027",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWDlfUEdsVVFwWTR5bFFpOHNXSGRNdDN5YUNHWVI3dnhFX2lqQ0EybXhndFUxY2hhOEdDeGVXSG1FOGRtLUNGUWlzbTQzaXc0RTcwYUZSTV9xanBUUWR2MWdSTXRTRWxEZ1prQWVxS1NSOWFra2V5eTZMc2ljTmhJSw?oc=5",
+     "fonte": "Motonline"
+    },
+    {
+     "titulo": "Yamaha R15 ABS Connected 2027: Preço, Consumo, Novidades E Ficha Técnica",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53UVIwSVlhYlR2anRIMDJHOWRDa3V2UzZOdkw0dTROYWgzRGttQVdSUjNGQ1IzU0JoSHZ3aXN0OTB6VmpCZjRmSklaVnhldWdzUlAybGktYzV2MExwYjVSTzRneGR1Nmlya3NfcVV3NDFIUExFbl9Va1l5QWY?oc=5",
+     "fonte": "MotoRede"
+    },
+    {
+     "titulo": "Yamaha R15 ABS 2027 é lançada; veja preço, cores e novidades",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXZLaVNLRzgta0ZpdmoydGluYVdoTHI5aWstcE1MQWxFS1U0MGdzTU05b2luU3E2UThnVV9aOWRMX2ZXRjNFQmstSXdGZTJYTEhUZjU2RUdZb2liWU9zYlB6bkt3OWhnTGlRX1o3a1h2SWNFTWNKTktjUW9HVnc4Nlp1RmExN0U2U0FidzZiSWtvaVFCVFBBSzFQTVIzYnpjU2hYQQ?oc=5",
+     "fonte": "Motociclismo"
+    }
+   ]
+  },
+  {
+   "tema": "Marquez",
+   "mencoes": 7,
+   "materias": [
+    {
+     "titulo": "How MotoGP can move on after Marquez's shock retirement",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQc1Z1UE1OY2ZrdDdjTDRMdjY1aEpMdDYtR000SFZLakNfS0ZwTTFYakZXYm9YUTc4NzVaQUJFUlZqNlducVF3aXRlUllSbmhZZlRIRjVsWnBZcmpodUhsdnVyR1hXdm5EWjZtNWhTV25acjdPbXJIUkQwZEYtZXNweHZobGVJVW1CQnpwcEo3WHpNWTZ6WFBNNTR1VHRYV21mN2VsUQ?oc=5",
      "fonte": "Autosport"
     },
     {
@@ -2648,35 +2799,14 @@
      "fonte": "GPOne"
     },
     {
-     "titulo": "Retiring Marquez could return for Valencia MotoGP test on Tuesday",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWd3ekN5UkJWb2RKV0tsUnE4WXlJNU9Nd1BOVVN1YmNXbEs2SjZ5TEVoY2VtNF9kdFc4a1p0c2Q0a1ZFanZ3YVE3RkQ0LTg0Z2Voc2pXQlRIcGZPYVF3eXAwdk9VTTZRQUpMWU0xRDNhc0xuX2h2MUtOTk1VVF95M0ZqbHA5VzNyZDNvNFptY2xjTkRYMFVOQm9kRF8wcmh6XzVnaFA1Q04tTXdSN3F2VHlZaXJmLXYtbXc?oc=5",
-     "fonte": "Autosport"
-    }
-   ]
-  },
-  {
-   "tema": "Yamaha",
-   "mencoes": 9,
-   "materias": [
-    {
-     "titulo": "Fabio Quartararo attempts “best burnout ever” on Yamaha MotoGP farewell",
-     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR1g2ZlZwRUxfRzNpWGk1LUJ1SHphdC1sN2hveEs0Ny1PVmlGVk1hcTRHcGFrb1owTmJwd2NNUnduRktWQ0haNGdGdGxDT3E5bzlVMEVsR0RuMEFoS05fNFlONGtNZkVMRlVILWs3cXhhWmRRN0MxTC15Q2kwSG0zZkNwZkpVNUhRWDQzTVR1VTZjZlFpMEZUVGhTcHpQRW9wQkc0TVlYWERSWXJJWWUtQnBYT2w3dTJabHd5Nw?oc=5",
-     "fonte": "Crash MotoGP"
+     "titulo": "Carlos Ezpeleta: \"Marquez's retirement took us by surprise, but we're not worried about a downturn for MotoGP\"",
+     "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRDRjN3NDVGpSMks2bjJERXc5djUzWEFIQXBSUHJKT1diUVE4aEdhbkxQRFhoV0lCc1I2SU1SNTFFNzJuR3lEWDV1Zl95YllzMU5LaG1hdm9HZ2U2c0xCUE5PeVo4QlFaRmU2LXE4WDRNT3VwSDMwbEdhNUF4c3h0YS04NHRjY1hZMk0wUEEyVFF2NnZqWmtQVTh4bHphWWJ1Wm56b2ZZck80SmxvekE0S3J1Y3BsR0dMMTd1cXhsOFpGaU9WaWZpRHh2RnlzN0N1UkszUXY2aHZQU2cwaFE?oc=5",
+     "fonte": "GPOne"
     },
     {
-     "titulo": "Yamaha R15 ABS 2027 é lançada; veja preço, cores e novidades",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXZLaVNLRzgta0ZpdmoydGluYVdoTHI5aWstcE1MQWxFS1U0MGdzTU05b2luU3E2UThnVV9aOWRMX2ZXRjNFQmstSXdGZTJYTEhUZjU2RUdZb2liWU9zYlB6bkt3OWhnTGlRX1o3a1h2SWNFTWNKTktjUW9HVnc4Nlp1RmExN0U2U0FidzZiSWtvaVFCVFBBSzFQTVIzYnpjU2hYQQ?oc=5",
-     "fonte": "Motociclismo"
-    },
-    {
-     "titulo": "Jorge Martin to undergo surgery days after Yamaha MotoGP debut",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXJhSkdCUjdoeWZJRlhqdHdNS3BpdXlzMjhBT0ZlMmZoSWFydU9oN0syY3AwUjN2QmRVUXJBS0l6Z3RLblZ6dDBIWTBBNlZqUWFjeTZmTFRrOTh2OVAzbEllR0pINV9DdkhFcm9jdnIzbDQyeDJ4NlltS1ZuYTRHUGFrMnVBN0hyRXJjT2NoeUxsUy1HeDNkbWptTGF2YXcteEdUaHd3?oc=5",
-     "fonte": "Crash MotoGP"
-    },
-    {
-     "titulo": "Edição limitada de R$ 60 mil? Yamaha lançou apenas 70 unidades dessa moto",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUUl6UDRSYTJKVDVqdlRDQU9LcnlxMWwzcmNOdjZRbmNXR0RwdU5mb2YxMDNQbXBZeUxOM09ucEY5Y3BSMlBDM1V1Z29QenNjMmo1WFdHWmlrME1xYkUzN3dvZkRPTzVoWWswSlVQUEtQR3dNS2xfNDNRR19oRGVjTg?oc=5",
-     "fonte": "Motonline"
+     "titulo": "MotoGP, Valencia: golden warm up for Marquez, commemorative livery and fastest time",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRmRZWGtyUGVKYkVsZm1SclpGakdnUDVFWXdGUm11S1F2eS1NTG12bVJxOHJDRGtpNWU5TlJBR3RHNWRHb19VVHJFWloxSzM4cjJkQ3RtRV9aX0xLbnhybC1tVkNMLTZ0WkZpWVZZUzJrNXJ1blJPdUU4a2lnWnhia24wb2Rwam5leEI1VjA3TVNvdW9DQXpkWTdTN0g1OE8tQTYwWkVuVElCU0diOGpFdnRITG1DTGY0aDJfVHR3?oc=5",
+     "fonte": "GPOne"
     }
    ]
   },
@@ -2685,9 +2815,9 @@
    "mencoes": 5,
    "materias": [
     {
-     "titulo": "Can my Harley-Davidson put up with the UK winter?",
-     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzZkNTRLUzZoVVBLcVk4aHJWZXpMSzZadUgzdUcwUVg3RldKVlNNam9RTE4tTkxMdnJlWGU4MmFEd1Jsc0prX2FmU1BFSUFmajMyRmxkS3BIR0JHYjFzdzhacEJWZWFUOHdoVlpvWjl6Umphc2VCQkpnZU1QRGlhX3lKYjVObTY5ZUZxaWkxVnV3eDhzVnhNa05KVWNRalZ6YTZWZ0FRMA?oc=5",
-     "fonte": "Motorcycle News (MCN)"
+     "titulo": "2 mil unidades: Harley-Davidson lança motos inspiradas em tatuagens",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kXzYxX25SQ2FPQ3VNX1FtQzV3MnlOZ3FEUDZWZW8wM0dEbFVzcHk0YlRnb3BnM3pxc0Y5WW4wQ3k5RTJIWDR6Ulp5NzJPbEs4RHRnZ3FPRm00dGNkdW9xZ0JtOGVzU1dRUGFWbldyb1M4WXpUaVFBNGltV1FrQQ?oc=5",
+     "fonte": "Motonline"
     },
     {
      "titulo": "Harley-Davidson",
@@ -2695,72 +2825,72 @@
      "fonte": "Bike EXIF"
     },
     {
+     "titulo": "Estudo da Harley-Davidson mostra que andar de moto reduz estresse",
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56LXFqT3FCcjBWVGNBX1Fla3NxUVRQNTlVajF1ZHYxMXVQdXIzUERRc1pjanhhRkhrem4tdXpSaTZQWlNSWXBiYXBlY05CeU5Tb1JycUh1QUhnRlRQcU5BbThvMzdIMUFJU3NlWjdia0o?oc=5",
+     "fonte": "Motonline"
+    },
+    {
      "titulo": "New ST baggers lead Harley's 2027 range as Deadwood and Super Glide go global",
      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPel9lWmNwZkxDX2RNeXRPTnJ2Z0NBSE9hejZ3dEhBanYtVVgtVEJ1aFNOM1c2OEdDLVAwWUUzVW0zMXd6emRLdE1SSFBFdERaS21TUUdUVUVxTjF0aHFqNUV0UVRzNjVkcFZUWG1jLVRCMFFhVG81TUpZdWFyY3hmM2tSdFFUcXNBa0QtRnRtWVNJTnNPaXIySUl0b0hsRXQ5a0VUQlhR?oc=5",
      "fonte": "Motorcycle News (MCN)"
-    },
-    {
-     "titulo": "Harley Andrich - Motonline",
-     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ZaDh5VVRKN183czM0cUJ0Nmc0ZGVxbEFGaVV5d0hPUG53WURMUGtrSGpkU1ByOGdNRURaekdfeU5rdHF6dm11WmdNbGlOVURSTTdhNG9ISEZDcE5Bby0w?oc=5",
-     "fonte": "Motonline"
     }
    ]
   },
   {
-   "tema": "Bmw",
-   "mencoes": 4,
+   "tema": "Quartararo",
+   "mencoes": 5,
    "materias": [
     {
-     "titulo": "BMW Motorrad amplia família F 900 GS com a chegada da versão Sport",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWNOYWJaQ3kxWEg1Mlg2dTRYT05RWHhfWVFfVlR6RzZMQnptVk9RbHFsNEhtc0U1SXV0OHhrQ1UtT3pYNVZvWTZLM3FJOTVVT3ppN2JaOHhCNDhPSDNKeGF5NVViZ1didGdudGVoM3V0WTR2c0RaUW1rSE12b2tvcWEtR1A3eHZBWVJnNGt1RFNXWE9GMC1saWpBMjR6eVhPeThFQ1dFSnQ0bERLX1RPeXA4YU9MQdIBtAFBVV95cUxPU2YxczFUMGhMVzh6M3V4VmhMZFo1S1lLWFZnRWNYakdGLXpDN1BjVXRieV82bnBJUmxURjdubFJ4YmVXX2VfSk40Uks4OGllZ19DZnF1dm1EOE5UNzJoVXpnZmp0V1ZDemhJdWJTVGtOcjMyVmJoY2RZb29DQnBGMWdlVUY0SXFkNVAtQUdqME1WNUpScFlFZ2NDQUxTVE1uc3gza3U1dEZoN2trWE45cU1kU3o?oc=5",
-     "fonte": "MOTO.com.br"
+     "titulo": "Quartararo fastest on Honda debut as MotoGP makes 850cc history",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRXN1WFhVbGdrc1hJNzQwbUxPODNzeGZ0bTdzcVlHSEo3d0M0SXM3RENCUDZ5WGh0NFZPOF9MUGFzREVXWGJqV25yd01qOXZnV2VDZGRSRmlXR005b015YzltYmhCOTNJVWF6SFV3VFNOTDB6bEZBcVVhMUdFM2twcWVScmNwV2FyN2hvYlNyTDhuLUZVWUdFaFZYeDdTNXhjRy1xUkNTX0pvNXZlelZhaUNqNA?oc=5",
+     "fonte": "MotoGP"
     },
     {
-     "titulo": "2026 BMW R 12 G/S Review, The Retro-Mod Adventure Machine",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWU55Wlh4MXV6UjVKUzdfcEZOSno1VUpKNktHUXpFSlRJSF9VU0Voc2phZVE2elQxLWpFZ2VSQXRXT19McUdpNUhqb0lkT2liNW91dmNfcGhhOUhZaEJlVmwxTXhSZ2hpbm54NnJ5VUpBRUxXTFVXRGpwZWd3eEI0NzNQZ0tjLTdhRlk4?oc=5",
-     "fonte": "Rider Magazine"
+     "titulo": "Fabio Quartararo tops Valencia test on Honda debut as MotoGP’s new 850cc era begins",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQaXM1NUIzWWFiaVNHRFJGWlZ2LW1pWTFJTi1PZ05VcERSUGtYb3Mtd0FmUklBMEw0X09pbWVuLXR6dGlfUC1rNXlSS1RTQlJrX29BMjNWcFF0Wm43R1Znd3czLTB1QjZSck1SWmVIUTVpNzItSWtqZUhveUxOQ1JIVGt5amZfT0RNZk9GM3NVZjVMdXdYMngybHdoU2hIS3RsWUh5a2ZBZWVOUnR1b3pReTM4R25wU1pOS1RrS1JiNW9iLURsY0QxX3ZZWQ?oc=5",
+     "fonte": "Motorsport.com"
     },
     {
-     "titulo": "BMW F 900 GS Sport No Brasil, Veja Preço E Ficha Técnica Completa",
-     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCVDY5dTFUTmlHbFpqaHJIRVdMR2hqMFVyNGdaVDA5cVJ6S0RZMngtM213WDFvc1V5NFBYUmJkVVpyak9OdWg2WkNNbnYtQUV5SDdWaTk3TmR3dFFFZmswNXdMLUlFT1hJaFZ3VFY2N0VOOVIxa2Vaag?oc=5",
-     "fonte": "MotoRede"
+     "titulo": "Quartararo tops MotoGP 2027 test on his Honda debut",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNbldMWUhnVzBmLW0tM1BKbDEtaGlhQ0g0THEwSDduSHhibkpsaFpEZ25XVXRJQmJKQTJOSDJpRlRIX0pHNW1OYmd5MWRoVjdWcVRsOUlLV01UUXJpOFVzS3ZWV3FFdXVKRmk0bHhHdFllRkt4N2FhYkpLemk2ZHJoSk5fYmphXy1HSzZ2Yg?oc=5",
+     "fonte": "The Race MotoGP"
     },
     {
-     "titulo": "BMW C 650 GT Backrest",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xUDdRc01NcUEwaVRUaDB4ODFmRzZ5b3FZSXI1WTBKSHBKLVFGWUpEQ3dkVk1MQlJSbF9JZGZTWUVyOGhSUjVIb3JVUFp3cWpSV2RYeVJzbEtock1xV0NkMA?oc=5",
-     "fonte": "WebBikeWorld"
+     "titulo": "Fabio Quartararo tops Valencia MotoGP test on Honda debut, Marc Marquez fifth",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTG5aUXZ3LTEwY25ubXZzTWRNMXRCNnpIMElQa3hEUDdWU09fZXhtYkp3bHBOWlJ0RjlrSTY3VmhSOFdyZUU2ZFpYNFJQTDdXalBMMUg1ZEE3b0VQS3pOVW91bEtqNWhObkhNNlFjMlFCQkR1MVhFMFNaeHg1QzJBczVaSkp4NjA4NEFtd3VHcnFsd0w1RzdJMDNlcmNtbXdyNHlWT1BFd0RuVU5WVlFDRWVkaTJXZ19O?oc=5",
+     "fonte": "Crash MotoGP"
     }
    ]
   }
  ],
  "pautas": [
   {
-   "pauta": "Aposentadoria de Marc Márquez: o fim de uma era e o caos que deixa na Ducati e MotoGP",
-   "porque": "Cobertura global massiva sobre saída inesperada de maior piloto do grid impacta estratégia das equipes e mercado de MotoGP.",
+   "pauta": "Quartararo lidera teste 850cc: o que a nova era do MotoGP significa para o Brasil",
+   "porque": "Liderança esmagadora do francês na Honda em Valencia define o tom da temporada 2027 que interessa a leitores competidores e fãs de MotoGP.",
    "urgencia": "Agora"
   },
   {
-   "pauta": "Lançamentos 2027 no Brasil: Honda XRE 190, Yamaha R15 ABS e Dominar 400 com painel TFT chegam com tecnologia renovada",
-   "porque": "Múltiplos lançamentos importantes para público brasileiro com recursos inéditos que geram interesse imediato de consumidores.",
+   "pauta": "Ducati em crise: quem substitui Marc Marquez na equipe vermelha?",
+   "porque": "Especulações sobre Raul Fernandez e indefinição da Ducati geram urgência noticiosa com múltiplas fontes internacionais cobrindo o tema.",
    "urgencia": "Hoje"
   },
   {
-   "pauta": "Segway produzido em Manaus e Moto Morini sob comando da JMS: investimentos movem indústria brasileira",
-   "porque": "Movimentação empresarial significativa sinaliza confiança no mercado brasileiro e gera oportunidades de cobertura sobre produção nacional.",
+   "pauta": "Yamaha R15 2027 conectada chega ao Brasil: ficha técnica e comparativo com rivais",
+   "porque": "Lançamento já confirmado no mercado brasileiro com conectividade é notícia de consumidor direto que a Duas Rodas não pode perder.",
    "urgencia": "Esta semana"
   },
   {
-   "pauta": "Valencia Test 2027: Pecco Bagnaia na Aprilia e Márquez testando Ducati marcam mudanças radicais no grid",
-   "porque": "Testes confirmam transições de pilotos e equipamentos que definem campeonato 2027, com interesse global em desempenho.",
-   "urgencia": "Hoje"
+   "pauta": "Capacete inteligente com GoPro integrada é o fim das gambiarras?",
+   "porque": "Inovação de equipamento apresentada por AGV tem potencial viral e atrai leitores interessados em tecnologia para motos.",
+   "urgencia": "Esta semana"
   },
   {
-   "pauta": "SYM Joyride 300 e maxiscooter turbo: segmento de scooter ganha potência e tecnologia para 2027",
-   "porque": "Inovações disruptivas no segmento de scooter oferecem ângulo exclusivo sobre tendências de design e performance fora das categorias tradicionais.",
+   "pauta": "Shineray domina motos chinesas no Brasil: como a indústria local reage?",
+   "porque": "Liderança clara de marca chinesa em vendas merece análise profunda sobre competitividade e futuro do mercado brasileiro.",
    "urgencia": "Esta semana"
   }
  ],
- "resumo_ia": "O setor de moto convive com a saída bombástica de Marc Márquez do MotoGP que remonta 2027, gerando reestruturação no grid enquanto testes em Valencia consolidam novas formações, paralelamente o mercado brasileiro ferve com lançamentos de tecnologia 2027 em modelos como XRE 190 e Dominar 400, além de movimentações empresariais na produção nacional com Segway em Manaus e aquisição da Moto Morini.",
+ "resumo_ia": "O MotoGP passa por revolução com estreia da era 850cc em Valencia, onde Quartararo lidera testes na Honda enquanto Marc Marquez faz última aparição pela Ducati em crise de sucessão. No Brasil, fabricantes lançam modelos 2027 conectados e seguros, enquanto motos chinesas conquistam mercado e inovações em equipamentos como capacetes inteligentes ganham força no setor.",
  "instagram": [
   {
    "perfil": "worldsbk",
@@ -2972,81 +3102,203 @@
  ],
  "marca": {
   "ga4": {
-   "sessions": 73749,
-   "users": 69004,
-   "updated_at": "2026-11-30T16:03:19Z"
+   "sessions": 72012,
+   "users": 67319,
+   "updated_at": "2026-12-01T07:12:58Z"
   }
  },
  "tendencias_ia": [
   {
-   "tema": "Aposentadoria de Marc Márquez e transição MotoGP 2027",
-   "resumo": "Marc Márquez se aposenta do MotoGP após temporada 2026, deixando vaga na Ducati e gerando debate sobre futuro da categoria com testes em Valencia envolvendo pilotos como Pecco Bagnaia.",
+   "tema": "MotoGP 2027: Era dos 850cc começa em Valencia",
+   "resumo": "Teste oficial marca transição do MotoGP para motores 850cc com Quartararo liderando na estreia pela Honda e Marc Marquez testando última vez pela Ducati.",
    "calor": "alto",
-   "mencoes": 18,
+   "mencoes": 14,
    "materias": [
     {
-     "titulo": "Marc Marquez announces retirement from MotoGP",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZnNRbXc5XzFoZjAtdFJSWWJpbVBMWUdaUld4WEVqazFJT0RzZHhjTDUyR1Fwc0RpeU4zeXd2UXV3MFB0TEU1ODRqN0p1bTI2R1VNN0s4Si1mdUJjVU5WVG5TU294QWFKckJKZTcxdUtzMnBDNExSczFSTmprMnVqZlA1c1FOTl9aV2t2WlNNV3FmTHB4bHd6R0hDWQ?oc=5",
+     "titulo": "MotoGP Valencia Test as it happened: Catch up on the start of the 2027 era",
+     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTDFYc19GZnJyNXl3M3hBdEFCVmVYMmUyejdCTUxEQThJeGdDR1RBX1RfVnpEdVFmaXN4TGN3a3NTNFlheV9IdUN5SkM4ZTNsNjRIcGRqSVhvSUdfbDdsVXlZOTZoNkJUTnBMM0RKbGpXQUJHazhLWnljLTRkV0UxU3Zza1JpQno3SEZsN2Nlb1N6ZThONmRSaXd0N0lhNlgtclZlZXU0LUVOZUF1OHVMQ3RvM1pYUTVqWGpzVjVuR0s?oc=5",
      "fonte": "MotoGP"
     },
     {
-     "titulo": "Marc Marquez to retire at end of 2026!",
-     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTy01dGh1bDFnZGpRQ3dHTU04NHAzNjFEZ2lCSFcyYWdwNUpHQVg3RXY2TDRINW41QkpKd2ZMbjRycE15MHl6Q3JBMjMtYndkR0ZUTlFxLUhvQ0NpNS1aZ1NpM0t6N1lCUXdoZVZrLXNEZlVOdGRMeXNRWDJNVDVFbjVteVFrTU0?oc=5",
-     "fonte": "Cycle News"
+     "titulo": "Eight things we learned from day one of MotoGP 2027",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNT3lJSEJuVENpcVZwZ2w5V0VvdENzOG9KVG1pdFBBNVdZQVhZUW5MOWdQZTNvZ0c5R3RfbGhKQXFjOVNSZ2lkcThWS2RUUzNOb3JuWkExLWJmZXVVbURVUUk4NUZXbGwxZTRRdDhYU195dWIzVHFSS0xweHQ5eU8yeGpELUpyeXRYc0FhUQ?oc=5",
+     "fonte": "The Race MotoGP"
     },
     {
-     "titulo": "The seismic repercussions of Marc Marquez’s MotoGP retirement",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRG84eC1JY0VaYXpLWl9ZakE4VWRQZ2tlN0JKTEJ0Y3Z2cFo3cG5acGZreGVFdWpGZ3VZUUR2ZHVYS0tGS3owa2dMMENUVmNWZnRaRW9HRkJpOFBJM1FTTE5ZY3NsNHI5LVgyaG83WDVDdU5tUWN2MlgtcHFQLVFSRk1kTUtDNDhpN3pTMU9CZ3Y2OGFhZHVhVHE2SmFjRXBXNWtsSw?oc=5",
-     "fonte": "Motorsport.com"
+     "titulo": "First words on a new era of MotoGP",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPazRJZ05WRUZnOWNSM2M5TktqU3F1Tk5fd2JIZDFqVU1TRmp3S3dwdGZjUnFUeUZSb3U4cVMzbFZTQmVueFpoUkZvRGtnY1BwWElnMTJrVFJSSHA4b0NVT2VtTUxka3dRQmdnSlpnWXNiU0dwZEswRTRkdDZTY1h5NkJ6aWZRcW5mREg5TWh0UQ?oc=5",
+     "fonte": "MotoGP"
     },
     {
-     "titulo": "The seismic repercussions of Marquez’s MotoGP retirement",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdWMwVVVvOXBsc1c4bE0zTXhnM1Nla2RBRS0ySENXeXhyY0kyYWhfMFpfOFQwcEFkeEs1aHhuMXBySlpCR3V4YU5GMmhKVkQySkRNLVJaMV9fdjh6UkZoUDNFS1pSNUFwZ01YQk1vZmN2b3NLZ3B3OTlQc0N2SzctT0otQVViNzZGWEJKekI0N2VvcU9BQlNvem5fREFsVjhKeVpUTFp3?oc=5",
-     "fonte": "Autosport"
+     "titulo": "Quartararo fastest on Honda debut as MotoGP makes 850cc history",
+     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRXN1WFhVbGdrc1hJNzQwbUxPODNzeGZ0bTdzcVlHSEo3d0M0SXM3RENCUDZ5WGh0NFZPOF9MUGFzREVXWGJqV25yd01qOXZnV2VDZGRSRmlXR005b015YzltYmhCOTNJVWF6SFV3VFNOTDB6bEZBcVVhMUdFM2twcWVScmNwV2FyN2hvYlNyTDhuLUZVWUdFaFZYeDdTNXhjRy1xUkNTX0pvNXZlelZhaUNqNA?oc=5",
+     "fonte": "MotoGP"
     },
     {
-     "titulo": "Marc Marquez’s farewell was perfect, but MotoGP faces a huge problem now",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZFR3STVibHVtaHhtakRydVZEVWU2RVN4Yy1UU01va0lkaVNJRTEzdkVkb1QtaWVsS2hfQWIzWHl2cHlvUU8xS3BhdHhpX19jd19QWWNqaWMtcVVCVGt2aTZzaFhuQ2NtMkdfNFJRaUFXLUE3RW16RlozVVFCTklHUXV6dXAyd3V0U2NkY0pPLXR1cW9JTzVyOGVsZ0Z4NDh0X0JQb01yT1ltSUlEeVdKcw?oc=5",
+     "titulo": "2026 Valencia MotoGP Test Results: First official 850cc lap times",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdGJEWE94alVKN1FBX01yQWhLQzRGMzNTSTI0NzlJSUxTZ1lJZ0ZLTEVfVDdkdVFsVE9pVmZYUzZnZENKQ3pXa2F6ajJCbXgyU2RfX1pPemhqSXZEam5tRzFUNHQxLUM5Q0g1ZUtKNkMzeUZNMXVNNTVCbTZvNnctZE5ncVk0NHJ3dFNmenNCVmRJM2pSam1mOUdoRHNqZXdqQWtNYmJUVU1hQUhOUXk5M084OVBtYmNwSDJv?oc=5",
      "fonte": "Crash MotoGP"
     }
    ]
   },
   {
-   "tema": "Lançamentos e novidades de motos 2027 no Brasil",
-   "resumo": "Montadoras lançam modelos atualizados em 2027 com tecnologias como painel TFT e recursos de segurança aprimorados, incluindo Honda XRE 190, Yamaha R15 ABS e Dominar 400.",
+   "tema": "MotoGP: Mercado de pilotos e mudanças de equipes",
+   "resumo": "Ducati busca substituto para Marc Marquez com especulações sobre Raul Fernandez, enquanto Pecco Bagnaia se prepara para estrear pela Aprilia.",
    "calor": "alto",
-   "mencoes": 8,
+   "mencoes": 14,
    "materias": [
     {
-     "titulo": "Honda XRE190 2027 chega ao mercado com novos recursos de segurança",
-     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWXE1QzN6b29tT1c3MFdyMnZRZDNSV2lEZllGX2F4OWNtdDlpNnF1RDBPR2s1VTBLN05pa2Nza2ZVOFZ4TGFzc1d5bjYzeDlpeF84TEZZWWpHbks2QV9SZHZLUlctN0Q3WlNmZU9DSk5seHI2ZkZhWDJsRm53aXZxYWdiV1NnUHRTV0NHcXZWekdReXBHZlBXRnpqWHRyaU85MkJRdGE0ZW80ZkptTWY0cFFDdVpsbjlFVU03WnI5RVQ2Z9IBwAFBVV95cUxOZ21QdUZ2YUdrRWNrVlI3LXdncFA5ZlJtU2Y4NlhBQ3o0aDNOMXdCRU40OXFmSnFCa096d2o5WURaSnRUMndkNEhMbmZmelFhbFltejRKWURldVFYZ20wU3BLa3o1RDRrMWNUMG1oN0dCY0VjRDNwa2U4aF9EZERHTk1JWlpPWUlFblN2dEd0ZzRaVmVuQTBxcnlJeVhxRjRFLW1CUW9yQlZWaVpYREgtYWVIYWo5M3lraUl4N3l5eWg?oc=5",
+     "titulo": "Ducati has not contacted riders to replace Marc Marquez, says team boss",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQVdBZmNQWTRTT3dyb05MWTRCWG5OdVJnYXdBOGxEazc0VDlvVDB3UndFNTRhM0tqSVdEdUhFeUZnczVNX1dMVDgzMTFLR1JaVVJfZGs3dkljR2wwZllzVkpmOFFTNHdZS29aQmVmdUtPNzFyZWlseUpyX28yRk0tYlFHT1dOYTNienFxY2NKMDRZV0tSVHE0eXZ2WVZjcTVhaF9YSXlGcGxZdw?oc=5",
+     "fonte": "Motorsport.com"
+    },
+    {
+     "titulo": "Tardozzi on Acosta's first day and Marc Marquez's replacement",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTHNiREFUWEJrQjVsM0U0YjZiRUNNRzJlSjBTaEt5clNraTBUeFl3QmJjUmNmclplZGt3dXN4ZGdjUHUteDBnRW8wUlh0aFBQcDlod0syRWdZOHl4Y2NNRE4xOExvRW9TN2QzRDFyWHdtRjdOeHpZRDJiV0J2ZldVQ2lvYmRuNzhBX2l1UTk2NGlScEpGcmRodkcwNTRJMUZVYWVvMzN2S2Y3a1JSbDNsQw?oc=5",
+     "fonte": "MotoGP"
+    },
+    {
+     "titulo": "Ducati: “No decision” on Marc Marquez’s replacement at Valencia",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONkhZYzMwdENyRUJZektFQ3NVMDhfdy1WSnZPNFFuYlhCYlV1LVRLdDdpWkJJelJzMFFiZFdJX3ZjSEszRlFzYUYwSEl6VWJJY2V5MVVPN0ZtXzJ2cmx3cHFiLVNGcklEeEJFMzZxbm80MHZPZUdDS0J2bVFrWXJhZ01vYVNUZUNkdmxGeDNxUDc3a1RYN2trSTMyamRYZw?oc=5",
+     "fonte": "Crash MotoGP"
+    },
+    {
+     "titulo": "Raul Fernandez to replace retiring Marc Marquez at Ducati?",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOc2habC1SV2loRk5Pb1F3S0hJWmVCbGxPaGRtU01LQ1NMNlJJR3lyM2p5OVFTT2ctY2pod21ScFMwaGxDMkF0Q0FSdVlhVTQwbE0wQjRlOEViYXFETlBXYmRmdVdyNjc3Rlg1dURNRUtncWpBbmRVOXVCS0ZnTGlwVXF3YnZwRW9uUE90WExxb3M4YnFVOTNyUDlFTmVYa0lRdnd1LW9hREQweUo4eTlnc3hTYlFDWlEwZS1MQkJn?oc=5",
+     "fonte": "Motorsport.com"
+    },
+    {
+     "titulo": "Ducati’s search for Marc Marquez MotoGP replacement takes unexpected turn",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObGV5Y3hOYTZhV0E5Tm5mNlNWbWk0YjdzT3FTa1dkZ2JWVlRmb21xbHlMbXlNTWxTQ09PSzFmTTJENFBhbVFzSWlGU2w3TzBxbUxOaE9PdnpvaE5RbDEzLVExZnhTeUpQekVsT2ZBNVp6YW16NElqajVZNWwwMy13REU5cUpLbUxxd1l2dmZRVV9NWGlHR1BHbHZ2TkF6Skdk?oc=5",
+     "fonte": "Visordown"
+    }
+   ]
+  },
+  {
+   "tema": "Lançamentos e atualizações de motos 2027",
+   "resumo": "Fabricantes anunciam novos modelos e versões atualizadas para 2027, como Yamaha R15 conectada, Honda XRE190 com segurança aprimorada e BMW F 900 GS Sport.",
+   "calor": "medio",
+   "mencoes": 7,
+   "materias": [
+    {
+     "titulo": "Yamaha R15 ganha conectividade e novas cores para 2027",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWDlfUEdsVVFwWTR5bFFpOHNXSGRNdDN5YUNHWVI3dnhFX2lqQ0EybXhndFUxY2hhOEdDeGVXSG1FOGRtLUNGUWlzbTQzaXc0RTcwYUZSTV9xanBUUWR2MWdSTXRTRWxEZ1prQWVxS1NSOWFra2V5eTZMc2ljTmhJSw?oc=5",
+     "fonte": "Motonline"
+    },
+    {
+     "titulo": "Yamaha R15 ABS Connected 2027: Preço, Consumo, Novidades E Ficha Técnica",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53UVIwSVlhYlR2anRIMDJHOWRDa3V2UzZOdkw0dTROYWgzRGttQVdSUjNGQ1IzU0JoSHZ3aXN0OTB6VmpCZjRmSklaVnhldWdzUlAybGktYzV2MExwYjVSTzRneGR1Nmlya3NfcVV3NDFIUExFbl9Va1l5QWY?oc=5",
+     "fonte": "MotoRede"
+    },
+    {
+     "titulo": "Honda XL750 Transalp gets wave of new colours for 2027",
+     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUnIzWDhaY19DazJVRkFkUkxTNXdvNUdtOTU4Qm55SlRkVFAwMDhBakg2dTVfc04zWUgxc0pyel9XRFEycEV6RElIQlA4SzBkS0FEM0o3ZHJWUTFCUThuSXAxLVFSNk5TSXhtd0dkWkhwWGpkTGhMUGJYRkFULXpseXRhNWY?oc=5",
+     "fonte": "Visordown"
+    },
+    {
+     "titulo": "BMW Motorrad amplia família F 900 GS com a chegada da versão Sport",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWNOYWJaQ3kxWEg1Mlg2dTRYT05RWHhfWVFfVlR6RzZMQnptVk9RbHFsNEhtc0U1SXV0OHhrQ1UtT3pYNVZvWTZLM3FJOTVVT3ppN2JaOHhCNDhPSDNKeGF5NVViZ1didGdudGVoM3V0WTR2c0RaUW1rSE12b2tvcWEtR1A3eHZBWVJnNGt1RFNXWE9GMC1saWpBMjR6eVhPeThFQ1dFSnQ0bERLX1RPeXA4YU9MQdIBtAFBVV95cUxPU2YxczFUMGhMVzh6M3V4VmhMZFo1S1lLWFZnRWNYakdGLXpDN1BjVXRieV82bnBJUmxURjdubFJ4YmVXX2VfSk40Uks4OGllZ19DZnF1dm1EOE5UNzJoVXpnZmp0V1ZDemhJdWJTVGtOcjMyVmJoY2RZb29DQnBGMWdlVUY0SXFkNVAtQUdqME1WNUpScFlFZ2NDQUxTVE1uc3gza3U1dEZoN2trWE45cU1kU3o?oc=5",
      "fonte": "MOTO.com.br"
     },
     {
-     "titulo": "Nova Honda XRE 190 2027: Veja O Que Mudou, Preços, Cores E Ficha Técnica",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQVThpX1YtUjhMVnNFMHdzQnVNYzRIcnQybkthSTVrZ05HRkNjT0JpWHNsblhyUUJuYmFaTUQ5NkV5QXoxZ0tuNTNJeXZoT3psajBEOGpnMzhqdzhWbGRaRnNCdzN4dTB4bHRvSzlBbWJPZjdBUnd0YU1aTjMtdng3a093?oc=5",
+     "titulo": "Yamaha R15 ABS 2027 é lançada; veja preço, cores e novidades",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXZLaVNLRzgta0ZpdmoydGluYVdoTHI5aWstcE1MQWxFS1U0MGdzTU05b2luU3E2UThnVV9aOWRMX2ZXRjNFQmstSXdGZTJYTEhUZjU2RUdZb2liWU9zYlB6bkt3OWhnTGlRX1o3a1h2SWNFTWNKTktjUW9HVnc4Nlp1RmExN0U2U0FidzZiSWtvaVFCVFBBSzFQTVIzYnpjU2hYQQ?oc=5",
+     "fonte": "Motociclismo"
+    }
+   ]
+  },
+  {
+   "tema": "Inovações em equipamento e tecnologia",
+   "resumo": "Capacete com câmera GoPro integrada, novos pneus assimétricos Pirelli e freios Brembo redesenhados integram a nova geração de equipamentos do MotoGP.",
+   "calor": "medio",
+   "mencoes": 4,
+   "materias": [
+    {
+     "titulo": "Fim das gambiarras? GoPro e AGV mostram capacete com câmera integrada",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzUmJDVGpVb1JHU0pkN1dBZ0pxR2Q4MlpjdUdRaXV3UlNYWmdZZi1IR3Qydy1yaHhoalNBTUhwRzRjOURjVXlhR2pzZEZvcEVQVmk4SVg0ek1GRnZRcE5JSXJvQjNINEVvWE96X2UtQUxJMGswYW1ZLQ?oc=5",
+     "fonte": "Motonline"
+    },
+    {
+     "titulo": "Pirelli explains stance on asymmetric MotoGP tyres",
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSFhiWkF2c1dsbjdOTTZYMGlGbk1hV0VwYXZVU1NQNndpcDFmazNaMDlyV012THRMeFJ0ejkwcEppNjNLRnZjeXZ4cXl0NW9JWi03VkQ5Nms0M0dFUDFEdUF6S09mWk9WcHgzdmFHRmtmZy1USWlsUHVhS0RVYkJrbFJRMVA3RjdHU2R1ZDI5LS1qXzdfX1E?oc=5",
+     "fonte": "Crash MotoGP"
+    },
+    {
+     "titulo": "Conheça quais os pneus que vão equipar as maquinas no MotoGP 2027",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTkRKSWZFZzA4YWdGdGZ5Z1BBVDBDREZjT3cxdEVZdlZQMVNOZWJNSms5T1ZBWWc2R2NtTnplU20yRzBJZnViS0FrNmVaVmRQd2Npa0FtLURzTVFMMURhUTlqeVVzblFXVFFuRWktcG8yakNFRHNyVlhOUTg1bFdnbE54bEtqVS1ZNXRmRy15MmVycHpUMFhrNVpWVGRhcTltUjRWZ1JOQm5vWS1iUEdGdnptcDPSAbMBQVVfeXFMTk9YTlN1d3o4TVdjMDdud0ZpaFlZU2ZwT05zbEE4UVlyNm02bUJJeDVZZkpHWnRUbWtsT3R2WENhUTVYZ2R0T1pfQnMtSzVzVkVTWHFlaktaem5QLUkzbnAtd25uYjNVNWRaMk83SlhWMmJjdkdqZzNmRE1lTGZISmRGNjk1YUVyT0ZWMWFPeWliQlpUcFFFdnEyUWxXZW1ZVGNMc2JVVDRJbkxxb2pNcGcybFE?oc=5",
+     "fonte": "MOTO.com.br"
+    },
+    {
+     "titulo": "Brembo reveals new MotoGP brake caliper for 2027",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdmZyaFJia0c5Q3FVODR4akdmN05Rb01jU0pIYWNpWkdpNzFjRVhYT2dNUVJ4WEhJNE5RMzRPb0p3cEpHV0luTWtLeldMZzVwckxCeEhDVzVkTUszZC1lT19KLThRcWJIbzl4aUo1UHFaaUJfdHhST3RTTTBhYVpWWA?oc=5",
+     "fonte": "Visordown"
+    }
+   ]
+  },
+  {
+   "tema": "Mercado de motos chinesas e competitividade Brasil",
+   "resumo": "Shineray lidera vendas de motos chinesas no Brasil enquanto indústria local acompanha tendências globais de conectividade e segurança.",
+   "calor": "medio",
+   "mencoes": 4,
+   "materias": [
+    {
+     "titulo": "Shineray lidera entre as 10 motos chinesas mais vendidas do Brasil",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zNnpnUzNkR1ctak1ZVXNfdEpMY1lFVHJpNnppNDBwaGl5eUh3ZzVpdTlaYk5vZm03WHdXZ2lTbDlSS1pGY1c5OHBTYWdobENSVk9FVzZFRl8zT2pZX1ZjQkpaUF9hdmxBSWJxbW0yM2o5VElzbzYzdw?oc=5",
+     "fonte": "Motonline"
+    },
+    {
+     "titulo": "Yamaha R15 ganha conectividade e novas cores para 2027",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWDlfUEdsVVFwWTR5bFFpOHNXSGRNdDN5YUNHWVI3dnhFX2lqQ0EybXhndFUxY2hhOEdDeGVXSG1FOGRtLUNGUWlzbTQzaXc0RTcwYUZSTV9xanBUUWR2MWdSTXRTRWxEZ1prQWVxS1NSOWFra2V5eTZMc2ljTmhJSw?oc=5",
+     "fonte": "Motonline"
+    },
+    {
+     "titulo": "Yamaha R15 ABS Connected 2027: Preço, Consumo, Novidades E Ficha Técnica",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53UVIwSVlhYlR2anRIMDJHOWRDa3V2UzZOdkw0dTROYWgzRGttQVdSUjNGQ1IzU0JoSHZ3aXN0OTB6VmpCZjRmSklaVnhldWdzUlAybGktYzV2MExwYjVSTzRneGR1Nmlya3NfcVV3NDFIUExFbl9Va1l5QWY?oc=5",
      "fonte": "MotoRede"
     },
     {
      "titulo": "Yamaha R15 ABS 2027 é lançada; veja preço, cores e novidades",
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLXZLaVNLRzgta0ZpdmoydGluYVdoTHI5aWstcE1MQWxFS1U0MGdzTU05b2luU3E2UThnVV9aOWRMX2ZXRjNFQmstSXdGZTJYTEhUZjU2RUdZb2liWU9zYlB6bkt3OWhnTGlRX1o3a1h2SWNFTWNKTktjUW9HVnc4Nlp1RmExN0U2U0FidzZiSWtvaVFCVFBBSzFQTVIzYnpjU2hYQQ?oc=5",
      "fonte": "Motociclismo"
-    },
-    {
-     "titulo": "Honda XRE 190 2027 é lançada oficialmente; veja preços, cores e detalhes",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGd0ak5iYXZlSkt0QU9DTGtTcEZZZkwwa2MxbmhsU0RnZEVVX2NHbDQtSFlKYmZCZk1rTVlOSHhFZ1V3X3AwVmZNOWZJR1pUZmZhWkpNWVpya0x1ZFBMWXpGaE0yVEZYdVVaYjVjc1hSYjJTTVZ4MlU0YWhsTFZSYTBrc0E4bE9Qd2laS2RNYmpHN3l0ZlpfMVZSNnJWRjh5Y2k4dW1jbjBaQXphNWlMdjNzaHI?oc=5",
-     "fonte": "Motociclismo"
-    },
-    {
-     "titulo": "Nova Dominar 400 é flagrada em testes (e terá painel TFT)",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94UTFhUGRvYWRZZ2NqeFpieUpuSlhVeTRzaFF5VGNOOVdXWHdub29ISkJOQnFrakFXS1EyZW9yZnRzMkhKN04xd2dfRFBrQ2xuQk83Q0g5dnBHMEZHSm9DRXFSVkFDbUpZRXNzV2tKd2R5bE81X0wyOVpFaUI?oc=5",
-     "fonte": "Motonline"
     }
    ]
   },
   {
-   "tema": "Novas motos e tecnologias disruptivas do mercado",
-   "resumo": "Montadoras exploram segmentos inovadores com SYM criando maxiscooter turbo e Royal Enfield preparando Himalayan 750 com preço competitivo para o mercado brasileiro.",
+   "tema": "Eventos e movimentações no mercado Brasil",
+   "resumo": "Super Final do MOTO1000GP vai a Goiânia, passeio solidario une motociclistas em SP, enquanto parcerias como Honda com Uber ampliam educação de trânsito.",
+   "calor": "medio",
+   "mencoes": 5,
+   "materias": [
+    {
+     "titulo": "2 mil unidades: Harley-Davidson lança motos inspiradas em tatuagens",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5kXzYxX25SQ2FPQ3VNX1FtQzV3MnlOZ3FEUDZWZW8wM0dEbFVzcHk0YlRnb3BnM3pxc0Y5WW4wQ3k5RTJIWDR6Ulp5NzJPbEs4RHRnZ3FPRm00dGNkdW9xZ0JtOGVzU1dRUGFWbldyb1M4WXpUaVFBNGltV1FrQQ?oc=5",
+     "fonte": "Motonline"
+    },
+    {
+     "titulo": "Meu Trenó é Diferente 2026:passeio solidário reúne motociclistas em SP",
+     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ3FrYVJfSEREYUV0RFIxdy1aWnBMM1h1M1dCcERJcUd4bVJBNm1TbHFnRmFtSk4zVjZlVWFPamRuY21LbjRWT1RzQ3AtRkl5dW1TZC1tb3NhcVI1bHJ5VFBJT0Y4R1B0cjZmQ1RraV8tY1VIWVAtdHRpMlZybzFfb3duMFAybERQeHBhZ09QTWw5WTJFUDhYTWJUNVJ0RmJmM0xuUFFPb1lsWHNtTnl6QXh5bkdxMkdD0gG4AUFVX3lxTE9DcWthUl9IRERhRXREUjF3LVpacEwzWHUzV0JwRElxR3htUkE2bVNscWdGYW1KTjNWNmVVYU9qZG5jbUtuNFZPVHNDcC1GSXl1bVNkLW1vc2FxUjVscnlUUElPRjhHUHRyNmZDVGtpXy1jVUhZUC10dGkyVnJvMV9vd24wUDJsRFB4cGFnT1BNbDlZMkVQOFhNYlQ1UnRGYmYzTG5QUU9vWWxYc21OeXpBeHluR3EyR0M?oc=5",
+     "fonte": "MOTO.com.br"
+    },
+    {
+     "titulo": "GP Pirelli leva a Super Final do MOTO1000GP a Goiânia neste fim de semana",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObGVnLTJsQ3FqUTlLTTR1YWxxcHQwdlNwV09rMkZYckFGb0tZS0s2Znc5NEY4elpSRzB6T1ZyS2ZaTG96TVluVDRIbmdxS0pWM3ItZ29NTGh4TURiZHZ0VTZFNjlTX3dhVHVOUl9WbkdkSVlUeF9sZDRHbXctZFNhNWJjN1UwR0NkV2tfTUlNYW1mZGNrSVFpTXV3?oc=5",
+     "fonte": "MOTO1000GP"
+    },
+    {
+     "titulo": "Honda Motos e Uber firmam parceria para ampliar ações de educação e segurança no trânsito",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVEdxTTRUTEtlVmJ4TTBtUDR4VUJTZWRuX3NPVzYwdDNkXzdzM0E4X1FXWUFzZkpwLW1TNUYwQk85T1FHSjhHcDFWSC1nNTU0UXpVanpSWXlSclZQMkFZeFJIR0JNbDk2WmtjZF9kY01pdzlNeDlmdHplbF9helFqYVBVbFJOcmw2VFVZcGtuMnJKWDh4SkNWVkVjTG1kc3p5TVQwYkV3c1NWem5zb2RfX0RtdnQ5bWYyTDRJ?oc=5",
+     "fonte": "Revista Moto Adventure"
+    },
+    {
+     "titulo": "Recall da Honda nos modelos CRF 250 R/RX e CRF 450 R/RX",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZEo5ekl1N0JqQ1dFMk9QMFFHYU9YSW9jSkRldjR5V2dRR3ZCZFlKTmlPTGdMWWFhZUdrZmxzWl8zVVJEM2xCUl9STDZjRGV6YXI0T1BqSjJzdFVjek0wbDNsQ0NpZ0Z3ZDBlSmJUMzlTOGE3VHZ6blhtVmtRbTk4dC1PTk1XYTdYVHV5cjFCTjNJZzZoYndwcW1aN1c1QVZQWjUybVpIWmVCSGF5X3lJatIBrwFBVV95cUxOVGhuZ1lsem9aakMzQTFyUzJLZTFINmFQZFNpV3RWOXJ6ZGY5M2Q4T2kzcEppUUYtMWpXVlN6Rl9vNzE5NHl3NHFoSnRmdnVRMWdXVFVHZXYtWTg1MXhEcVFQaDE2QkRoREZqaFQtLVJRbzUzTzdYalI4NEtlaFRqdnIyQWY1T1lKY3FWWXdQTjVjZjRHVkFmaUsxX2EyQVJfQjdUZnpfTFNHTjQ5aVJj?oc=5",
+     "fonte": "MOTO.com.br"
+    }
+   ]
+  },
+  {
+   "tema": "Maxiscooters e veículos inovadores",
+   "resumo": "Mercado recebe maxiscooters turbo ousadas e veículos elétricos de entrega, expandindo segmento além das motos tradicionais.",
    "calor": "medio",
    "mencoes": 3,
    "materias": [
@@ -3056,85 +3308,19 @@
      "fonte": "Revista Moto Adventure"
     },
     {
-     "titulo": "Preço da Himalayan 750 revelado na Índia vira alerta no BR",
-     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTDZnQmJRNHdvLWNIQVJzTFZnYmdBOWtJV2g0LWlRa3BLazZNaXFRY05yMjk3eVBWTzlITXlEQ3plR0RGa0FsVHlfN1JxeWdUWERuOS12Wk9xc1B1RVhJdlUtM1l1LTRBZnAwRlZxOVJLYnB1a3FCeTlxeFR2anV6WQ?oc=5",
-     "fonte": "Motonline"
+     "titulo": "Twist and go fast! Here's a turbocharged scooter",
+     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE80d0JjWjFSRzktdExIV0NlbTYxVjhfVm1hdEJXZ2hSMWRLb21hblR4NXRKb3Jrbm9XM0U1WEQzbmVaS3RHUzc3LTJwQnRxUG82X2xxYzlGWFRXMEtoSWZ6MU5BQnpDQmUxbG1PWFBRbW5fbmxlZnRGM0pCNHo?oc=5",
+     "fonte": "Motorcycle News (MCN)"
     },
     {
-     "titulo": "Melhor que R15? Bajaj faz upgrade na sua esportiva lá fora",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VS3ZHNE9BVFpuTEhtT2lJRFhaZHF1alhHZW1pNGdZMnAycUI3SURqRXNHanl1UjNiOUhFdmRBcHE1cUFXblVIS19pbTl6S1hoNUcwOWFrOXVmVmMyQUVqakNYenBreV9yeDFZSjhfbFoxZVlVamE2bV92WGF5dWM?oc=5",
-     "fonte": "Motonline"
-    }
-   ]
-  },
-  {
-   "tema": "Movimentação empresarial e produção no Brasil",
-   "resumo": "Grupo JMS adquire Moto Morini Brasil e J.Toledo inicia produção de Segway em Manaus, sinalizando consolidação e investimentos na indústria nacional.",
-   "calor": "medio",
-   "mencoes": 5,
-   "materias": [
-    {
-     "titulo": "Grupo JMS, dono da Avelloz, adquire 70% da Moto Morini Brasil",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ2ZWNXlpRUZvTEJaZUd4RGdaRXhhWGJkMUVuZU9seUlZYmo1TUpFOWNsWTR1Ry0tUXp6Mk5sb0NVSmQ4X2k3ZkYxZktzcTlLbXhKLThRYmI5d3Z0ZTlmWlJMNUtlODk1NGJUczdFcmgxcmhBamU3ZUhuQmNLMElyMDVjb1pZRDA1ZEVoelBmOWlmZw?oc=5",
-     "fonte": "Revista Moto Adventure"
-    },
-    {
-     "titulo": "Grupo J.Toledo inicia produção de quadriciclos Segway em Manaus",
-     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcEJDNEpBREVDLVZ1a29LbHBxbTV4bFhxVk1SbkdBeGN1R0xPVjVFdHVHOTlIMHNXanRRc1htS2Z5VXplYUw5aXZ1d2ozUzJSV2dRSjluV2ExUmNLZlVzZEkxdkhQMGdCQ256RVZCTGd6SkJqQWVfb3RzcjRfNW53UG1SZHA2d043QUxyRDNHQ2NybUpYZ1FoNWRjWHkwTGF2UmVEeEhFaHdnREU?oc=5",
-     "fonte": "Motociclismo"
-    },
-    {
-     "titulo": "Segway made in Manaus: J.Toledo inicia produção nacional de quadris",
-     "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0RoMVN4eElqMzJfelozeGhxaktiQ3VwY3NVM1VTNU15djk2ZGhVYjdYZVNNcHQ2eWROYkpKcm1xUlFLN2tZSVhoT0txTzRub0J2WGtqbmMwbFdVSnlKTll5YUxwSTBlekJSWHJNeDJuVkptelIyZFo3a3lETUl1R1J3WEZ2WXA4MTRjSzc5anBDbEtoSm91ajgwMGpWRk1rU1ZVY3EycndsOE81cUxYRVBLdmpJdHFBUkdXY2o1dVbSAb8BQVVfeXFMT3g3YXVBMU8tUVUtZHhXYUc2elhrRi1sQUx6QkRIMk5UZWJYc3Y2OUtTQ2xlWGwwSzM3UnRPOXgycTJDMkxDaUU2R1dSbEI5MGI4VXRzamMyS2czeFpoSUFhSUpEZUptZ19wcFByakp3TVdLS2MyeGUwWXpidnV4bTJIekh5UWV5MEQtWFE5Y045X0FFUFhYZ1FpdmFrd2xmSmxNek05VFVrU2EycExnZGtWby1ZLXkxcHRWQjFVWGc?oc=5",
-     "fonte": "MOTO.com.br"
-    },
-    {
-     "titulo": "SEGWAY INICIA UMA NOVA FASE NO BRASIL COM PRODUÇÃO NACIONAL",
-     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkNjZ0RELUxtc3ZfSkpnNTNVYU5zOXRicDBqejRraV9jX3FjdlB3Mk8yZE5IQUtHU1V1b2NlY0pJRWhDa19NVExucTA5NllJS0FWRU1JQlkyMVpjS1VFOGtoWHFRVUJVRXVpUmZuU0haT0t4STE3ZkJCcmM5TFpCNlRLNjZYSEhZNmp4QnVDVUlGWVE?oc=5",
-     "fonte": "Revista Moto Adventure"
-    },
-    {
-     "titulo": "Segway Powersports Brasil (4)",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRUxvbDB6ZFB5YU1kZzNVczd3d2FjOHU0aFBlcEYzVGFMV2ppX0hTVGpNOUdQZF96OXFaVnJ2MHJ0SGViQU53WHJyNHdJaUlBaGhHd3NuYlV3V0tpUjRFem5UdE5SLXRPdVM5NGlid2I0aldMakptaG9ZSGtOV3U4YTYxNWl2bUFzTTI1anZNek9fMUs3blRCU0pZdE1TN0JZZEo3SXpzMkx6T1ZBdnp2bXdJVnAxLVRs?oc=5",
-     "fonte": "Revista Moto Adventure"
-    }
-   ]
-  },
-  {
-   "tema": "Mudanças no grid MotoGP 2027 e testes de Valencia",
-   "resumo": "Valencia test marca transição de pilotos com estreias de Lecuona, confirmação de Márquez testando Ducati, Pecco em Aprilia e questões de saúde como broncoespasmo de Alex Márquez.",
-   "calor": "alto",
-   "mencoes": 13,
-   "materias": [
-    {
-     "titulo": "MotoGP Valencia Test LIVE: Follow the start of the 2027 era",
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSjNjX05xUkJ5RU1nQ0Q1ZkR2cXdTS3dhSnczaHNBYUN6Rk9RNlFMWE1rM2tCd09waDJRUTZ4T1FVNFRKQktVLTlsUHU3bXNLUEV4MTNXSV9rSlFqT2E0a0xqVWFzbUJScXZ5eXhadEdrMlVBcnotMzh1N0RVUHZkTHd5LVVBUWZnYVJJTEtzcjZOVTBlZEp6MnBCWVoyaXhMblZQSG5xOXAwbzEt?oc=5",
-     "fonte": "MotoGP"
-    },
-    {
-     "titulo": "Valencia Test: How to follow the action!",
-     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZmxzb1hQUkhuODVOQW5WMm9tV3lPZkpxYVlhZzVyVk43dmlCZkFyUnF3M1BydVJUeThwUEI2UldoaFctNVNhTm1EQnNJWTlqQ2N6UDVITEtFaFRJWnBFakNRWkFmaHQ1TFZvaWVCWUJHakQwRzhkSVExWFFISEcwZGhZd0ZKQXpiNjduUjFNRXJfdw?oc=5",
-     "fonte": "MotoGP"
-    },
-    {
-     "titulo": "Pecco Bagnaia fit to make Aprilia MotoGP debut in Valencia test",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbEpmQVhTZ29DSjJ5OFUxMDhtQlBTY3VQYmg4S2p6b0MzQklmXy1ILWFVX0hwd1JBRVNrTXpwYUhQNk5wVmh3a3ZPTWx4SWZTYk1SMGl2bTlOaXVLQ3RodU9pMXBZVG50WkRrSFowUmNBTjdZVkp1c2xZUk5PM2E0MGJTUy1RSkhod1ZKWjhYVWJfdEpDYmxfamJUdlpBQURTU2tN?oc=5",
-     "fonte": "Crash MotoGP"
-    },
-    {
-     "titulo": "MotoGP, Another day on the Ducati for Marquez: he'll test the 850 at Valencia",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZnhvWHctakVnbHNBWHVnYTlkQzNEUjZIX3VUZTFaRTBNNDhqWWlBMWVjMDNqWjZWOC10NXV0X3F2S0dfUDNpNElGcTdFRnZydnhvUHB2MVhiZjlfNnNOLXFPbUVrY0ljWGp3eGpWcEE5eFhWVWZfMFhfa0FLQmVoX284dkxHRmJOMTZQc01Vam1BTnVaVHNwMnhUelF2Nm9NUUt2OGZPaTJpTFJJTmRSWFJnanNhZw?oc=5",
-     "fonte": "GPOne"
-    },
-    {
-     "titulo": "Alex Marquez to miss Sunday's Valencia Grand Prix",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTG9QNGdiZFp2YVU4dkZHNml1c3dVQXVRdlhXUktmRGcwbkZmQlpJOFpJbVBtS1hUUGphSE5FR2htd3hCQzgyaWxlZWMxYlVZeEF4SlV3WWNzcmNGRnlOUEJMMm9fWVJlTUpCakNjTkRXTHJ4Y3dscTJjNlRwM1kzM0NaemNyckZmSThQSi16NkVENTJxcmc0NGVHWGtKaFA4?oc=5",
-     "fonte": "MotoGP"
+     "titulo": "This Upstart Motorcycle Company's Next Big Thing Isn't A Superbike, It's An Electric Food Delivery Vehicle",
+     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSk1DUlJVcGctN3prTnJXakFzNDZsVjhKdG9rTW8yTFFjbWdHR1RyaEFmemM5T1pJb2kzSHFSc0YyM2FGaTZmTVJ3RHRuSk5oc0JUVkRhdUZzeGhIeVJPWkg4M3hhSjF1VndWU1RHQTlLTXB4ZVRrSGlrOXFuVUJaMEplQ0VzU1hCSWZHR0ZrdFhjU28?oc=5",
+     "fonte": "RideApart"
     }
    ]
   }
  ],
- "pesado_em": "2026-12-01T07:02:46Z",
+ "pesado_em": "2026-12-02T04:41:22Z",
  "integracoes": {
   "google_news": true,
   "reddit": false,
