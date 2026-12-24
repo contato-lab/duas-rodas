@@ -1,19 +1,12 @@
 {
- "updated_at": "2026-12-24T00:42:52Z",
+ "updated_at": "2026-12-24T09:14:21Z",
  "property": "397973331",
  "totals": {
-  "sessions": 124886,
-  "users": 120362,
-  "pageviews": 157585
+  "sessions": 123835,
+  "users": 119441,
+  "pageviews": 155290
  },
  "daily": [
-  {
-   "date": "2026-09-24",
-   "sessions": 2646,
-   "users": 2514,
-   "new_users": 2274,
-   "pageviews": 3944
-  },
   {
    "date": "2026-09-25",
    "sessions": 798,
@@ -639,28 +632,35 @@
   },
   {
    "date": "2026-12-23",
-   "sessions": 3383,
-   "users": 3454,
-   "new_users": 3377,
-   "pageviews": 3638
+   "sessions": 4320,
+   "users": 4391,
+   "new_users": 4293,
+   "pageviews": 4622
+  },
+  {
+   "date": "2026-12-24",
+   "sessions": 658,
+   "users": 656,
+   "new_users": 647,
+   "pageviews": 665
   }
  ],
  "canais": [
   {
    "canal": "Direct",
-   "sessions": 61318
+   "sessions": 62690
   },
   {
    "canal": "Organic Search",
-   "sessions": 11147
+   "sessions": 10704
   },
   {
    "canal": "Referral",
-   "sessions": 130
+   "sessions": 127
   },
   {
    "canal": "AI Assistant",
-   "sessions": 126
+   "sessions": 123
   },
   {
    "canal": "Organic Social",
