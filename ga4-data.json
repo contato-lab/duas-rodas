@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T07:17:24Z",
+ "updated_at": "2026-12-28T19:22:43Z",
  "property": "397973331",
  "totals": {
-  "sessions": 138430,
-  "users": 134097,
-  "pageviews": 169142
+  "sessions": 140356,
+  "users": 135951,
+  "pageviews": 171054
  },
  "daily": [
   {
@@ -632,35 +632,35 @@
   },
   {
    "date": "2026-12-27",
-   "sessions": 4157,
+   "sessions": 4222,
    "users": 4150,
    "new_users": 4096,
    "pageviews": 4339
   },
   {
    "date": "2026-12-28",
-   "sessions": 375,
-   "users": 374,
-   "new_users": 367,
-   "pageviews": 386
+   "sessions": 2236,
+   "users": 2228,
+   "new_users": 2188,
+   "pageviews": 2298
   }
  ],
  "canais": [
   {
    "canal": "Direct",
-   "sessions": 78078
+   "sessions": 80921
   },
   {
    "canal": "Organic Search",
-   "sessions": 10251
+   "sessions": 10299
   },
   {
    "canal": "Referral",
-   "sessions": 123
+   "sessions": 125
   },
   {
    "canal": "AI Assistant",
-   "sessions": 119
+   "sessions": 122
   },
   {
    "canal": "Organic Social",
@@ -672,7 +672,7 @@
   },
   {
    "canal": "Unassigned",
-   "sessions": 3
+   "sessions": 6
   },
   {
    "canal": "Email",
